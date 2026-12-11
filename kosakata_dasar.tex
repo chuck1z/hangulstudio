@@ -1,0 +1,932 @@
+% =====================================================================
+%  Kosakata Dasar Bahasa Korea — Bahan Belajar
+%  Compile with XeLaTeX (Overleaf: Menu → Compiler → XeLaTeX)
+% =====================================================================
+\documentclass[11pt,a4paper]{article}
+
+% ---------- Fonts (Hangul + Latin) ----------
+\usepackage{fontspec}
+\usepackage{kotex} % Korean typesetting (loads xetexko under XeLaTeX)
+% Hangul font: Nanum Gothic (SIL OFL), shipped in ./fonts so the build
+% looks the same everywhere. On Overleaf, upload the fonts/ folder too.
+% (Nanum has no italic, so italic is the regular face slanted slightly.)
+\setmainhangulfont{NanumGothic}[
+  Path=fonts/, Extension=.ttf,
+  UprightFont=*-Regular, BoldFont=*-Bold,
+  ItalicFont=*-Regular, ItalicFeatures={FakeSlant=0.15},
+  BoldItalicFont=*-Bold, BoldItalicFeatures={FakeSlant=0.15}]
+\setsanshangulfont{NanumGothic}[
+  Path=fonts/, Extension=.ttf,
+  UprightFont=*-Regular, BoldFont=*-Bold,
+  ItalicFont=*-Regular, ItalicFeatures={FakeSlant=0.15},
+  BoldItalicFont=*-Bold, BoldItalicFeatures={FakeSlant=0.15}]
+
+% ---------- Layout ----------
+% ---------- Print (A4) or screen (one long page) ----------
+% kosakata_dasar_layar.tex defines \modelayar before loading this file.
+\newif\iflayar
+\ifdefined\modelayar \layartrue \fi
+\iflayar
+  % Page height is measured on the previous run (see end of document);
+  % the first run uses the largest page TeX allows.
+  \newlength{\tinggilayar}
+  \setlength{\tinggilayar}{16000pt}
+  \InputIfFileExists{\jobname.tinggi}{}{}
+  \usepackage[paperwidth=210mm,paperheight=\tinggilayar,
+              margin=2cm,nohead,nofoot]{geometry}
+\else
+  \usepackage[margin=2cm]{geometry}
+\fi
+% multicols multiplies the page height by its column count, which overflows
+% on the long screen page, so on screen each multicols block gets its own box.
+\iflayar
+  \AtBeginDocument{%
+    \BeforeBeginEnvironment{multicols}{\par\noindent\begin{minipage}{\linewidth}\vsize=3000pt\relax}%
+    \AfterEndEnvironment{multicols}{\end{minipage}\par\smallskip}%
+    % One page only: \needspace would otherwise start new pages near the end
+    \renewcommand{\needspace}[1]{}}
+\fi
+% \halaman = page break in print, just a gap on screen
+\newcommand{\halaman}{\iflayar\par\bigskip\else\newpage\fi}
+\usepackage[dvipsnames,table]{xcolor}
+\usepackage{multicol}
+\raggedcolumns % no stretched rows when a list breaks across pages
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{booktabs}
+\usepackage{enumitem}
+\usepackage{needspace} % keep headings with what follows
+\usepackage[most]{tcolorbox}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage[hidelinks]{hyperref}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\setlength{\columnsep}{1.2cm}
+\renewcommand{\arraystretch}{1.4} % taller table rows (Hangul needs room)
+
+% ---------- Colours ----------
+\definecolor{hanblue}{HTML}{1F4E79}
+\definecolor{hanred}{HTML}{C0392B}
+\definecolor{hanlight}{HTML}{EAF1F8}
+\definecolor{hangold}{HTML}{FFF4D6}
+
+% ---------- Headings ----------
+\titleformat{\section}
+  {\Large\bfseries\color{hanblue}}
+  {\thesection.}{0.6em}{}[{\color{hanblue}\titlerule[1pt]}]
+\titleformat{\subsection}
+  {\large\bfseries\color{hanred}}{}{0em}{}
+% Never leave a heading stranded at the bottom of a page
+\pretocmd{\section}{\needspace{10\baselineskip}}{}{}
+\pretocmd{\subsection}{\needspace{6\baselineskip}}{}{}
+
+% ---------- Header / footer ----------
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\color{gray}Kosakata Dasar Bahasa Korea}
+\fancyhead[R]{\small\color{gray}한국어 단어}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\iflayar \pagestyle{empty} \fi % no header/footer on screen
+
+% ---------- Vocabulary macros ----------
+% \kw{한국어}{arti}  → one entry with dotted leader
+\newcommand{\kw}[2]{\item \textbf{\large #1}\ \dotfill\ #2}
+% vocab list in N columns (default 2)
+\newenvironment{vocab}[1][2]
+  {\begin{multicols}{#1}\begin{itemize}[leftmargin=0pt,label={},itemsep=2pt,topsep=2pt]}
+  {\end{itemize}\end{multicols}}
+% "from sentence examples" label
+\newcommand{\dari}[1]{\par\needspace{4\baselineskip}\smallskip{\small\itshape\color{gray}#1}\par}
+% irregular marker
+\newcommand{\irr}[1]{\textsuperscript{\color{hanred}\bfseries #1}}
+
+% Tip boxes
+\newtcolorbox{tips}[1][Tips]{colback=hangold,colframe=orange!70!black,
+  fonttitle=\bfseries,title=#1,arc=2mm,boxrule=0.6pt}
+\newtcolorbox{catatan}[1][Catatan]{colback=hanlight,colframe=hanblue,
+  fonttitle=\bfseries,title=#1,arc=2mm,boxrule=0.6pt}
+
+% Conjugation table row colouring
+\newcommand{\conjhead}{%
+  \rowcolor{hanblue}
+  \color{white}\textbf{Dasar} & \color{white}\textbf{Arti} &
+  \color{white}\textbf{Sekarang} & \color{white}\textbf{Lampau} &
+  \color{white}\textbf{Akan datang} \\}
+
+% =====================================================================
+\begin{document}
+
+% ---------- Title ----------
+\begin{tcolorbox}[colback=hanblue,colframe=hanblue,arc=3mm,
+  valign=center,height=3.2cm]
+  \centering % (tcolorbox halign=center squeezes Hangul word spaces)
+  {\color{white}\Huge\bfseries 한국어 기초 단어\par}
+  \vspace{4pt}
+  {\color{white}\Large Kosakata Dasar Bahasa Korea — Bahan Belajar}
+\end{tcolorbox}
+
+\begin{tips}[Cara memakai lembar ini]
+\begin{enumerate}[leftmargin=1.2em,itemsep=0pt]
+  \item Baca daftar kosakata per bab dengan suara keras.
+  \item Tutup kolom kanan (arti) dengan kertas, lalu tebak artinya.
+  \item Pelajari tabel konjugasi (Bab 1--2) untuk melihat bentuk sopan
+        \textbf{-아요/어요}, lampau \textbf{-았/었어요}, dan akan datang
+        \textbf{-(으)ㄹ 거예요}.
+  \item Kerjakan \hyperref[sec:latihan]{Latihan} di akhir, lalu cek
+        \hyperref[sec:kunci]{Kunci Jawaban}.
+\end{enumerate}
+Tanda \irr{ㄷ} \irr{ㅂ} \irr{ㄹ} \irr{으} menandai kata kerja/sifat
+\textbf{tidak beraturan} — lihat kotak penjelasan di Bab 1.
+\end{tips}
+
+\tableofcontents
+\halaman
+
+% =====================================================================
+\section{Kata Kerja (동사)}
+% =====================================================================
+
+\subsection{Daftar kosakata}
+\begin{vocab}
+  \kw{가다}{Pergi}
+  \kw{오다}{Datang}
+  \kw{자다}{Tidur}
+  \kw{사다}{Membeli}
+  \kw{보다}{Melihat / Menonton}
+  \kw{살다}{Hidup / Tinggal}
+  \kw{먹다}{Makan}
+  \kw{읽다}{Membaca}
+  \kw{만들다}{Membuat}
+  \kw{공부하다}{Belajar}
+  \kw{사랑하다}{Mencintai}
+  \kw{일하다}{Bekerja}
+  \kw{배우다}{Belajar}
+  \kw{쓰다}{Menulis}
+  \kw{뛰다}{Lari / Melompat}
+  \kw{떠나다}{Meninggalkan / Pergi}
+  \kw{끄다}{Mematikan}
+  \kw{씻다}{Mencuci}
+  \kw{찾다}{Mencari}
+  \kw{결혼(하다)}{Menikah}
+  \kw{좋아하다}{Menyukai}
+  \kw{듣다}{Mendengar}
+  \kw{묻다}{Bertanya}
+  \kw{걷다}{Berjalan kaki}
+  \kw{믿다}{Percaya}
+  \kw{받다}{Menerima}
+  \kw{닫다}{Menutup}
+  \kw{만나다}{Bertemu}
+  \kw{잡다}{Menangkap}
+  \kw{입다}{Memakai (baju)}
+  \kw{놀다}{Bermain}
+  \kw{노래하다}{Bernyanyi}
+\end{vocab}
+
+\dari{Dari contoh kalimat / latihan:}
+\begin{vocab}
+  \kw{돕다}{Membantu}
+  \kw{마시다}{Minum}
+  \kw{기다리다}{Menunggu}
+  \kw{내리다}{Turun}
+  \kw{쓰다}{Menggunakan (payung)}
+  \kw{산책하다}{Jalan-jalan}
+\end{vocab}
+
+\begin{catatan}[Kata yang mirip — hati-hati!]
+\begin{itemize}[leftmargin=1.2em,itemsep=0pt]
+  \item \textbf{공부하다} vs \textbf{배우다}: keduanya ``belajar''.
+        공부하다 = belajar/mengulang sendiri; 배우다 = belajar \emph{dari}
+        seseorang (diajari).
+  \item \textbf{쓰다} punya banyak arti: menulis, memakai (payung/topi),
+        dan sebagai kata sifat = pahit (lihat Bab 2).
+  \item \textbf{가다} vs \textbf{떠나다}: 가다 = pergi \emph{ke} suatu tempat;
+        떠나다 = pergi \emph{meninggalkan} suatu tempat.
+\end{itemize}
+\end{catatan}
+
+\halaman % the verb table fills a full page
+\subsection{Tabel konjugasi}
+{\small
+\rowcolors{2}{white}{hanlight}
+\begin{longtable}{>{\bfseries}p{2.4cm} p{3.4cm} p{2.5cm} p{2.9cm} p{3.2cm}}
+\conjhead
+\endfirsthead
+\conjhead
+\endhead
+가다 & Pergi & 가요 & 갔어요 & 갈 거예요 \\
+오다 & Datang & 와요 & 왔어요 & 올 거예요 \\
+자다 & Tidur & 자요 & 잤어요 & 잘 거예요 \\
+사다 & Membeli & 사요 & 샀어요 & 살 거예요 \\
+보다 & Melihat / Menonton & 봐요 & 봤어요 & 볼 거예요 \\
+살다\irr{ㄹ} & Hidup / Tinggal & 살아요 & 살았어요 & 살 거예요 \\
+먹다 & Makan & 먹어요 & 먹었어요 & 먹을 거예요 \\
+읽다 & Membaca & 읽어요 & 읽었어요 & 읽을 거예요 \\
+만들다\irr{ㄹ} & Membuat & 만들어요 & 만들었어요 & 만들 거예요 \\
+공부하다 & Belajar & 공부해요 & 공부했어요 & 공부할 거예요 \\
+사랑하다 & Mencintai & 사랑해요 & 사랑했어요 & 사랑할 거예요 \\
+일하다 & Bekerja & 일해요 & 일했어요 & 일할 거예요 \\
+배우다 & Belajar & 배워요 & 배웠어요 & 배울 거예요 \\
+쓰다\irr{으} & Menulis & 써요 & 썼어요 & 쓸 거예요 \\
+뛰다 & Lari / Melompat & 뛰어요 & 뛰었어요 & 뛸 거예요 \\
+떠나다 & Meninggalkan & 떠나요 & 떠났어요 & 떠날 거예요 \\
+끄다\irr{으} & Mematikan & 꺼요 & 껐어요 & 끌 거예요 \\
+씻다 & Mencuci & 씻어요 & 씻었어요 & 씻을 거예요 \\
+찾다 & Mencari & 찾아요 & 찾았어요 & 찾을 거예요 \\
+결혼하다 & Menikah & 결혼해요 & 결혼했어요 & 결혼할 거예요 \\
+좋아하다 & Menyukai & 좋아해요 & 좋아했어요 & 좋아할 거예요 \\
+듣다\irr{ㄷ} & Mendengar & 들어요 & 들었어요 & 들을 거예요 \\
+묻다\irr{ㄷ} & Bertanya & 물어요 & 물었어요 & 물을 거예요 \\
+걷다\irr{ㄷ} & Berjalan kaki & 걸어요 & 걸었어요 & 걸을 거예요 \\
+믿다 & Percaya & 믿어요 & 믿었어요 & 믿을 거예요 \\
+받다 & Menerima & 받아요 & 받았어요 & 받을 거예요 \\
+닫다 & Menutup & 닫아요 & 닫았어요 & 닫을 거예요 \\
+만나다 & Bertemu & 만나요 & 만났어요 & 만날 거예요 \\
+잡다 & Menangkap & 잡아요 & 잡았어요 & 잡을 거예요 \\
+입다 & Memakai & 입어요 & 입었어요 & 입을 거예요 \\
+놀다\irr{ㄹ} & Bermain & 놀아요 & 놀았어요 & 놀 거예요 \\
+노래하다 & Bernyanyi & 노래해요 & 노래했어요 & 노래할 거예요 \\
+돕다\irr{ㅂ} & Membantu & 도와요 & 도왔어요 & 도울 거예요 \\
+마시다 & Minum & 마셔요 & 마셨어요 & 마실 거예요 \\
+기다리다 & Menunggu & 기다려요 & 기다렸어요 & 기다릴 거예요 \\
+내리다 & Turun & 내려요 & 내렸어요 & 내릴 거예요 \\
+산책하다 & Jalan-jalan & 산책해요 & 산책했어요 & 산책할 거예요 \\
+\end{longtable}
+}
+
+\begin{catatan}[Aturan konjugasi singkat]
+\begin{itemize}[leftmargin=1.2em,itemsep=2pt]
+  \item \textbf{Vokal terakhir ㅏ / ㅗ} → \textbf{-아요}
+        (받다 → 받아요). Vokal lain → \textbf{-어요} (먹다 → 먹어요).
+        \textbf{하다} → \textbf{해요}.
+  \item \textbf{Ada batchim} (konsonan akhir) → \textbf{-을 거예요}
+        (먹을 거예요); tanpa batchim → \textbf{-ㄹ 거예요} (갈 거예요).
+  \item \irr{ㄷ} \textbf{Tak beraturan ㄷ}: ㄷ berubah jadi ㄹ sebelum vokal
+        (듣다 → 들어요, 들을 거예요). \emph{Tapi} 믿다, 받다, 닫다 beraturan!
+  \item \irr{ㅂ} \textbf{Tak beraturan ㅂ}: ㅂ berubah jadi 우/오
+        (돕다 → 도와요, 덥다 → 더워요). \emph{Tapi} 잡다, 입다, 좁다 beraturan!
+  \item \irr{ㄹ} \textbf{Batang berakhiran ㄹ}: tidak menambah 으
+        (만들다 → 만들 거예요, 살다 → 살 거예요).
+  \item \irr{으} \textbf{Batang berakhiran ㅡ}: ㅡ hilang
+        (쓰다 → 써요, 바쁘다 → 바빠요).
+\end{itemize}
+\end{catatan}
+
+% (no forced page break: flows after the rules box)
+% =====================================================================
+\section{Kata Sifat (형용사)}
+% =====================================================================
+
+\subsection{Daftar kosakata}
+\begin{vocab}
+  \kw{크다}{Besar}
+  \kw{작다}{Kecil}
+  \kw{많다}{Banyak}
+  \kw{좋다}{Bagus / Baik / Suka}
+  \kw{행복하다}{Bahagia}
+  \kw{비싸다}{Mahal}
+  \kw{싸다}{Murah}
+  \kw{짜다}{Asin}
+  \kw{쓰다}{Pahit}
+  \kw{예쁘다}{Cantik}
+  \kw{바쁘다}{Sibuk}
+  \kw{나쁘다}{Buruk / Jahat}
+  \kw{아프다}{Sakit}
+  \kw{슬프다}{Sedih}
+  \kw{덥다}{Panas (cuaca)}
+  \kw{뜨겁다}{Panas (benda/makanan)}
+  \kw{춥다}{Dingin (cuaca)}
+  \kw{차갑다}{Dingin (benda/makanan)}
+  \kw{어렵다}{Sulit / Susah}
+  \kw{좁다}{Sempit}
+\end{vocab}
+
+\dari{Dari contoh kalimat / latihan:}
+\begin{vocab}
+  \kw{쉽다}{Mudah}
+  \kw{맛있다}{Enak}
+  \kw{고맙다}{Berterima kasih}
+\end{vocab}
+
+\begin{catatan}[Panas dan dingin]
+\textbf{덥다 / 춥다} dipakai untuk \textbf{cuaca atau suhu udara} (오늘 더워요 = Hari ini panas).\\
+\textbf{뜨겁다 / 차갑다} dipakai untuk \textbf{benda atau makanan yang disentuh}
+(커피가 뜨거워요 = Kopinya panas).
+\end{catatan}
+
+\needspace{8\baselineskip}
+\subsection{Tabel konjugasi}
+{\small
+\rowcolors{2}{white}{hanlight}
+\begin{longtable}{>{\bfseries}p{2.4cm} p{3.4cm} p{2.5cm} p{2.9cm} p{3.2cm}}
+\conjhead
+\endfirsthead
+\conjhead
+\endhead
+크다\irr{으} & Besar & 커요 & 컸어요 & 클 거예요 \\
+작다 & Kecil & 작아요 & 작았어요 & 작을 거예요 \\
+많다 & Banyak & 많아요 & 많았어요 & 많을 거예요 \\
+좋다 & Bagus / Baik & 좋아요 & 좋았어요 & 좋을 거예요 \\
+행복하다 & Bahagia & 행복해요 & 행복했어요 & 행복할 거예요 \\
+비싸다 & Mahal & 비싸요 & 비쌌어요 & 비쌀 거예요 \\
+싸다 & Murah & 싸요 & 쌌어요 & 쌀 거예요 \\
+짜다 & Asin & 짜요 & 짰어요 & 짤 거예요 \\
+쓰다\irr{으} & Pahit & 써요 & 썼어요 & 쓸 거예요 \\
+예쁘다\irr{으} & Cantik & 예뻐요 & 예뻤어요 & 예쁠 거예요 \\
+바쁘다\irr{으} & Sibuk & 바빠요 & 바빴어요 & 바쁠 거예요 \\
+나쁘다\irr{으} & Buruk / Jahat & 나빠요 & 나빴어요 & 나쁠 거예요 \\
+아프다\irr{으} & Sakit & 아파요 & 아팠어요 & 아플 거예요 \\
+슬프다\irr{으} & Sedih & 슬퍼요 & 슬펐어요 & 슬플 거예요 \\
+덥다\irr{ㅂ} & Panas (cuaca) & 더워요 & 더웠어요 & 더울 거예요 \\
+뜨겁다\irr{ㅂ} & Panas (benda) & 뜨거워요 & 뜨거웠어요 & 뜨거울 거예요 \\
+춥다\irr{ㅂ} & Dingin (cuaca) & 추워요 & 추웠어요 & 추울 거예요 \\
+차갑다\irr{ㅂ} & Dingin (benda) & 차가워요 & 차가웠어요 & 차가울 거예요 \\
+어렵다\irr{ㅂ} & Sulit & 어려워요 & 어려웠어요 & 어려울 거예요 \\
+좁다 & Sempit & 좁아요 & 좁았어요 & 좁을 거예요 \\
+쉽다\irr{ㅂ} & Mudah & 쉬워요 & 쉬웠어요 & 쉬울 거예요 \\
+맛있다 & Enak & 맛있어요 & 맛있었어요 & 맛있을 거예요 \\
+고맙다\irr{ㅂ} & Berterima kasih & 고마워요 & 고마웠어요 & 고마울 거예요 \\
+\end{longtable}
+}
+
+% (no forced page break: flows after the adjective table)
+% =====================================================================
+\section{Tempat \& Lokasi (장소 \& 위치)}
+% =====================================================================
+
+\subsection{Tempat (장소)}
+\begin{vocab}
+  \kw{학교}{Sekolah}
+  \kw{대학교}{Universitas}
+  \kw{학원}{Tempat kursus}
+  \kw{회사}{Perusahaan}
+  \kw{은행}{Bank}
+  \kw{우체국}{Kantor pos}
+  \kw{소방서}{Kantor pemadam kebakaran}
+  \kw{약국}{Apotek}
+  \kw{미용실}{Salon}
+  \kw{화장실}{Kamar mandi / Toilet}
+  \kw{시장}{Pasar}
+  \kw{공항}{Bandara}
+  \kw{동물원}{Kebun binatang}
+  \kw{카페}{Kafe}
+  \kw{도시}{Kota}
+  \kw{호주}{Australia}
+  \kw{파리}{Paris}
+  \kw{한국}{Korea}
+\end{vocab}
+
+\dari{Dari contoh kalimat:}
+\begin{vocab}
+  \kw{집}{Rumah}
+  \kw{방}{Kamar}
+  \kw{운동장}{Lapangan}
+  \kw{경찰서}{Kantor polisi}
+  \kw{서점}{Toko buku}
+  \kw{병원}{Rumah sakit}
+  \kw{도서관}{Perpustakaan}
+  \kw{백화점}{Mall / Department store}
+  \kw{공원}{Taman}
+  \kw{노래방}{Karaoke}
+  \kw{한국 식당}{Restoran Korea}
+\end{vocab}
+
+\begin{tips}[Pola akhiran tempat]
+\textbf{-국} (우체국, 약국) · \textbf{-서} (소방서, 경찰서) ·
+\textbf{-원} (학원, 동물원, 병원, 공원) · \textbf{-관} (도서관) ·
+\textbf{-점} (서점, 백화점) · \textbf{-실} (미용실, 화장실) ·
+\textbf{-방} (노래방). Akhiran ini sering berarti ``kantor / gedung / ruang''.
+\end{tips}
+
+\subsection{Posisi relatif (위치)}
+\begin{vocab}[3]
+  \kw{위}{Atas}
+  \kw{아래 / 밑}{Bawah}
+  \kw{앞}{Depan}
+  \kw{뒤}{Belakang}
+  \kw{왼쪽}{Kiri}
+  \kw{오른쪽}{Kanan}
+  \kw{옆}{Samping}
+  \kw{안 / 속}{Dalam}
+  \kw{밖 / 겉}{Luar}
+  \kw{가운데}{Tengah}
+\end{vocab}
+
+\begin{catatan}[Pola kalimat]
+\textbf{[Benda] + 이/가 + [Tempat] + [Posisi] + 에 있어요}\\
+책이 책상 위에 있어요. — \emph{Buku ada di atas meja.}\\
+고양이가 의자 밑에 있어요. — \emph{Kucing ada di bawah kursi.}
+\end{catatan}
+
+% =====================================================================
+\section{Pekerjaan \& Orang (직업 \& 사람)}
+% =====================================================================
+
+\subsection{Pekerjaan (직업)}
+\begin{vocab}
+  \kw{학생}{Murid}
+  \kw{선생님}{Guru}
+  \kw{경찰}{Polisi}
+  \kw{회사원}{Karyawan}
+  \kw{의사}{Dokter}
+  \kw{간호사}{Perawat}
+  \kw{가정주부}{Ibu rumah tangga}
+  \kw{유튜버}{Youtuber}
+  \kw{배우}{Aktor}
+  \kw{기자}{Wartawan}
+  \kw{가수}{Penyanyi}
+  \kw{요리사}{Koki}
+\end{vocab}
+
+\subsection{Keluarga \& orang}
+\begin{vocab}
+  \kw{아버지 / 아빠}{Ayah / Papa}
+  \kw{엄마}{Mama / Ibu}
+  \kw{이모 / 고모}{Bibi / Tante}
+  \kw{부모}{Orang tua}
+  \kw{오빠}{Kakak laki-laki}
+  \kw{아우}{Adik}
+  \kw{아이}{Anak}
+  \kw{아가씨}{Nona / Gadis}
+  \kw{여자}{Wanita}
+  \kw{남자}{Laki-laki}
+\end{vocab}
+
+\dari{Dari contoh kalimat:}
+\begin{vocab}
+  \kw{어머니}{Ibu}
+  \kw{동생}{Adik}
+  \kw{친구}{Teman}
+  \kw{남자친구}{Pacar laki-laki}
+  \kw{한국 사람}{Orang Korea}
+  \kw{소방관}{Pemadam kebakaran}
+  \kw{도둑}{Pencuri}
+\end{vocab}
+
+\begin{catatan}[Catatan keluarga]
+\begin{itemize}[leftmargin=1.2em,itemsep=0pt]
+  \item \textbf{이모} = bibi dari pihak \emph{ibu}; \textbf{고모} = bibi dari pihak \emph{ayah}.
+  \item \textbf{오빠} hanya dipakai oleh \emph{perempuan} untuk kakak laki-laki.
+  \item \textbf{아버지 / 어머니} lebih sopan dari \textbf{아빠 / 엄마}.
+  \item \textbf{동생} adalah kata umum untuk adik; \textbf{아우} lebih kuno/sastra.
+  \item Pola: \textbf{저는 [pekerjaan]이에요/예요.} — 저는 학생이에요. (Saya murid.)
+\end{itemize}
+\end{catatan}
+
+% (flows on; \section keeps itself with its content)
+% =====================================================================
+\section{Kata Ganti \& Salam (대명사 \& 인사)}
+% =====================================================================
+
+\subsection{Kata ganti (대명사)}
+{\small
+\rowcolors{2}{white}{hanlight}
+\begin{longtable}{>{\bfseries}p{4.2cm} p{5.2cm} p{5.6cm}}
+\rowcolor{hanblue}
+\color{white}\textbf{Korea} & \color{white}\textbf{Arti} & \color{white}\textbf{Tingkat kesopanan} \\
+저 & Saya & Sopan / merendah \\
+나 & Aku & Akrab / santai \\
+저희 / 저희들 & Kami / Kita & Lebih sopan (merendah) \\
+우리 / 우리들 & Kami / Kita & Sopan / umum \\
+당신 & Anda & Sopan (jarang dipakai langsung) \\
+너 & Kamu & Tidak sopan / akrab \\
+당신들 / 여러분 / 여러분들 & Anda sekalian & Sopan \\
+너희 / 너희들 & Kalian & Akrab / santai \\
+그 & Dia (laki-laki) & Bahasa tulis \\
+그녀 & Dia (perempuan) & Bahasa tulis \\
+그들 & Mereka & Bahasa tulis \\
+\end{longtable}
+}
+
+\subsection{Salam (인사)}
+{\small
+\rowcolors{2}{white}{hanlight}
+\begin{longtable}{>{\bfseries}p{6.2cm} p{8.8cm}}
+\rowcolor{hanblue}
+\color{white}\textbf{Korea} & \color{white}\textbf{Arti} \\
+안녕하세요 & Halo / Selamat pagi, siang, malam \\
+안녕히 가세요 / 잘 가요 & Selamat jalan (kepada orang yang \emph{pergi}) \\
+안녕히 계세요 / 잘 있어요 & Selamat tinggal (kepada orang yang \emph{tetap tinggal}) \\
+안녕히 주무세요 / 잘 자요 / 굿나잇 / 굿밤 & Selamat tidur / Selamat malam \\
+처음 뵙겠습니다 & Ini pertama kali bertemu \\
+만나서 반갑습니다 & Senang bertemu dengan Anda \\
+오랜만이에요 & Sudah lama tidak bertemu \\
+잘 지내요? & Apa kabar? \\
+고마워요 & Terima kasih \\
+괜찮아요 & Tidak apa-apa \\
+천만에요 & Sama-sama \\
+\end{longtable}
+}
+
+\begin{tips}[가세요 vs 계세요]
+Kalau \emph{kamu} yang tinggal dan temanmu pergi → \textbf{안녕히 가세요}.\\
+Kalau \emph{kamu} yang pergi dan temanmu tinggal → \textbf{안녕히 계세요}.
+\end{tips}
+
+% =====================================================================
+\needspace{17\baselineskip} % keep the short body-part list on one page
+\section{Bagian Tubuh (몸)}
+% =====================================================================
+\begin{vocab}[3]
+  \kw{머리}{Kepala}
+  \kw{어깨}{Bahu}
+  \kw{팔}{Lengan}
+  \kw{손}{Tangan}
+  \kw{허리}{Pinggang}
+  \kw{다리}{Kaki (tungkai)}
+  \kw{무릎}{Lutut}
+  \kw{발}{Telapak kaki}
+  \kw{눈}{Mata}
+  \kw{코}{Hidung}
+  \kw{입}{Mulut}
+  \kw{귀}{Telinga}
+  \kw{이}{Gigi}
+\end{vocab}
+
+\begin{tips}[Ingat lewat lagu]
+머리 어깨 무릎 발 무릎 발 — sama seperti lagu ``Kepala, pundak, lutut, kaki''.\\
+Pola: \textbf{[bagian tubuh]이/가 아파요} — 머리가 아파요. (Kepala saya sakit.)
+\end{tips}
+
+% (flows on; \section keeps itself with its content)
+% =====================================================================
+\section{Benda, Makanan \& Alam (물건, 음식 \& 자연)}
+% =====================================================================
+
+\subsection{Benda \& alat tulis}
+\begin{vocab}
+  \kw{손목시계}{Jam tangan}
+  \kw{시계}{Jam}
+  \kw{표}{Tiket}
+  \kw{핸드폰}{HP}
+  \kw{애플리케이션 (어플)}{Aplikasi}
+  \kw{컴퓨터}{Komputer}
+  \kw{라디오}{Radio}
+  \kw{사전}{Kamus}
+  \kw{단어}{Kosakata}
+  \kw{노트}{Catatan}
+  \kw{책상}{Meja belajar}
+  \kw{의자}{Kursi}
+  \kw{소파}{Sofa}
+  \kw{베개}{Bantal}
+  \kw{신문}{Koran}
+  \kw{종이}{Kertas}
+  \kw{공책}{Buku tulis}
+  \kw{연필}{Pensil}
+  \kw{지우개}{Penghapus}
+  \kw{가위}{Gunting}
+\end{vocab}
+
+\subsection{Dapur, pakaian \& lainnya}
+\begin{vocab}
+  \kw{숟가락}{Sendok}
+  \kw{젓가락}{Sumpit}
+  \kw{칼 / 나이프}{Pisau}
+  \kw{포크}{Garpu}
+  \kw{냄비}{Panci}
+  \kw{프라이팬}{Wajan}
+  \kw{모자}{Topi}
+  \kw{치마}{Rok}
+  \kw{신발}{Sepatu}
+  \kw{휴지}{Tisu}
+  \kw{쓰레기}{Sampah}
+  \kw{버스}{Bus}
+  \kw{차}{Mobil / Teh}
+  \kw{기차}{Kereta api}
+  \kw{피아노}{Piano}
+  \kw{기타}{Gitar}
+\end{vocab}
+
+\subsection{Makanan \& minuman}
+\begin{vocab}
+  \kw{물}{Air}
+  \kw{우유}{Susu}
+  \kw{커피}{Kopi}
+  \kw{차}{Teh}
+  \kw{과자}{Snack}
+  \kw{피자}{Pizza}
+  \kw{치즈}{Keju}
+  \kw{두부}{Tahu}
+  \kw{사과}{Apel}
+  \kw{포도}{Anggur}
+  \kw{체리}{Ceri}
+  \kw{수박}{Semangka}
+  \kw{토마토}{Tomat}
+  \kw{야채}{Sayuran}
+  \kw{오이}{Timun}
+  \kw{무}{Lobak}
+  \kw{고추}{Cabai}
+  \kw{가지}{Terung}
+\end{vocab}
+
+\subsection{Hewan \& alam}
+\begin{vocab}
+  \kw{나비}{Kupu-kupu}
+  \kw{여우}{Rubah}
+  \kw{돼지}{Babi}
+  \kw{개미}{Semut}
+  \kw{개구리}{Katak}
+  \kw{토끼}{Kelinci}
+  \kw{코끼리}{Gajah}
+  \kw{꼬리}{Ekor}
+  \kw{나무}{Pohon}
+  \kw{모래}{Pasir}
+  \kw{빛}{Sinar / Cahaya}
+\end{vocab}
+
+\dari{Dari contoh kalimat:}
+\begin{vocab}
+  \kw{책}{Buku}
+  \kw{편지}{Surat}
+  \kw{불}{Lampu / Api}
+  \kw{우산}{Payung}
+  \kw{비옷}{Jas hujan}
+  \kw{옷}{Baju}
+  \kw{재킷}{Jaket}
+  \kw{아이스크림}{Es krim}
+  \kw{주스}{Jus}
+  \kw{김치찌개}{Kimchi jjigae}
+  \kw{날씨}{Cuaca}
+  \kw{겨울}{Musim dingin}
+  \kw{비}{Hujan}
+  \kw{문제}{Soal / Masalah}
+  \kw{음악}{Musik}
+  \kw{영화}{Film}
+  \kw{과일}{Buah}
+  \kw{이름}{Nama}
+  \kw{사랑}{Cinta}
+  \kw{마음}{Hati}
+  \kw{신}{Tuhan}
+  \kw{기분}{Perasaan}
+  \kw{속보}{Berita kilat}
+  \kw{열풍}{Gelombang (tren)}
+\end{vocab}
+
+\begin{tips}[Kata pinjaman (외래어)]
+Banyak kata berasal dari bahasa Inggris — coba baca keras-keras:
+컴퓨터, 라디오, 소파, 노트, 피자, 치즈, 커피, 토마토, 체리, 버스, 피아노,
+포크, 프라이팬, 주스, 재킷, 아이스크림, 카페, 유튜버.
+\end{tips}
+
+% (flows on; \section keeps itself with its content)
+% =====================================================================
+\section{Waktu, Angka \& Kata Hubung}
+% =====================================================================
+
+\subsection{Waktu (시간)}
+\begin{multicols}{2}
+\textbf{\color{hanblue}Masa lalu}
+\begin{itemize}[leftmargin=0pt,label={},itemsep=2pt,topsep=2pt]
+  \kw{그저께}{2 hari yang lalu}
+  \kw{어제}{Kemarin}
+  \kw{아까}{Tadi}
+  \kw{방금}{Barusan}
+  \kw{예전에 / 전에}{Waktu dulu}
+  \kw{지난주 / 저번주}{Minggu lalu}
+  \kw{지난달 / 저번달}{Bulan lalu}
+  \kw{작년}{Tahun lalu}
+\end{itemize}
+\columnbreak
+\textbf{\color{hanblue}Sekarang \& masa depan}
+\begin{itemize}[leftmargin=0pt,label={},itemsep=2pt,topsep=2pt]
+  \kw{오늘}{Hari ini}
+  \kw{내일}{Besok}
+  \kw{모레}{Lusa}
+  \kw{나중에}{Nanti}
+  \kw{다음주}{Minggu depan}
+\end{itemize}
+\textbf{\color{hanblue}Bagian hari}
+\begin{itemize}[leftmargin=0pt,label={},itemsep=2pt,topsep=2pt]
+  \kw{아침}{Pagi}
+  \kw{점심}{Siang}
+  \kw{오후}{Sore}
+\end{itemize}
+\end{multicols}
+
+\subsection{Hari \& durasi}
+\begin{vocab}
+  \kw{월요일}{Senin}
+  \kw{화요일}{Selasa}
+  \kw{수요일}{Rabu}
+  \kw{목요일}{Kamis}
+  \kw{금요일}{Jumat}
+  \kw{토요일}{Sabtu}
+  \kw{일요일}{Minggu}
+  \kw{하루}{1 hari}
+  \kw{이틀}{2 hari}
+  \kw{사흘}{3 hari}
+  \kw{나흘}{4 hari}
+  \kw{일주일}{1 minggu}
+  \kw{일년}{1 tahun}
+  \kw{달}{Bulan}
+  \kw{동안}{Selama}
+\end{vocab}
+
+\begin{tips}[Hari = unsur alam]
+월 (bulan) · 화 (api) · 수 (air) · 목 (kayu) · 금 (logam/emas) · 토 (tanah) · 일 (matahari)
++ \textbf{요일} (hari).
+\end{tips}
+
+\needspace{18\baselineskip}
+\subsection{Angka (숫자)}
+{\small
+\rowcolors{2}{white}{hanlight}
+\par\noindent\begin{minipage}{\linewidth}\centering % keep the table in one piece
+\begin{tabular}{>{\bfseries}c c c @{\hspace{1.5cm}} >{\bfseries}c c c}
+\rowcolor{hanblue}
+\color{white}\textbf{\#} & \color{white}\textbf{Sino-Korea} & \color{white}\textbf{Korea asli} &
+\color{white}\textbf{\#} & \color{white}\textbf{Sino-Korea} & \color{white}\textbf{Korea asli} \\
+0  & 영 / 공 & — & 20 & 이십 & 스물 \\
+1  & 일 & 하나 & 30 & 삼십 & 서른 \\
+2  & 이 & 둘 & 40 & 사십 & 마흔 \\
+3  & 삼 & 셋 & 50 & 오십 & 쉰 \\
+4  & 사 & 넷 & 60 & 육십 & 예순 \\
+5  & 오 & 다섯 & 70 & 칠십 & 일흔 \\
+6  & 육 & 여섯 & 80 & 팔십 & 여든 \\
+7  & 칠 & 일곱 & 90 & 구십 & 아흔 \\
+8  & 팔 & 여덟 & 100 & 백 & — \\
+9  & 구 & 아홉 & 1.000 & 천 & — \\
+10 & 십 & 열 & 10.000 & 만 & — \\
+\end{tabular}
+\end{minipage}\par\medskip
+}
+
+\begin{catatan}[Kapan memakai yang mana?]
+\textbf{Sino-Korea}: tanggal, uang, nomor telepon, menit, bulan (일월, 이월 …).\\
+\textbf{Korea asli}: menghitung benda (사과 세 개), umur (스무 살), jam (세 시).\\
+Contoh gabungan: 11 = 십일 / 열하나 · 25 = 이십오 / 스물다섯.
+\end{catatan}
+
+\subsection{Kata hubung (접속사)}
+{\small
+\rowcolors{2}{white}{hanlight}
+\begin{longtable}{>{\bfseries}p{5.5cm} p{4cm} p{5.5cm}}
+\rowcolor{hanblue}
+\color{white}\textbf{Korea} & \color{white}\textbf{Arti} & \color{white}\textbf{Fungsi} \\
+그리고 & Dan & Menambah informasi \\
+그러나 / 하지만 & Tetapi & Pertentangan \\
+그런데 / 근데 & Akan tetapi / Omong-omong & Pertentangan ringan / ganti topik \\
+그래서 & Jadi / Maka & Akibat \\
+그러니까 / 그니까 / 그러므로 & Karena begitu & Alasan → kesimpulan \\
+그러면 / 그럼 & Kalau begitu & Syarat / usulan \\
+\end{longtable}
+}
+
+\halaman
+% =====================================================================
+\section{Latihan (연습)}\label{sec:latihan}
+\iflayar\else\enlargethispage{2\baselineskip}\fi % keep all exercises on one page
+% =====================================================================
+
+\subsection{A. Terjemahkan ke bahasa Indonesia}
+\begin{multicols}{2}
+\begin{enumerate}[itemsep=3pt]
+  \item 도서관 \hrulefill
+  \item 기다리다 \hrulefill
+  \item 차갑다 \hrulefill
+  \item 우체국 \hrulefill
+  \item 무릎 \hrulefill
+  \item 그저께 \hrulefill
+  \item 젓가락 \hrulefill
+  \item 간호사 \hrulefill
+  \item 가운데 \hrulefill
+  \item 천만에요 \hrulefill
+\end{enumerate}
+\end{multicols}
+
+\subsection{B. Terjemahkan ke bahasa Korea}
+\begin{multicols}{2}
+\begin{enumerate}[itemsep=3pt]
+  \item Bandara \hrulefill
+  \item Membantu \hrulefill
+  \item Sibuk \hrulefill
+  \item Kupu-kupu \hrulefill
+  \item Lusa \hrulefill
+  \item Wartawan \hrulefill
+  \item Telinga \hrulefill
+  \item Penghapus \hrulefill
+  \item Rumah sakit \hrulefill
+  \item Kalau begitu \hrulefill
+\end{enumerate}
+\end{multicols}
+
+\subsection{C. Lengkapi tabel konjugasi}
+{\small
+\renewcommand{\arraystretch}{1.4}
+\begin{tabular}{|>{\bfseries}p{2.6cm}|p{3.3cm}|p{3.3cm}|p{3.8cm}|}
+\hline
+\rowcolor{hanlight} Dasar & -아요/어요 & -았/었어요 & -(으)ㄹ 거예요 \\ \hline
+듣다 & & & \\ \hline
+덥다 & & & \\ \hline
+만들다 & & & \\ \hline
+바쁘다 & & & \\ \hline
+마시다 & & & \\ \hline
+받다 & & & \\ \hline
+\end{tabular}
+}
+
+\subsection{D. Pilih kata hubung yang tepat}
+\textit{Pilihan: 그리고 · 하지만 · 그래서 · 그럼}
+\begin{enumerate}[itemsep=3pt]
+  \item 비가 와요. \underline{\hspace{2cm}} 우산을 썼어요. \hfill (Hujan. Jadi saya memakai payung.)
+  \item 김치찌개는 맛있어요. \underline{\hspace{2cm}} 짜요. \hfill (Enak, tapi asin.)
+  \item 사과를 샀어요. \underline{\hspace{2cm}} 포도도 샀어요. \hfill (… dan juga anggur.)
+  \item 바빠요? \underline{\hspace{2cm}} 나중에 만나요. \hfill (Sibuk? Kalau begitu nanti saja.)
+\end{enumerate}
+
+\subsection{E. Lengkapi dengan kata posisi}
+\begin{enumerate}[itemsep=3pt]
+  \item 고양이가 의자 \underline{\hspace{2cm}}에 있어요. \hfill (di bawah)
+  \item 은행은 우체국 \underline{\hspace{2cm}}에 있어요. \hfill (di samping)
+  \item 책이 가방 \underline{\hspace{2cm}}에 있어요. \hfill (di dalam)
+  \item 공원은 학교 \underline{\hspace{2cm}}에 있어요. \hfill (di belakang)
+\end{enumerate}
+
+\halaman
+% =====================================================================
+\section{Kunci Jawaban (정답)}\label{sec:kunci}
+% =====================================================================
+
+\begin{multicols}{2}
+\textbf{A.}
+\begin{enumerate}[itemsep=0pt]
+  \item Perpustakaan
+  \item Menunggu
+  \item Dingin (benda/makanan)
+  \item Kantor pos
+  \item Lutut
+  \item 2 hari yang lalu
+  \item Sumpit
+  \item Perawat
+  \item Tengah
+  \item Sama-sama
+\end{enumerate}
+\columnbreak
+\textbf{B.}
+\begin{enumerate}[itemsep=0pt]
+  \item 공항
+  \item 돕다
+  \item 바쁘다
+  \item 나비
+  \item 모레
+  \item 기자
+  \item 귀
+  \item 지우개
+  \item 병원
+  \item 그러면 / 그럼
+\end{enumerate}
+\end{multicols}
+
+\textbf{C.}\par
+{\small
+\begin{tabular}{>{\bfseries}l l l l}
+\toprule
+Dasar & -아요/어요 & -았/었어요 & -(으)ㄹ 거예요 \\ \midrule
+듣다 & 들어요 & 들었어요 & 들을 거예요 \\
+덥다 & 더워요 & 더웠어요 & 더울 거예요 \\
+만들다 & 만들어요 & 만들었어요 & 만들 거예요 \\
+바쁘다 & 바빠요 & 바빴어요 & 바쁠 거예요 \\
+마시다 & 마셔요 & 마셨어요 & 마실 거예요 \\
+받다 & 받아요 & 받았어요 & 받을 거예요 \\ \bottomrule
+\end{tabular}
+}
+
+\begin{multicols}{2}
+\textbf{D.}
+\begin{enumerate}[itemsep=0pt]
+  \item 그래서
+  \item 하지만
+  \item 그리고
+  \item 그럼
+\end{enumerate}
+\columnbreak
+\textbf{E.}
+\begin{enumerate}[itemsep=0pt]
+  \item 밑 / 아래
+  \item 옆
+  \item 안
+  \item 뒤
+\end{enumerate}
+\end{multicols}
+
+\iflayar\par\bigskip\else\vfill\fi
+\begin{center}
+{\Large\color{hanblue} 화이팅! 열심히 공부하세요!}\\[2pt]
+{\small\color{gray} Semangat! Belajarlah dengan giat!}
+\end{center}
+
+% Screen version: record the content height so the next run can size
+% the page to fit exactly (latexmk reruns automatically when it changes).
+\iflayar
+  \par
+  \newwrite\tinggifile
+  \immediate\openout\tinggifile=\jobname.tinggi
+  \immediate\write\tinggifile{\noexpand\setlength{\noexpand\tinggilayar}{\the\dimexpr\pagetotal+4cm+1cm\relax}}
+  \immediate\closeout\tinggifile
+  \makeatletter
+  \immediate\write\@auxout{\@percentchar\space tinggi layar: \the\pagetotal}
+  \makeatother
+\fi
+\end{document}
