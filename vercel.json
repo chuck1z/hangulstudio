@@ -1,0 +1,17 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "buildCommand": "sh scripts/vercel-build.sh",
+  "outputDirectory": "web",
+  "rewrites": [{ "source": "/api/(.*)", "destination": "/api/index" }],
+  "functions": {
+    "api/index.py": {
+      "includeFiles": "{server/**,data/dictionary.sqlite}",
+      "excludeFiles": "{backups/**,materi/**,tests/**,web/**,scripts/**,data/tts/**}",
+      "maxDuration": 60
+    }
+  },
+  "headers": [
+    { "source": "/sw.js", "headers": [{ "key": "Cache-Control", "value": "no-cache" }] }
+  ]
+}
