@@ -19,9 +19,12 @@ from fastapi.staticfiles import StaticFiles
 from server import translate as translator
 
 ROOT = Path(__file__).resolve().parent.parent
+# On Vercel only /tmp is writable, it is lost when an instance stops, and
+# Vercel serves web/ itself. Its CDN keeps the answers instead (see CDN_CACHE).
+ON_VERCEL = bool(os.environ.get("VERCEL"))
 DB_PATH = Path(os.environ.get("DICT_DB", ROOT / "data" / "dictionary.sqlite"))
-TTS_DIR = Path(os.environ.get("TTS_CACHE_DIR", "/data/tts"))
-TTS_CACHE_LIMIT = int(os.environ.get("TTS_CACHE_MB", "300")) * 1024 * 1024
+TTS_DIR = Path(os.environ.get("TTS_CACHE_DIR", "/tmp/hangulstudio/tts" if ON_VERCEL else "/data/tts"))
+TTS_CACHE_LIMIT = int(os.environ.get("TTS_CACHE_MB", "100" if ON_VERCEL else "300")) * 1024 * 1024
 MAX_TTS_CHARS = 300
 
 # Used when the voice list cannot be fetched.
@@ -39,7 +42,9 @@ app = FastAPI(title="HangulStudio", docs_url="/api/docs", openapi_url="/api/open
 def connect():
     if not DB_PATH.exists():
         raise HTTPException(503, f"Dictionary database not found at {DB_PATH}.")
-    db = sqlite3.connect(f"{DB_PATH.as_uri()}?mode=ro", uri=True)
+    # immutable: the file never changes while the server runs, and the
+    # filesystem may be read-only (Vercel), so SQLite needs no locks.
+    db = sqlite3.connect(f"{DB_PATH.as_uri()}?mode=ro&immutable=1", uri=True)
     db.row_factory = sqlite3.Row
     return closing(db)
 
@@ -264,7 +269,7 @@ async def tts(
             os.utime(path)
         except OSError:
             pass
-    return FileResponse(path, media_type="audio/mpeg", headers={"Cache-Control": "public, max-age=604800"})
+    return FileResponse(path, media_type="audio/mpeg", headers={"Cache-Control": "public, max-age=604800, s-maxage=31536000"})
 
 
 MAX_TRANSLATE_CHARS = 1000
@@ -292,12 +297,32 @@ async def translate(
     return {"source": source, "target": "en" if source == "ko" else "ko", "engine": engine, "text": result, "cached": hit}
 
 
+# Seconds a shared cache (Vercel's CDN, or a proxy) may keep each answer.
+# The answer depends only on the URL, and the dictionary changes only with a
+# new deploy. /api/random and /api/health must stay fresh.
+CDN_CACHE = {
+    "/api/search": 86400,
+    "/api/lookup": 86400,
+    "/api/entry/": 86400,
+    "/api/voices": 86400,
+    "/api/translate": 2592000,
+}
+
+
 @app.middleware("http")
-async def revalidate_app_files(request, call_next):
+async def cache_headers(request, call_next):
     response = await call_next(request)
-    if not request.url.path.startswith("/api/"):
+    path = request.url.path
+    if not path.startswith("/api/"):
         response.headers["Cache-Control"] = "no-cache"
+    elif "cache-control" not in response.headers:
+        seconds = next((s for p, s in CDN_CACHE.items() if path == p or (p.endswith("/") and path.startswith(p))), 0)
+        if request.method == "GET" and response.status_code == 200 and seconds:
+            response.headers["Cache-Control"] = f"public, max-age=300, s-maxage={seconds}"
+        else:
+            response.headers["Cache-Control"] = "no-store"
     return response
 
 
-app.mount("/", StaticFiles(directory=ROOT / "web", html=True), name="web")
+if not ON_VERCEL:
+    app.mount("/", StaticFiles(directory=ROOT / "web", html=True), name="web")

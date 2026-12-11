@@ -49,6 +49,29 @@ listed as "(not set up)" and says what it needs.
 Every translation is kept on the server (the `translations` volume, up to 20,000),
 so asking again is instant and needs no internet.
 
+## Deploy to Vercel
+
+Import the repository in Vercel (or run `vercel deploy`). `vercel.json` sets
+everything up; there are no settings to change.
+
+- **Build:** `scripts/vercel-build.sh` downloads the dictionary and builds the
+  database, as the Docker build does. It takes a few minutes. If
+  `data/dictionary.sqlite` already exists (when deploying from your own computer
+  with the Vercel CLI), it is used as it is.
+- **Site:** Vercel serves `web/` itself. Every `/api/…` request goes to the
+  FastAPI app through `api/index.py`.
+- **DeepL:** add `DEEPL_API_KEY` under Project → Settings → Environment Variables.
+- **Argos:** not available. It is too big for a Vercel function, so the dropdown
+  marks it as not set up.
+- **Caching:** a Vercel function can only write to `/tmp`, which is lost when the
+  function stops, so the server's audio and translation caches last only a while.
+  Instead, Vercel's CDN keeps speech for a year, translations for 30 days and
+  dictionary answers for a day. Each browser also keeps audio for saved words, as
+  usual (Vercel serves https, so this works on any device).
+- **Open to anyone:** there is no login. Anyone with the address can use your
+  speech and translation, and DeepL counts their use against your key. Turn on
+  Vercel's Deployment Protection if you want it private.
+
 ## Without Docker
 
 Needs Python 3.10 or newer and git.
@@ -94,6 +117,7 @@ DICT_REF=<newer commit of spellcheck-ko/korean-dict-nikl> docker compose up -d -
 
 ```
 server/app.py                search, speech and static files
+api/index.py                 Vercel entry point (vercel.json, scripts/vercel-build.sh)
 server/translate.py          Google, DeepL and Argos translation, with a cache
 scripts/build_dictionary.py  XML to SQLite
 web/                         the app (plain HTML, CSS and JavaScript, no build step)

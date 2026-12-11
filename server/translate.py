@@ -19,7 +19,8 @@ import aiohttp
 
 log = logging.getLogger("uvicorn.error")
 
-CACHE_DB = Path(os.environ.get("TRANSLATION_CACHE", "/data/translations/cache.sqlite"))
+ON_VERCEL = bool(os.environ.get("VERCEL"))
+CACHE_DB = Path(os.environ.get("TRANSLATION_CACHE", "/tmp/hangulstudio/translations.sqlite" if ON_VERCEL else "/data/translations/cache.sqlite"))
 DEEPL_KEY = os.environ.get("DEEPL_API_KEY", "").strip()
 TIMEOUT = aiohttp.ClientTimeout(total=15)
 MAX_CACHED = 20000
@@ -79,6 +80,8 @@ def argos_status():
     try:
         import argostranslate.translate as argos  # noqa: PLC0415 - optional dependency
     except ImportError:
+        if ON_VERCEL:
+            return "Argos runs on your own server only: it is too big for Vercel."
         return "Argos Translate is not installed. Rebuild with WITH_ARGOS=1."
     codes = {lang.code: lang for lang in argos.get_installed_languages()}
     if "ko" not in codes or "en" not in codes:

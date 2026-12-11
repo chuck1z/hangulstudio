@@ -1,0 +1,11 @@
+# Not part of the deployed site. (The Dockerfile stays: the build reads DICT_REF from it.)
+backups/
+materi/
+tests/
+data/tts/
+data/translations*
+.venv/
+**/__pycache__/
+docker-compose.yml
+.dockerignore
+.DS_Store
