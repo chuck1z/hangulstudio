@@ -1,0 +1,5249 @@
+{
+ "app": "HangulStudio",
+ "version": 1,
+ "exportedAt": "2026-12-11T01:44:12+00:00",
+ "saved": {
+  "27500": {
+   "id": 27500,
+   "word": "가다",
+   "pos": "verb",
+   "gloss": "go; travel",
+   "level": 1,
+   "pron": "가다",
+   "forms": [
+    [
+     "가는",
+     []
+    ],
+    [
+     "가",
+     []
+    ],
+    [
+     "가니",
+     []
+    ],
+    [
+     "갑니다",
+     []
+    ]
+   ],
+   "homonym": 1,
+   "roman": "",
+   "definition": "To move from one place to another place.",
+   "savedAt": 1796953452685
+  },
+  "69514": {
+   "id": 69514,
+   "word": "오다",
+   "pos": "verb",
+   "gloss": "come",
+   "level": 1,
+   "pron": "오다",
+   "forms": [
+    [
+     "오는",
+     []
+    ],
+    [
+     "와",
+     []
+    ],
+    [
+     "오니",
+     []
+    ],
+    [
+     "옵니다",
+     []
+    ]
+   ],
+   "homonym": 1,
+   "roman": "",
+   "definition": "For something to move from another place to here.",
+   "savedAt": 1796953451685
+  },
+  "69511": {
+   "id": 69511,
+   "word": "자다",
+   "pos": "verb",
+   "gloss": "sleep",
+   "level": 1,
+   "pron": "자다",
+   "forms": [
+    [
+     "자는",
+     []
+    ],
+    [
+     "자",
+     []
+    ],
+    [
+     "자니",
+     []
+    ],
+    [
+     "잡니다",
+     []
+    ]
+   ],
+   "homonym": 0,
+   "roman": "",
+   "definition": "To be in the state of taking a rest for a period of time with one's eyes closed and mental activities suspended.",
+   "savedAt": 1796953450685
+  },
+  "49419": {
+   "id": 49419,
+   "word": "사다",
+   "pos": "verb",
+   "gloss": "buy; purchase; get",
+   "level": 1,
+   "pron": "사다",
+   "forms": [
+    [
+     "사는",
+     []
+    ],
+    [
+     "사",
+     []
+    ],
+    [
+     "사니",
+     []
+    ],
+    [
+     "삽니다",
+     []
+    ]
+   ],
+   "homonym": 0,
+   "roman": "",
+   "definition": "To get ownership of an item, right, etc., by paying for it.",
+   "savedAt": 1796953449685
+  },
+  "61190": {
+   "id": 61190,
+   "word": "보다",
+   "pos": "verb",
+   "gloss": "see; look at; notice",
+   "level": 1,
+   "pron": "보다",
+   "forms": [
+    [
+     "보아",
+     [
+      "봐"
+     ]
+    ],
+    [
+     "보니",
+     []
+    ]
+   ],
+   "homonym": 1,
+   "roman": "",
+   "definition": "To perceive with eyes the existence or appearance of an object.",
+   "savedAt": 1796953448685
+  },
+  "69579": {
+   "id": 69579,
+   "word": "살다",
+   "pos": "verb",
+   "gloss": "live; be alive",
+   "level": 1,
+   "pron": "살ː다",
+   "forms": [
+    [
+     "사는",
+     []
+    ],
+    [
+     "살아",
+     []
+    ],
+    [
+     "사니",
+     []
+    ],
+    [
+     "삽니다",
+     []
+    ]
+   ],
+   "homonym": 0,
+   "roman": "",
+   "definition": "To be alive.",
+   "savedAt": 1796953447685
+  },
+  "58272": {
+   "id": 58272,
+   "word": "먹다",
+   "pos": "verb",
+   "gloss": "eat; have; consume; take",
+   "level": 1,
+   "pron": "먹따",
+   "forms": [
+    [
+     "먹는",
+     []
+    ],
+    [
+     "먹어",
+     []
+    ],
+    [
+     "먹으니",
+     []
+    ],
+    [
+     "먹습니다",
+     []
+    ]
+   ],
+   "homonym": 2,
+   "roman": "",
+   "definition": "To put food into one's mouth and take it in one's stomach.",
+   "savedAt": 1796953446685
+  },
+  "68752": {
+   "id": 68752,
+   "word": "읽다",
+   "pos": "verb",
+   "gloss": "read; read out",
+   "level": 1,
+   "pron": "익따",
+   "forms": [
+    [
+     "읽어",
+     []
+    ],
+    [
+     "읽으니",
+     []
+    ],
+    [
+     "읽고",
+     []
+    ],
+    [
+     "읽는",
+     []
+    ],
+    [
+     "읽지",
+     []
+    ]
+   ],
+   "homonym": 0,
+   "roman": "",
+   "definition": "To see written words or letters, and utter them as they are pronounced.",
+   "savedAt": 1796953445685
+  },
+  "60317": {
+   "id": 60317,
+   "word": "만들다",
+   "pos": "verb",
+   "gloss": "make; create; produce; manufacture",
+   "level": 1,
+   "pron": "만들다",
+   "forms": [
+    [
+     "만드는",
+     []
+    ],
+    [
+     "만들어",
+     []
+    ],
+    [
+     "만드니",
+     []
+    ],
+    [
+     "만듭니다",
+     []
+    ]
+   ],
+   "homonym": 0,
+   "roman": "",
+   "definition": "To create something that did not exist, using one's power or skill.",
+   "savedAt": 1796953444685
+  },
+  "23394": {
+   "id": 23394,
+   "word": "공부하다",
+   "pos": "verb",
+   "gloss": "study",
+   "level": 1,
+   "pron": "공부하다",
+   "forms": [
+    [
+     "공부하는",
+     []
+    ],
+    [
+     "공부하여",
+     []
+    ],
+    [
+     "공부하니",
+     []
+    ],
+    [
+     "공부합니다",
+     []
+    ]
+   ],
+   "homonym": 0,
+   "roman": "",
+   "definition": "To gain knowledge by learning studies or techniques.",
+   "savedAt": 1796953443685
+  },
+  "62743": {
+   "id": 62743,
+   "word": "사랑하다",
+   "pos": "verb",
+   "gloss": "love",
+   "level": 1,
+   "pron": "사랑하다",
+   "forms": [
+    [
+     "사랑하는",
+     []
+    ],
+    [
+     "사랑하여",
+     []
+    ],
+    [
+     "사랑하니",
+     []
+    ],
+    [
+     "사랑합니다",
+     []
+    ]
+   ],
+   "homonym": 0,
+   "roman": "",
+   "definition": "To be sexually attracted to someone and like him/her very much.",
+   "savedAt": 1796953442685
+  },
+  "57309": {
+   "id": 57309,
+   "word": "일하다",
+   "pos": "verb",
+   "gloss": "work; labor",
+   "level": 1,
+   "pron": "일ː하다",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "To use one's body or mind to achieve something.",
+   "savedAt": 1796953441685
+  },
+  "62088": {
+   "id": 62088,
+   "word": "배우다",
+   "pos": "verb",
+   "gloss": "learn",
+   "level": 1,
+   "pron": "배우다",
+   "forms": [
+    [
+     "배우는",
+     []
+    ],
+    [
+     "배우어",
+     [
+      "배워"
+     ]
+    ],
+    [
+     "배우니",
+     []
+    ],
+    [
+     "배웁니다",
+     []
+    ]
+   ],
+   "homonym": 0,
+   "roman": "",
+   "definition": "To obtain new knowledge.",
+   "savedAt": 1796953440685
+  },
+  "65172": {
+   "id": 65172,
+   "word": "쓰다",
+   "pos": "verb",
+   "gloss": "write",
+   "level": 1,
+   "pron": "쓰다",
+   "forms": [
+    [
+     "써",
+     []
+    ],
+    [
+     "쓰니",
+     []
+    ]
+   ],
+   "homonym": 1,
+   "roman": "",
+   "definition": "To write some letters by drawing strokes on paper with a writing instrument such as a pencil, pen, etc.",
+   "savedAt": 1796953439685
+  },
+  "74124": {
+   "id": 74124,
+   "word": "뛰다",
+   "pos": "verb",
+   "gloss": "run; race; dash",
+   "level": 1,
+   "pron": "뛰다",
+   "forms": [
+    [
+     "뛰어",
+     []
+    ],
+    [
+     "뛰니",
+     []
+    ]
+   ],
+   "homonym": 2,
+   "roman": "",
+   "definition": "To move forward in quick steps.",
+   "savedAt": 1796953438685
+  },
+  "53746": {
+   "id": 53746,
+   "word": "떠나다",
+   "pos": "verb",
+   "gloss": "leave; depart",
+   "level": 1,
+   "pron": "떠나다",
+   "forms": [
+    [
+     "떠나",
+     []
+    ],
+    [
+     "떠나니",
+     []
+    ]
+   ],
+   "homonym": 0,
+   "roman": "",
+   "definition": "To move from a place where one has been to another place.",
+   "savedAt": 1796953437685
+  },
+  "73443": {
+   "id": 73443,
+   "word": "끄다",
+   "pos": "verb",
+   "gloss": "put out; extinguish",
+   "level": 1,
+   "pron": "끄다",
+   "forms": [
+    [
+     "꺼",
+     []
+    ],
+    [
+     "끄니",
+     []
+    ]
+   ],
+   "homonym": 0,
+   "roman": "",
+   "definition": "To stop a fire from burning.",
+   "savedAt": 1796953436685
+  },
+  "17191": {
+   "id": 17191,
+   "word": "씻다",
+   "pos": "verb",
+   "gloss": "wash",
+   "level": 1,
+   "pron": "씯따",
+   "forms": [
+    [
+     "씻어",
+     []
+    ],
+    [
+     "씻으니",
+     []
+    ],
+    [
+     "씻는",
+     []
+    ]
+   ],
+   "homonym": 0,
+   "roman": "",
+   "definition": "To clean something by removing dirt or grime.",
+   "savedAt": 1796953435685
+  },
+  "57320": {
+   "id": 57320,
+   "word": "찾다",
+   "pos": "verb",
+   "gloss": "find; look for",
+   "level": 1,
+   "pron": "찯따",
+   "forms": [
+    [
+     "찾아",
+     []
+    ],
+    [
+     "찾으니",
+     []
+    ],
+    [
+     "찾는",
+     []
+    ]
+   ],
+   "homonym": 0,
+   "roman": "",
+   "definition": "To look here and there in order to gain something or find someone, or to gain something or find someone.",
+   "savedAt": 1796953434685
+  },
+  "17314": {
+   "id": 17314,
+   "word": "결혼하다",
+   "pos": "verb",
+   "gloss": "marry",
+   "level": 1,
+   "pron": "결혼하다",
+   "forms": [
+    [
+     "결혼하는",
+     []
+    ],
+    [
+     "결혼하여",
+     []
+    ],
+    [
+     "결혼하니",
+     []
+    ],
+    [
+     "결혼합니다",
+     []
+    ]
+   ],
+   "homonym": 0,
+   "roman": "",
+   "definition": "For a man and a woman to become a legally married couple.",
+   "savedAt": 1796953433685
+  },
+  "27929": {
+   "id": 27929,
+   "word": "좋아하다",
+   "pos": "verb",
+   "gloss": "like",
+   "level": 1,
+   "pron": "조ː아하다",
+   "forms": [
+    [
+     "좋아하여",
+     [
+      "좋아해"
+     ]
+    ],
+    [
+     "좋아하니",
+     []
+    ]
+   ],
+   "homonym": 0,
+   "roman": "",
+   "definition": "To have good feelings toward something.",
+   "savedAt": 1796953432685
+  },
+  "74104": {
+   "id": 74104,
+   "word": "듣다",
+   "pos": "verb",
+   "gloss": "hear",
+   "level": 1,
+   "pron": "듣따",
+   "forms": [
+    [
+     "듣는",
+     []
+    ],
+    [
+     "들어",
+     []
+    ],
+    [
+     "들으니",
+     []
+    ],
+    [
+     "듣습니다",
+     []
+    ]
+   ],
+   "homonym": 1,
+   "roman": "",
+   "definition": "To sense a sound with ears.",
+   "savedAt": 1796953431685
+  },
+  "69471": {
+   "id": 69471,
+   "word": "묻다",
+   "pos": "verb",
+   "gloss": "ask; inquire; interrogate",
+   "level": 1,
+   "pron": "묻ː따",
+   "forms": [
+    [
+     "물어",
+     []
+    ],
+    [
+     "물으니",
+     []
+    ],
+    [
+     "묻고",
+     []
+    ]
+   ],
+   "homonym": 3,
+   "roman": "",
+   "definition": "To say something, demanding an answer or explanation.",
+   "savedAt": 1796953430685
+  },
+  "29667": {
+   "id": 29667,
+   "word": "걷다",
+   "pos": "verb",
+   "gloss": "walk",
+   "level": 1,
+   "pron": "걷ː따",
+   "forms": [
+    [
+     "걷는",
+     []
+    ],
+    [
+     "걸어",
+     []
+    ],
+    [
+     "걸으니",
+     []
+    ],
+    [
+     "걷습니다",
+     []
+    ]
+   ],
+   "homonym": 2,
+   "roman": "",
+   "definition": "To lift one's feet, one foot at a time, from the ground and change their positions.",
+   "savedAt": 1796953429685
+  },
+  "69478": {
+   "id": 69478,
+   "word": "믿다",
+   "pos": "verb",
+   "gloss": "believe; trust",
+   "level": 1,
+   "pron": "믿따",
+   "forms": [
+    [
+     "믿어",
+     []
+    ],
+    [
+     "믿으니",
+     []
+    ],
+    [
+     "믿는",
+     []
+    ]
+   ],
+   "homonym": 0,
+   "roman": "",
+   "definition": "To think of something as being right or true.",
+   "savedAt": 1796953428685
+  },
+  "66636": {
+   "id": 66636,
+   "word": "받다",
+   "pos": "verb",
+   "gloss": "receive; get",
+   "level": 1,
+   "pron": "받따",
+   "forms": [
+    [
+     "받아",
+     []
+    ],
+    [
+     "받으니",
+     []
+    ],
+    [
+     "받는",
+     []
+    ]
+   ],
+   "homonym": 1,
+   "roman": "",
+   "definition": "To take something that someone else has given or sent.",
+   "savedAt": 1796953427685
+  },
+  "57289": {
+   "id": 57289,
+   "word": "닫다",
+   "pos": "verb",
+   "gloss": "shut",
+   "level": 1,
+   "pron": "닫따",
+   "forms": [
+    [
+     "닫아",
+     []
+    ],
+    [
+     "닫으니",
+     []
+    ],
+    [
+     "닫는",
+     []
+    ]
+   ],
+   "homonym": 0,
+   "roman": "",
+   "definition": "To close something that is opened, such as the door, lid, drawer, etc., by moving it back to its original position.",
+   "savedAt": 1796953426685
+  },
+  "66591": {
+   "id": 66591,
+   "word": "만나다",
+   "pos": "verb",
+   "gloss": "meet; join",
+   "level": 1,
+   "pron": "만나다",
+   "forms": [
+    [
+     "만나",
+     []
+    ],
+    [
+     "만나니",
+     []
+    ]
+   ],
+   "homonym": 0,
+   "roman": "",
+   "definition": "For a line, road, river, etc. to adjoin or be connected with each other.",
+   "savedAt": 1796953425685
+  },
+  "70378": {
+   "id": 70378,
+   "word": "잡다",
+   "pos": "verb",
+   "gloss": "hold; grab; seize",
+   "level": 1,
+   "pron": "잡따",
+   "forms": [
+    [
+     "잡는",
+     []
+    ],
+    [
+     "잡아",
+     []
+    ],
+    [
+     "잡으니",
+     []
+    ],
+    [
+     "잡습니다",
+     []
+    ]
+   ],
+   "homonym": 0,
+   "roman": "",
+   "definition": "To hold something in one's hand and not let it go.",
+   "savedAt": 1796953424685
+  },
+  "17174": {
+   "id": 17174,
+   "word": "입다",
+   "pos": "verb",
+   "gloss": "wear; be dressed; put on",
+   "level": 1,
+   "pron": "입따",
+   "forms": [
+    [
+     "입어",
+     []
+    ],
+    [
+     "입으니",
+     []
+    ],
+    [
+     "입는",
+     []
+    ]
+   ],
+   "homonym": 0,
+   "roman": "",
+   "definition": "To hang or drape clothes on or around one's body.",
+   "savedAt": 1796953423685
+  },
+  "88353": {
+   "id": 88353,
+   "word": "놀다",
+   "pos": "verb",
+   "gloss": "play; have fun",
+   "level": 1,
+   "pron": "놀ː다",
+   "forms": [
+    [
+     "노는",
+     []
+    ],
+    [
+     "놀아",
+     []
+    ],
+    [
+     "노니",
+     []
+    ],
+    [
+     "놉니다",
+     []
+    ]
+   ],
+   "homonym": 0,
+   "roman": "",
+   "definition": "To have a good time while playing.",
+   "savedAt": 1796953422685
+  },
+  "64513": {
+   "id": 64513,
+   "word": "노래하다",
+   "pos": "verb",
+   "gloss": "sing",
+   "level": 1,
+   "pron": "노래하다",
+   "forms": [
+    [
+     "노래하는",
+     []
+    ],
+    [
+     "노래하여",
+     []
+    ],
+    [
+     "노래하니",
+     []
+    ],
+    [
+     "노래합니다",
+     []
+    ]
+   ],
+   "homonym": 0,
+   "roman": "",
+   "definition": "To sing music with lyrics out loud.",
+   "savedAt": 1796953421685
+  },
+  "17203": {
+   "id": 17203,
+   "word": "돕다",
+   "pos": "verb",
+   "gloss": "help; assist",
+   "level": 1,
+   "pron": "돕ː따",
+   "forms": [
+    [
+     "도와",
+     []
+    ],
+    [
+     "도우니",
+     []
+    ],
+    [
+     "돕는",
+     []
+    ]
+   ],
+   "homonym": 0,
+   "roman": "",
+   "definition": "To help someone with his/her work or do something that supports him/her.",
+   "savedAt": 1796953420685
+  },
+  "64682": {
+   "id": 64682,
+   "word": "마시다",
+   "pos": "verb",
+   "gloss": "drink",
+   "level": 1,
+   "pron": "마시다",
+   "forms": [
+    [
+     "마시어",
+     []
+    ],
+    [
+     "마시니",
+     []
+    ]
+   ],
+   "homonym": 0,
+   "roman": "",
+   "definition": "To make liquid such as water, etc., pass down one's throat.",
+   "savedAt": 1796953419685
+  },
+  "62264": {
+   "id": 62264,
+   "word": "기다리다",
+   "pos": "verb",
+   "gloss": "wait",
+   "level": 1,
+   "pron": "기다리다",
+   "forms": [
+    [
+     "기다리어",
+     []
+    ],
+    [
+     "기다리니",
+     []
+    ]
+   ],
+   "homonym": 0,
+   "roman": "",
+   "definition": "To spend time until a person or time comes or a certain event is realized.",
+   "savedAt": 1796953418685
+  },
+  "73353": {
+   "id": 73353,
+   "word": "내리다",
+   "pos": "verb",
+   "gloss": "fall; descend",
+   "level": 1,
+   "pron": "내리다",
+   "forms": [
+    [
+     "내리어",
+     []
+    ],
+    [
+     "내리니",
+     []
+    ]
+   ],
+   "homonym": 0,
+   "roman": "",
+   "definition": "To snow, rain, etc.",
+   "savedAt": 1796953417685
+  },
+  "71285": {
+   "id": 71285,
+   "word": "쓰다",
+   "pos": "verb",
+   "gloss": "use; work with; make use of",
+   "level": 1,
+   "pron": "쓰다",
+   "forms": [
+    [
+     "쓰는",
+     []
+    ],
+    [
+     "써",
+     []
+    ],
+    [
+     "쓰니",
+     []
+    ],
+    [
+     "씁니다",
+     []
+    ]
+   ],
+   "homonym": 3,
+   "roman": "",
+   "definition": "To take a certain material, tool, method, etc., to do something.",
+   "savedAt": 1796953416685
+  },
+  "61811": {
+   "id": 61811,
+   "word": "산책하다",
+   "pos": "verb",
+   "gloss": "walk; stroll",
+   "level": 1,
+   "pron": "산ː채카다",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "To walk slowly around a nearby place for rest or health.",
+   "savedAt": 1796953415685
+  },
+  "66586": {
+   "id": 66586,
+   "word": "크다",
+   "pos": "adjective",
+   "gloss": "big; large",
+   "level": 1,
+   "pron": "크다",
+   "forms": [
+    [
+     "큰",
+     []
+    ],
+    [
+     "커",
+     []
+    ],
+    [
+     "크니",
+     []
+    ],
+    [
+     "큽니다",
+     []
+    ]
+   ],
+   "homonym": 2,
+   "roman": "",
+   "definition": "A length, width, height, volume, etc., exceeding an ordinary degree.",
+   "savedAt": 1796953414685
+  },
+  "69513": {
+   "id": 69513,
+   "word": "작다",
+   "pos": "adjective",
+   "gloss": "small; little",
+   "level": 1,
+   "pron": "작ː따",
+   "forms": [
+    [
+     "작은",
+     []
+    ],
+    [
+     "작아",
+     []
+    ],
+    [
+     "작으니",
+     []
+    ],
+    [
+     "작습니다",
+     []
+    ]
+   ],
+   "homonym": 0,
+   "roman": "",
+   "definition": "Lower than others or average in length, area, volume, etc.",
+   "savedAt": 1796953413685
+  },
+  "69295": {
+   "id": 69295,
+   "word": "많다",
+   "pos": "adjective",
+   "gloss": "plentiful; many; a lot of",
+   "level": 1,
+   "pron": "만ː타",
+   "forms": [
+    [
+     "많은",
+     []
+    ],
+    [
+     "많아",
+     []
+    ],
+    [
+     "많으니",
+     []
+    ],
+    [
+     "많습니다",
+     []
+    ],
+    [
+     "많고",
+     []
+    ],
+    [
+     "많지",
+     []
+    ]
+   ],
+   "homonym": 0,
+   "roman": "",
+   "definition": "A number, amount, etc., exceeding a certain standard.",
+   "savedAt": 1796953412685
+  },
+  "79033": {
+   "id": 79033,
+   "word": "좋다",
+   "pos": "adjective",
+   "gloss": "good; great; excellent",
+   "level": 1,
+   "pron": "조ː타",
+   "forms": [
+    [
+     "좋은",
+     []
+    ],
+    [
+     "좋아",
+     []
+    ],
+    [
+     "좋으니",
+     []
+    ],
+    [
+     "좋습니다",
+     []
+    ]
+   ],
+   "homonym": 0,
+   "roman": "",
+   "definition": "Excellent and satisfactory in features and content.",
+   "savedAt": 1796953411685
+  },
+  "72481": {
+   "id": 72481,
+   "word": "행복하다",
+   "pos": "adjective",
+   "gloss": "happy; content; joyful",
+   "level": 1,
+   "pron": "행ː보카다",
+   "forms": [
+    [
+     "행복한",
+     []
+    ],
+    [
+     "행복하여",
+     [
+      "행복해"
+     ]
+    ],
+    [
+     "행복하니",
+     []
+    ],
+    [
+     "행복합니다",
+     []
+    ]
+   ],
+   "homonym": 0,
+   "roman": "",
+   "definition": "Being delighted as one feels enough satisfaction or enjoyment in life.",
+   "savedAt": 1796953410685
+  },
+  "66318": {
+   "id": 66318,
+   "word": "비싸다",
+   "pos": "adjective",
+   "gloss": "expensive; costly",
+   "level": 1,
+   "pron": "비싸다",
+   "forms": [
+    [
+     "비싼",
+     []
+    ],
+    [
+     "비싸",
+     []
+    ],
+    [
+     "비싸니",
+     []
+    ],
+    [
+     "비쌉니다",
+     []
+    ]
+   ],
+   "homonym": 0,
+   "roman": "",
+   "definition": "The price of an object or the cost to do something being higher than the average.",
+   "savedAt": 1796953409685
+  },
+  "29718": {
+   "id": 29718,
+   "word": "싸다",
+   "pos": "adjective",
+   "gloss": "cheap",
+   "level": 1,
+   "pron": "싸다",
+   "forms": [
+    [
+     "싼",
+     []
+    ],
+    [
+     "싸",
+     []
+    ],
+    [
+     "싸니",
+     []
+    ],
+    [
+     "쌉니다",
+     []
+    ]
+   ],
+   "homonym": 3,
+   "roman": "",
+   "definition": "Lower than usual in price.",
+   "savedAt": 1796953408685
+  },
+  "71578": {
+   "id": 71578,
+   "word": "짜다",
+   "pos": "adjective",
+   "gloss": "salty",
+   "level": 1,
+   "pron": "짜다",
+   "forms": [
+    [
+     "짠",
+     []
+    ],
+    [
+     "짜",
+     []
+    ],
+    [
+     "짜니",
+     []
+    ],
+    [
+     "짭니다",
+     []
+    ]
+   ],
+   "homonym": 3,
+   "roman": "",
+   "definition": "Tasting like salt.",
+   "savedAt": 1796953407685
+  },
+  "16488": {
+   "id": 16488,
+   "word": "쓰다",
+   "pos": "adjective",
+   "gloss": "bitter",
+   "level": 1,
+   "pron": "쓰다",
+   "forms": [
+    [
+     "쓴",
+     []
+    ],
+    [
+     "써",
+     []
+    ],
+    [
+     "쓰니",
+     []
+    ],
+    [
+     "씁니다",
+     []
+    ]
+   ],
+   "homonym": 4,
+   "roman": "",
+   "definition": "Tasting like medicine.",
+   "savedAt": 1796953406685
+  },
+  "89697": {
+   "id": 89697,
+   "word": "예쁘다",
+   "pos": "adjective",
+   "gloss": "pretty; beautiful; comely",
+   "level": 1,
+   "pron": "예ː쁘다",
+   "forms": [
+    [
+     "예쁜",
+     []
+    ],
+    [
+     "예뻐",
+     []
+    ],
+    [
+     "예쁘니",
+     []
+    ],
+    [
+     "예쁩니다",
+     []
+    ]
+   ],
+   "homonym": 0,
+   "roman": "",
+   "definition": "The appearance of someone or something looking good and beautiful.",
+   "savedAt": 1796953405685
+  },
+  "66248": {
+   "id": 66248,
+   "word": "바쁘다",
+   "pos": "adjective",
+   "gloss": "busy; hectic",
+   "level": 1,
+   "pron": "바쁘다",
+   "forms": [
+    [
+     "바쁜",
+     []
+    ],
+    [
+     "바빠",
+     []
+    ],
+    [
+     "바쁘니",
+     []
+    ],
+    [
+     "바쁩니다",
+     []
+    ]
+   ],
+   "homonym": 0,
+   "roman": "",
+   "definition": "Having no time to do other things because one has many things to do or has little time.",
+   "savedAt": 1796953404685
+  },
+  "26816": {
+   "id": 26816,
+   "word": "나쁘다",
+   "pos": "adjective",
+   "gloss": "bad",
+   "level": 1,
+   "pron": "나쁘다",
+   "forms": [
+    [
+     "나쁜",
+     []
+    ],
+    [
+     "나빠",
+     []
+    ],
+    [
+     "나쁘니",
+     []
+    ],
+    [
+     "나쁩니다",
+     []
+    ]
+   ],
+   "homonym": 0,
+   "roman": "",
+   "definition": "Not good.",
+   "savedAt": 1796953403685
+  },
+  "62239": {
+   "id": 62239,
+   "word": "아프다",
+   "pos": "adjective",
+   "gloss": "hurting; aching",
+   "level": 1,
+   "pron": "아프다",
+   "forms": [
+    [
+     "아픈",
+     []
+    ],
+    [
+     "아파",
+     []
+    ],
+    [
+     "아프니",
+     []
+    ],
+    [
+     "아픕니다",
+     []
+    ]
+   ],
+   "homonym": 0,
+   "roman": "",
+   "definition": "Feeling pain or suffering due to an injury or illness.",
+   "savedAt": 1796953402685
+  },
+  "65103": {
+   "id": 65103,
+   "word": "슬프다",
+   "pos": "adjective",
+   "gloss": "sad",
+   "level": 1,
+   "pron": "슬프다",
+   "forms": [
+    [
+     "슬픈",
+     []
+    ],
+    [
+     "슬퍼",
+     []
+    ],
+    [
+     "슬프니",
+     []
+    ],
+    [
+     "슬픕니다",
+     []
+    ]
+   ],
+   "homonym": 0,
+   "roman": "",
+   "definition": "Sad and sorrowful enough to make one cry.",
+   "savedAt": 1796953401685
+  },
+  "44484": {
+   "id": 44484,
+   "word": "덥다",
+   "pos": "adjective",
+   "gloss": "hot",
+   "level": 1,
+   "pron": "덥ː따",
+   "forms": [
+    [
+     "더운",
+     []
+    ],
+    [
+     "더워",
+     []
+    ],
+    [
+     "더우니",
+     []
+    ],
+    [
+     "덥습니다",
+     []
+    ]
+   ],
+   "homonym": 0,
+   "roman": "",
+   "definition": "For one's body to feel that the air is hot and the temperature high.",
+   "savedAt": 1796953400685
+  },
+  "66027": {
+   "id": 66027,
+   "word": "뜨겁다",
+   "pos": "adjective",
+   "gloss": "hot",
+   "level": 1,
+   "pron": "뜨겁따",
+   "forms": [
+    [
+     "뜨거운",
+     []
+    ],
+    [
+     "뜨거워",
+     []
+    ],
+    [
+     "뜨거우니",
+     []
+    ],
+    [
+     "뜨겁습니다",
+     []
+    ]
+   ],
+   "homonym": 0,
+   "roman": "",
+   "definition": "(temperature) High.",
+   "savedAt": 1796953399685
+  },
+  "72146": {
+   "id": 72146,
+   "word": "춥다",
+   "pos": "adjective",
+   "gloss": "cold",
+   "level": 1,
+   "pron": "춥따",
+   "forms": [
+    [
+     "추운",
+     []
+    ],
+    [
+     "추워",
+     []
+    ],
+    [
+     "추우니",
+     []
+    ],
+    [
+     "춥습니다",
+     []
+    ]
+   ],
+   "homonym": 0,
+   "roman": "",
+   "definition": "(temperature) Low.",
+   "savedAt": 1796953398685
+  },
+  "71730": {
+   "id": 71730,
+   "word": "차갑다",
+   "pos": "adjective",
+   "gloss": "cold",
+   "level": 1,
+   "pron": "차갑따",
+   "forms": [
+    [
+     "차가운",
+     []
+    ],
+    [
+     "차가워",
+     []
+    ],
+    [
+     "차가우니",
+     []
+    ],
+    [
+     "차갑습니다",
+     []
+    ]
+   ],
+   "homonym": 0,
+   "roman": "",
+   "definition": "The touch of something on one's skin being cold.",
+   "savedAt": 1796953397685
+  },
+  "62232": {
+   "id": 62232,
+   "word": "어렵다",
+   "pos": "adjective",
+   "gloss": "difficult; challenging",
+   "level": 1,
+   "pron": "어렵따",
+   "forms": [
+    [
+     "어려운",
+     []
+    ],
+    [
+     "어려워",
+     []
+    ],
+    [
+     "어려우니",
+     []
+    ],
+    [
+     "어렵습니다",
+     []
+    ]
+   ],
+   "homonym": 0,
+   "roman": "",
+   "definition": "Very complicated or hard to do.",
+   "savedAt": 1796953396685
+  },
+  "75801": {
+   "id": 75801,
+   "word": "좁다",
+   "pos": "adjective",
+   "gloss": "small",
+   "level": 1,
+   "pron": "좁따",
+   "forms": [
+    [
+     "좁은",
+     []
+    ],
+    [
+     "좁아",
+     []
+    ],
+    [
+     "좁으니",
+     []
+    ],
+    [
+     "좁습니다",
+     []
+    ]
+   ],
+   "homonym": 0,
+   "roman": "",
+   "definition": "A surface, floor, etc., being small in size.",
+   "savedAt": 1796953395685
+  },
+  "66314": {
+   "id": 66314,
+   "word": "쉽다",
+   "pos": "adjective",
+   "gloss": "easy",
+   "level": 1,
+   "pron": "쉽ː따",
+   "forms": [
+    [
+     "쉬운",
+     []
+    ],
+    [
+     "쉬워",
+     []
+    ],
+    [
+     "쉬우니",
+     []
+    ],
+    [
+     "쉽습니다",
+     []
+    ]
+   ],
+   "homonym": 0,
+   "roman": "",
+   "definition": "Not hard or difficult to do.",
+   "savedAt": 1796953394685
+  },
+  "70811": {
+   "id": 70811,
+   "word": "맛있다",
+   "pos": "adjective",
+   "gloss": "tasty; delicious",
+   "level": 1,
+   "pron": "마딛따",
+   "forms": [
+    [
+     "맛있는",
+     []
+    ],
+    [
+     "맛있어",
+     []
+    ],
+    [
+     "맛있으니",
+     []
+    ],
+    [
+     "맛있습니다",
+     []
+    ]
+   ],
+   "homonym": 0,
+   "roman": "",
+   "definition": "Tasting good.",
+   "savedAt": 1796953393685
+  },
+  "20041": {
+   "id": 20041,
+   "word": "고맙다",
+   "pos": "adjective",
+   "gloss": "thankful; grateful",
+   "level": 1,
+   "pron": "고ː맙따",
+   "forms": [
+    [
+     "고마운",
+     []
+    ],
+    [
+     "고마워",
+     []
+    ],
+    [
+     "고마우니",
+     []
+    ],
+    [
+     "고맙습니다",
+     []
+    ]
+   ],
+   "homonym": 0,
+   "roman": "",
+   "definition": "Pleased and wanting to return a favor to someone.",
+   "savedAt": 1796953392685
+  },
+  "73276": {
+   "id": 73276,
+   "word": "학교",
+   "pos": "noun",
+   "gloss": "school",
+   "level": 1,
+   "pron": "학꾜",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "An institution that educates students according to a specific purpose, curriculum, system, etc.",
+   "savedAt": 1796953391685
+  },
+  "66319": {
+   "id": 66319,
+   "word": "대학교",
+   "pos": "noun",
+   "gloss": "university; college",
+   "level": 1,
+   "pron": "대ː학꾜",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "An institution offering the last stage of school education attended by high school graduates, or the building and facilities accommodating this institution.",
+   "savedAt": 1796953390685
+  },
+  "72425": {
+   "id": 72425,
+   "word": "학원",
+   "pos": "noun",
+   "gloss": "school",
+   "level": 1,
+   "pron": "하권",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "An institution that educates students according to a specific purpose, curriculum, system, etc.",
+   "savedAt": 1796953389685
+  },
+  "31668": {
+   "id": 31668,
+   "word": "회사",
+   "pos": "noun",
+   "gloss": "company; corporation",
+   "level": 1,
+   "pron": "회ː사",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "A legal entity created together by many people to earn profits by running a certain business.",
+   "savedAt": 1796953388685
+  },
+  "71109": {
+   "id": 71109,
+   "word": "은행",
+   "pos": "noun",
+   "gloss": "bank",
+   "level": 1,
+   "pron": "은행",
+   "forms": [],
+   "homonym": 1,
+   "roman": "",
+   "definition": "An institute that keeps and manages the money people have deposited and lends it to those who need it.",
+   "savedAt": 1796953387685
+  },
+  "31486": {
+   "id": 31486,
+   "word": "우체국",
+   "pos": "noun",
+   "gloss": "post office",
+   "level": 1,
+   "pron": "우체국",
+   "forms": [
+    [
+     "우체국이",
+     []
+    ],
+    [
+     "우체국도",
+     []
+    ],
+    [
+     "우체국만",
+     []
+    ]
+   ],
+   "homonym": 0,
+   "roman": "",
+   "definition": "A public institution whose work involves delivering letters and packages, or managing monetary deposits, etc.",
+   "savedAt": 1796953386685
+  },
+  "63744": {
+   "id": 63744,
+   "word": "소방서",
+   "pos": "noun",
+   "gloss": "fire station",
+   "level": 2,
+   "pron": "소방서",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "A national agency that fights or puts out fires.",
+   "savedAt": 1796953385685
+  },
+  "28647": {
+   "id": 28647,
+   "word": "약국",
+   "pos": "noun",
+   "gloss": "pharmacy",
+   "level": 1,
+   "pron": "약꾹",
+   "forms": [
+    [
+     "약국이",
+     []
+    ],
+    [
+     "약국도",
+     []
+    ],
+    [
+     "약국만",
+     []
+    ]
+   ],
+   "homonym": 0,
+   "roman": "",
+   "definition": "A place where pharmacists prepare or sell medicine.",
+   "savedAt": 1796953384685
+  },
+  "15431": {
+   "id": 15431,
+   "word": "미용실",
+   "pos": "noun",
+   "gloss": "beauty parlor; beauty salon",
+   "level": 1,
+   "pron": "미ː용실",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "A place that people go to have their hair cut, dyed, or permed, or to receive makeup service.",
+   "savedAt": 1796953383685
+  },
+  "30211": {
+   "id": 30211,
+   "word": "화장실",
+   "pos": "noun",
+   "gloss": "toilet; restroom; bathroom",
+   "level": 1,
+   "pron": "화장실",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "A place with facilities for defecating or urinating.",
+   "savedAt": 1796953382685
+  },
+  "17193": {
+   "id": 17193,
+   "word": "시장",
+   "pos": "noun",
+   "gloss": "market",
+   "level": 1,
+   "pron": "시ː장",
+   "forms": [],
+   "homonym": 2,
+   "roman": "",
+   "definition": "A place for selling and buying a variety of products.",
+   "savedAt": 1796953381685
+  },
+  "25620": {
+   "id": 25620,
+   "word": "공항",
+   "pos": "noun",
+   "gloss": "airport",
+   "level": 1,
+   "pron": "공항",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "A place for airplanes to land and take off.",
+   "savedAt": 1796953380685
+  },
+  "14804": {
+   "id": 14804,
+   "word": "동물원",
+   "pos": "noun",
+   "gloss": "zoo",
+   "level": 1,
+   "pron": "동ː무뤈",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "A place that cages and raises all kinds of animals and allows people to look at them.",
+   "savedAt": 1796953379685
+  },
+  "72162": {
+   "id": 72162,
+   "word": "카페",
+   "pos": "noun",
+   "gloss": "cafe; coffee shop",
+   "level": 1,
+   "pron": "",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "A shop where coffee, tea, light snacks, etc., are sold.",
+   "savedAt": 1796953378685
+  },
+  "70743": {
+   "id": 70743,
+   "word": "도시",
+   "pos": "noun",
+   "gloss": "city",
+   "level": 1,
+   "pron": "도시",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "An area where many people live and which is the center of politics, economics, and culture.",
+   "savedAt": 1796953377685
+  },
+  "70052": {
+   "id": 70052,
+   "word": "호주",
+   "pos": "noun",
+   "gloss": "Australia",
+   "level": 0,
+   "pron": "호주",
+   "forms": [],
+   "homonym": 2,
+   "roman": "",
+   "definition": "Another name used in Korea for Australia, a country that makes up most of Oceania.",
+   "savedAt": 1796953376685
+  },
+  "70029": {
+   "id": 70029,
+   "word": "한국",
+   "pos": "noun",
+   "gloss": "Korea",
+   "level": 0,
+   "pron": "한ː국",
+   "forms": [
+    [
+     "한국이",
+     []
+    ],
+    [
+     "한국도",
+     []
+    ],
+    [
+     "한국만",
+     []
+    ]
+   ],
+   "homonym": 0,
+   "roman": "",
+   "definition": "A country located in East Asia; it consists of the Korean Peninsula and affiliated islands; divided into South Korea and North Korea since the 1953 ceasefire agreement, it is called either the Republic of Korea or South Korea; the official language is Korean and the capital is Seoul.",
+   "savedAt": 1796953375685
+  },
+  "71358": {
+   "id": 71358,
+   "word": "집",
+   "pos": "noun",
+   "gloss": "house",
+   "level": 1,
+   "pron": "집",
+   "forms": [
+    [
+     "집이",
+     []
+    ],
+    [
+     "집도",
+     []
+    ],
+    [
+     "집만",
+     []
+    ]
+   ],
+   "homonym": 1,
+   "roman": "",
+   "definition": "A structure built by a human or animal to serve as protection from cold, heat, etc., and as a place to live in.",
+   "savedAt": 1796953374685
+  },
+  "29724": {
+   "id": 29724,
+   "word": "방",
+   "pos": "noun",
+   "gloss": "room",
+   "level": 1,
+   "pron": "방",
+   "forms": [],
+   "homonym": 1,
+   "roman": "",
+   "definition": "A space enclosed by walls for residential or business purposes.",
+   "savedAt": 1796953373685
+  },
+  "26891": {
+   "id": 26891,
+   "word": "운동장",
+   "pos": "noun",
+   "gloss": "playground; sports field",
+   "level": 1,
+   "pron": "운ː동장",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "A wide yard equipped with a variety of apparatus and facilities for sports or play.",
+   "savedAt": 1796953372685
+  },
+  "25960": {
+   "id": 25960,
+   "word": "경찰서",
+   "pos": "noun",
+   "gloss": "police station",
+   "level": 1,
+   "pron": "경ː찰써",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "A government office responsible for the police administration of a region.",
+   "savedAt": 1796953371685
+  },
+  "24163": {
+   "id": 24163,
+   "word": "서점",
+   "pos": "noun",
+   "gloss": "bookstore",
+   "level": 1,
+   "pron": "서점",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "A store that sells books.",
+   "savedAt": 1796953370685
+  },
+  "62271": {
+   "id": 62271,
+   "word": "병원",
+   "pos": "noun",
+   "gloss": "hospital; clinic",
+   "level": 1,
+   "pron": "병ː원",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "An institution with facilities and doctors and nurses to treat sick people.",
+   "savedAt": 1796953369685
+  },
+  "40295": {
+   "id": 40295,
+   "word": "도서관",
+   "pos": "noun",
+   "gloss": "library",
+   "level": 1,
+   "pron": "도서관",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "A facility with lots of books and materials for people to borrow and read or study.",
+   "savedAt": 1796953368685
+  },
+  "26844": {
+   "id": 26844,
+   "word": "백화점",
+   "pos": "noun",
+   "gloss": "department store",
+   "level": 1,
+   "pron": "배콰점",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "A large retail store divided into departments selling a great many kinds of goods in one building.",
+   "savedAt": 1796953367685
+  },
+  "31849": {
+   "id": 31849,
+   "word": "공원",
+   "pos": "noun",
+   "gloss": "park",
+   "level": 1,
+   "pron": "공원",
+   "forms": [],
+   "homonym": 2,
+   "roman": "",
+   "definition": "A large place with grass, trees, and flowers where people can rest and do light exercise.",
+   "savedAt": 1796953366685
+  },
+  "40105": {
+   "id": 40105,
+   "word": "노래방",
+   "pos": "noun",
+   "gloss": "noraebang; singing room",
+   "level": 1,
+   "pron": "노래방",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "A place furnished with a karaoke machine so that people can sing to lyrics.",
+   "savedAt": 1796953365685
+  },
+  "36693": {
+   "id": 36693,
+   "word": "식당",
+   "pos": "noun",
+   "gloss": "cafeteria; restaurant",
+   "level": 1,
+   "pron": "식땅",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "A place for eating meals within a building.",
+   "savedAt": 1796953364685
+  },
+  "71462": {
+   "id": 71462,
+   "word": "위",
+   "pos": "noun",
+   "gloss": "top; higher part",
+   "level": 1,
+   "pron": "위",
+   "forms": [],
+   "homonym": 1,
+   "roman": "",
+   "definition": "A higher position than a certain standard; a higher position than the middle.",
+   "savedAt": 1796953363685
+  },
+  "71288": {
+   "id": 71288,
+   "word": "아래",
+   "pos": "noun",
+   "gloss": "bottom; lower part",
+   "level": 1,
+   "pron": "아래",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "A lower position than a certain standard.",
+   "savedAt": 1796953362685
+  },
+  "66592": {
+   "id": 66592,
+   "word": "밑",
+   "pos": "noun",
+   "gloss": "bottom",
+   "level": 1,
+   "pron": "믿",
+   "forms": [
+    [
+     "밑이",
+     []
+    ],
+    [
+     "밑을",
+     []
+    ],
+    [
+     "밑만",
+     []
+    ]
+   ],
+   "homonym": 0,
+   "roman": "",
+   "definition": "The lower part of something.",
+   "savedAt": 1796953361685
+  },
+  "88648": {
+   "id": 88648,
+   "word": "앞",
+   "pos": "noun",
+   "gloss": "front",
+   "level": 1,
+   "pron": "압",
+   "forms": [
+    [
+     "앞이",
+     []
+    ],
+    [
+     "앞도",
+     []
+    ],
+    [
+     "앞만",
+     []
+    ]
+   ],
+   "homonym": 0,
+   "roman": "",
+   "definition": "The direction or place one is facing.",
+   "savedAt": 1796953360685
+  },
+  "67477": {
+   "id": 67477,
+   "word": "뒤",
+   "pos": "noun",
+   "gloss": "back",
+   "level": 1,
+   "pron": "뒤ː",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "The direction that is opposite of the one that someone or something is facing.",
+   "savedAt": 1796953359685
+  },
+  "30191": {
+   "id": 30191,
+   "word": "왼쪽",
+   "pos": "noun",
+   "gloss": "left; left side",
+   "level": 1,
+   "pron": "왼ː쪽",
+   "forms": [
+    [
+     "왼쪽이",
+     []
+    ],
+    [
+     "왼쪽도",
+     []
+    ],
+    [
+     "왼쪽만",
+     []
+    ]
+   ],
+   "homonym": 0,
+   "roman": "",
+   "definition": "The side of someone facing west when he/she turns toward the north.",
+   "savedAt": 1796953358685
+  },
+  "17252": {
+   "id": 17252,
+   "word": "오른쪽",
+   "pos": "noun",
+   "gloss": "right",
+   "level": 1,
+   "pron": "오른쪽",
+   "forms": [
+    [
+     "오른쪽이",
+     []
+    ],
+    [
+     "오른쪽도",
+     []
+    ],
+    [
+     "오른쪽만",
+     []
+    ]
+   ],
+   "homonym": 0,
+   "roman": "",
+   "definition": "The east-facing side from the vantage point of someone who is facing north.",
+   "savedAt": 1796953357685
+  },
+  "20243": {
+   "id": 20243,
+   "word": "옆",
+   "pos": "noun",
+   "gloss": "side",
+   "level": 1,
+   "pron": "엽",
+   "forms": [
+    [
+     "옆이",
+     []
+    ],
+    [
+     "옆도",
+     []
+    ],
+    [
+     "옆만",
+     []
+    ]
+   ],
+   "homonym": 0,
+   "roman": "",
+   "definition": "The right or left side of something.",
+   "savedAt": 1796953356685
+  },
+  "74890": {
+   "id": 74890,
+   "word": "안",
+   "pos": "noun",
+   "gloss": "inside",
+   "level": 1,
+   "pron": "안",
+   "forms": [],
+   "homonym": 1,
+   "roman": "",
+   "definition": "The side that faces the center from the circumference of an object or space; such a part.",
+   "savedAt": 1796953355685
+  },
+  "71278": {
+   "id": 71278,
+   "word": "속",
+   "pos": "noun",
+   "gloss": "inside stuff; interior; flesh",
+   "level": 1,
+   "pron": "속ː",
+   "forms": [
+    [
+     "속이",
+     []
+    ],
+    [
+     "속도",
+     []
+    ],
+    [
+     "속만",
+     []
+    ]
+   ],
+   "homonym": 0,
+   "roman": "",
+   "definition": "The inside part of an object that is covered with a coat or skin.",
+   "savedAt": 1796953354685
+  },
+  "17878": {
+   "id": 17878,
+   "word": "밖",
+   "pos": "noun",
+   "gloss": "outside",
+   "level": 1,
+   "pron": "박",
+   "forms": [
+    [
+     "밖이",
+     []
+    ],
+    [
+     "밖도",
+     []
+    ],
+    [
+     "밖만",
+     []
+    ]
+   ],
+   "homonym": 0,
+   "roman": "",
+   "definition": "The side beyond a line or boundary.",
+   "savedAt": 1796953353685
+  },
+  "31329": {
+   "id": 31329,
+   "word": "겉",
+   "pos": "noun",
+   "gloss": "outside; surface; exterior",
+   "level": 1,
+   "pron": "걷",
+   "forms": [
+    [
+     "겉이",
+     []
+    ],
+    [
+     "겉도",
+     []
+    ],
+    [
+     "겉만",
+     []
+    ],
+    [
+     "겉을",
+     []
+    ]
+   ],
+   "homonym": 0,
+   "roman": "",
+   "definition": "The outer part of an object that has an inside and an outside.",
+   "savedAt": 1796953352685
+  },
+  "44486": {
+   "id": 44486,
+   "word": "가운데",
+   "pos": "noun",
+   "gloss": "center; middle",
+   "level": 1,
+   "pron": "가운데",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "A point that is almost equally distant from all ends of an object or within a space.",
+   "savedAt": 1796953351685
+  },
+  "31670": {
+   "id": 31670,
+   "word": "학생",
+   "pos": "noun",
+   "gloss": "student; learner",
+   "level": 1,
+   "pron": "학쌩",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "A person who studies in a school.",
+   "savedAt": 1796953350685
+  },
+  "62818": {
+   "id": 62818,
+   "word": "선생님",
+   "pos": "noun",
+   "gloss": "teacher; master",
+   "level": 1,
+   "pron": "선생님",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "(polite form) A person who teaches students.",
+   "savedAt": 1796953349685
+  },
+  "25949": {
+   "id": 25949,
+   "word": "경찰",
+   "pos": "noun",
+   "gloss": "police; policing",
+   "level": 1,
+   "pron": "경ː찰",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "The act of keeping order in society and protecting people and property from crimes; or a government agency in charge of such tasks.",
+   "savedAt": 1796953348685
+  },
+  "88134": {
+   "id": 88134,
+   "word": "회사원",
+   "pos": "noun",
+   "gloss": "employee; office worker; staff",
+   "level": 1,
+   "pron": "회ː사원",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "A person who works at a company.",
+   "savedAt": 1796953347685
+  },
+  "20256": {
+   "id": 20256,
+   "word": "의사",
+   "pos": "noun",
+   "gloss": "doctor; physician",
+   "level": 1,
+   "pron": "의사",
+   "forms": [],
+   "homonym": 3,
+   "roman": "",
+   "definition": "A person with the relevant qualifications whose job it is to examine and cure patients.",
+   "savedAt": 1796953346685
+  },
+  "31450": {
+   "id": 31450,
+   "word": "간호사",
+   "pos": "noun",
+   "gloss": "nurse",
+   "level": 1,
+   "pron": "간호사",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "A person whose job it is to assist doctors in taking care of patients at hospitals.",
+   "savedAt": 1796953345685
+  },
+  "25887": {
+   "id": 25887,
+   "word": "가정주부",
+   "pos": "noun",
+   "gloss": "housewife",
+   "level": 2,
+   "pron": "가정주부",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "A married woman who manages a household.",
+   "savedAt": 1796953344685
+  },
+  "58204": {
+   "id": 58204,
+   "word": "배우",
+   "pos": "noun",
+   "gloss": "actor; actress",
+   "level": 1,
+   "pron": "배우",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "A person who acts the part of a character in a movie, play, drama, etc.",
+   "savedAt": 1796953343685
+  },
+  "61280": {
+   "id": 61280,
+   "word": "기자",
+   "pos": "noun",
+   "gloss": "reporter; journalist",
+   "level": 1,
+   "pron": "기자",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "A person whose job it is to do research, write or edit articles for newspapers, magazines, broadcasts, etc.",
+   "savedAt": 1796953342685
+  },
+  "62256": {
+   "id": 62256,
+   "word": "가수",
+   "pos": "noun",
+   "gloss": "singer",
+   "level": 1,
+   "pron": "가수",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "A person whose job it is to sing.",
+   "savedAt": 1796953341685
+  },
+  "26621": {
+   "id": 26621,
+   "word": "요리사",
+   "pos": "noun",
+   "gloss": "cook; chef",
+   "level": 1,
+   "pron": "요리사",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "A person who cooks as an occupation.",
+   "savedAt": 1796953340685
+  },
+  "71343": {
+   "id": 71343,
+   "word": "아버지",
+   "pos": "noun",
+   "gloss": "father; male parent",
+   "level": 1,
+   "pron": "아버지",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "A word used to refer to or address the man who has procreated as the male parent.",
+   "savedAt": 1796953339685
+  },
+  "26148": {
+   "id": 26148,
+   "word": "아빠",
+   "pos": "noun",
+   "gloss": "dad; daddy",
+   "level": 1,
+   "pron": "아빠",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "A word used to refer to or address a father in an informal situation.",
+   "savedAt": 1796953338685
+  },
+  "67098": {
+   "id": 67098,
+   "word": "엄마",
+   "pos": "noun",
+   "gloss": "mom",
+   "level": 1,
+   "pron": "엄마",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "A word used to refer to or address one's mother in an informal situation.",
+   "savedAt": 1796953337685
+  },
+  "71153": {
+   "id": 71153,
+   "word": "이모",
+   "pos": "noun",
+   "gloss": "aunt",
+   "level": 1,
+   "pron": "이모",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "A word used to refer to or address one's mother's sister.",
+   "savedAt": 1796953336685
+  },
+  "20052": {
+   "id": 20052,
+   "word": "고모",
+   "pos": "noun",
+   "gloss": "paternal aunt",
+   "level": 1,
+   "pron": "고모",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "Father&apos;s older sister or younger sister; or what you call that person.",
+   "savedAt": 1796953335685
+  },
+  "29559": {
+   "id": 29559,
+   "word": "부모",
+   "pos": "noun",
+   "gloss": "parents",
+   "level": 2,
+   "pron": "부모",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "Father and mother.",
+   "savedAt": 1796953334685
+  },
+  "68006": {
+   "id": 68006,
+   "word": "오빠",
+   "pos": "noun",
+   "gloss": "elder brother",
+   "level": 1,
+   "pron": "오빠",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "A word used only by a girl to refer to or address her male siblings or cousins older than herself.",
+   "savedAt": 1796953333685
+  },
+  "66796": {
+   "id": 66796,
+   "word": "아우",
+   "pos": "noun",
+   "gloss": "brother",
+   "level": 2,
+   "pron": "아우",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "A word used to refer to or address another who is younger than oneself, usually between brothers.",
+   "savedAt": 1796953332685
+  },
+  "62843": {
+   "id": 62843,
+   "word": "아이",
+   "pos": "noun",
+   "gloss": "child; kid",
+   "level": 1,
+   "pron": "아이",
+   "forms": [],
+   "homonym": 1,
+   "roman": "",
+   "definition": "A young person.",
+   "savedAt": 1796953331685
+  },
+  "65973": {
+   "id": 65973,
+   "word": "아가씨",
+   "pos": "noun",
+   "gloss": "young lady; Miss",
+   "level": 1,
+   "pron": "아가씨",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "A single young woman.",
+   "savedAt": 1796953330685
+  },
+  "27369": {
+   "id": 27369,
+   "word": "여자",
+   "pos": "noun",
+   "gloss": "woman",
+   "level": 1,
+   "pron": "여자",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "A person who was born a female.",
+   "savedAt": 1796953329685
+  },
+  "60865": {
+   "id": 60865,
+   "word": "남자",
+   "pos": "noun",
+   "gloss": "man; male",
+   "level": 1,
+   "pron": "남자",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "A person who was born as a male.",
+   "savedAt": 1796953328685
+  },
+  "74361": {
+   "id": 74361,
+   "word": "어머니",
+   "pos": "noun",
+   "gloss": "mother",
+   "level": 1,
+   "pron": "어머니",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "A word used to refer to or address the woman who has given birth to you; or what you call that person.",
+   "savedAt": 1796953327685
+  },
+  "70748": {
+   "id": 70748,
+   "word": "동생",
+   "pos": "noun",
+   "gloss": "brother; sister",
+   "level": 1,
+   "pron": "동생",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "The younger person among siblings or relatives; or what you call that person.",
+   "savedAt": 1796953326685
+  },
+  "29742": {
+   "id": 29742,
+   "word": "친구",
+   "pos": "noun",
+   "gloss": "friend",
+   "level": 1,
+   "pron": "친구",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "A person that one is close to and in an amicable relationship with.",
+   "savedAt": 1796953325685
+  },
+  "37348": {
+   "id": 37348,
+   "word": "남자 친구",
+   "pos": "phrase",
+   "gloss": "boyfriend",
+   "level": 1,
+   "pron": "",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "A male friend in a romantic relationship.",
+   "savedAt": 1796953324685
+  },
+  "58161": {
+   "id": 58161,
+   "word": "사람",
+   "pos": "noun",
+   "gloss": "human; man",
+   "level": 1,
+   "pron": "사ː람",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "A being that is capable of thinking, makes and uses languages and tools and lives by forming a society with others.",
+   "savedAt": 1796953323685
+  },
+  "63740": {
+   "id": 63740,
+   "word": "소방관",
+   "pos": "noun",
+   "gloss": "firefighter",
+   "level": 2,
+   "pron": "소방관",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "A civil servant who is responsible for fighting or putting out fires.",
+   "savedAt": 1796953322685
+  },
+  "47813": {
+   "id": 47813,
+   "word": "도둑",
+   "pos": "noun",
+   "gloss": "steal",
+   "level": 2,
+   "pron": "도둑",
+   "forms": [
+    [
+     "도둑이",
+     []
+    ],
+    [
+     "도둑도",
+     []
+    ],
+    [
+     "도둑만",
+     []
+    ]
+   ],
+   "homonym": 0,
+   "roman": "",
+   "definition": "The act of stealing someone else's belongings or taking them without permission.",
+   "savedAt": 1796953321685
+  },
+  "44506": {
+   "id": 44506,
+   "word": "저",
+   "pos": "pronoun",
+   "gloss": "I; me",
+   "level": 1,
+   "pron": "저",
+   "forms": [
+    [
+     "제가",
+     []
+    ],
+    [
+     "저의",
+     [
+      "제"
+     ]
+    ],
+    [
+     "저에게",
+     [
+      "제게"
+     ]
+    ]
+   ],
+   "homonym": 1,
+   "roman": "",
+   "definition": "The humble form used by the speaker to refer to himself/herself for the purpose of showing humility to the listener.",
+   "savedAt": 1796953320685
+  },
+  "60931": {
+   "id": 60931,
+   "word": "나",
+   "pos": "pronoun",
+   "gloss": "I",
+   "level": 1,
+   "pron": "나",
+   "forms": [
+    [
+     "내가",
+     []
+    ],
+    [
+     "나의",
+     [
+      "내"
+     ]
+    ],
+    [
+     "나에게",
+     [
+      "내게"
+     ]
+    ]
+   ],
+   "homonym": 1,
+   "roman": "",
+   "definition": "A pronoun used to indicate oneself to a friend or a younger person.",
+   "savedAt": 1796953319685
+  },
+  "71231": {
+   "id": 71231,
+   "word": "저희",
+   "pos": "pronoun",
+   "gloss": "our",
+   "level": 1,
+   "pron": "저히",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "A word used by the speaker to refer to a group of people including himself/herself when speaking to another person who is superior to him/her.",
+   "savedAt": 1796953318685
+  },
+  "17182": {
+   "id": 17182,
+   "word": "우리",
+   "pos": "pronoun",
+   "gloss": "we",
+   "level": 1,
+   "pron": "우리",
+   "forms": [],
+   "homonym": 2,
+   "roman": "",
+   "definition": "A pronoun used when the speaker refers to himself/herself and the listener or listeners, or a group of people including the speaker and listener or listeners.",
+   "savedAt": 1796953317685
+  },
+  "30200": {
+   "id": 30200,
+   "word": "당신",
+   "pos": "pronoun",
+   "gloss": "you",
+   "level": 2,
+   "pron": "당신",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "(formal, slightly addressee-raising) A pronoun used to indicate the listener.",
+   "savedAt": 1796953316685
+  },
+  "64390": {
+   "id": 64390,
+   "word": "너",
+   "pos": "pronoun",
+   "gloss": "A pronoun used to indicate the listener when he/she is the same age or younger.",
+   "level": 1,
+   "pron": "너",
+   "forms": [
+    [
+     "네가",
+     []
+    ],
+    [
+     "너의",
+     [
+      "네"
+     ]
+    ],
+    [
+     "너에게",
+     [
+      "네게"
+     ]
+    ]
+   ],
+   "homonym": 1,
+   "roman": "",
+   "definition": "A pronoun used to indicate the listener when he/she is the same age or younger.",
+   "savedAt": 1796953315685
+  },
+  "28028": {
+   "id": 28028,
+   "word": "여러분",
+   "pos": "pronoun",
+   "gloss": "everyone; everybody",
+   "level": 1,
+   "pron": "여러분",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "A pronoun used to respectfully address multiple listeners.",
+   "savedAt": 1796953314685
+  },
+  "61180": {
+   "id": 61180,
+   "word": "너희",
+   "pos": "pronoun",
+   "gloss": "you",
+   "level": 1,
+   "pron": "너히",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "A pronoun used to indicate the listeners when they are the same age or younger.",
+   "savedAt": 1796953313685
+  },
+  "62250": {
+   "id": 62250,
+   "word": "그",
+   "pos": "pronoun",
+   "gloss": "A pronoun used to indicate people who are not the speaker or listener.",
+   "level": 1,
+   "pron": "그",
+   "forms": [],
+   "homonym": 1,
+   "roman": "",
+   "definition": "A pronoun used to indicate people who are not the speaker or listener.",
+   "savedAt": 1796953312685
+  },
+  "36246": {
+   "id": 36246,
+   "word": "그녀",
+   "pos": "pronoun",
+   "gloss": "she; her",
+   "level": 2,
+   "pron": "그녀",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "A pronoun used to indicate the previously-mentioned woman.",
+   "savedAt": 1796953311685
+  },
+  "72523": {
+   "id": 72523,
+   "word": "안녕하다",
+   "pos": "adjective",
+   "gloss": "peaceful; calm",
+   "level": 1,
+   "pron": "안녕하다",
+   "forms": [
+    [
+     "안녕한",
+     []
+    ],
+    [
+     "안녕하여",
+     [
+      "안녕해"
+     ]
+    ],
+    [
+     "안녕하니",
+     []
+    ],
+    [
+     "안녕합니다",
+     []
+    ]
+   ],
+   "homonym": 0,
+   "roman": "",
+   "definition": "Comfortable without any problems or worries.",
+   "savedAt": 1796953310685
+  },
+  "28415": {
+   "id": 28415,
+   "word": "안녕히",
+   "pos": "adverb",
+   "gloss": "in peace",
+   "level": 1,
+   "pron": "안녕히",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "Comfortably without any problems or worries.",
+   "savedAt": 1796953309685
+  },
+  "17170": {
+   "id": 17170,
+   "word": "처음",
+   "pos": "noun",
+   "gloss": "first; forefront",
+   "level": 1,
+   "pron": "처음",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "The first in order or chronology.",
+   "savedAt": 1796953308685
+  },
+  "70861": {
+   "id": 70861,
+   "word": "반갑다",
+   "pos": "adjective",
+   "gloss": "glad; joyful",
+   "level": 1,
+   "pron": "반갑따",
+   "forms": [
+    [
+     "반가운",
+     []
+    ],
+    [
+     "반가워",
+     []
+    ],
+    [
+     "반가우니",
+     []
+    ],
+    [
+     "반갑습니다",
+     []
+    ]
+   ],
+   "homonym": 0,
+   "roman": "",
+   "definition": "Joyful and happy as one meets a person that one missed.",
+   "savedAt": 1796953307685
+  },
+  "68090": {
+   "id": 68090,
+   "word": "오랜만",
+   "pos": "noun",
+   "gloss": "being after a long time",
+   "level": 1,
+   "pron": "오랜만",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "A state in which a long time has passed since something happened.",
+   "savedAt": 1796953306685
+  },
+  "58939": {
+   "id": 58939,
+   "word": "잘",
+   "pos": "adverb",
+   "gloss": "well",
+   "level": 1,
+   "pron": "잘",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "Rightly and virtuously.",
+   "savedAt": 1796953305685
+  },
+  "17173": {
+   "id": 17173,
+   "word": "지내다",
+   "pos": "verb",
+   "gloss": "live",
+   "level": 1,
+   "pron": "지ː내다",
+   "forms": [
+    [
+     "지내어",
+     [
+      "지내"
+     ]
+    ],
+    [
+     "지내니",
+     []
+    ]
+   ],
+   "homonym": 0,
+   "roman": "",
+   "definition": "To live in a certain state or condition.",
+   "savedAt": 1796953304685
+  },
+  "60097": {
+   "id": 60097,
+   "word": "괜찮다",
+   "pos": "adjective",
+   "gloss": "nice; fine",
+   "level": 1,
+   "pron": "괜찬타",
+   "forms": [
+    [
+     "괜찮은",
+     []
+    ],
+    [
+     "괜찮아",
+     []
+    ],
+    [
+     "괜찮으니",
+     []
+    ],
+    [
+     "괜찮습니다",
+     []
+    ],
+    [
+     "괜찮고",
+     []
+    ],
+    [
+     "괜찮지",
+     []
+    ]
+   ],
+   "homonym": 0,
+   "roman": "",
+   "definition": "Fairly good.",
+   "savedAt": 1796953303685
+  },
+  "78818": {
+   "id": 78818,
+   "word": "천만에",
+   "pos": "interjection",
+   "gloss": "no way",
+   "level": 3,
+   "pron": "천마네",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "An exclamation used when the speaker denies or refuses politely the other person's remark, indicating it is unreasonable or absurd.",
+   "savedAt": 1796953302685
+  },
+  "66234": {
+   "id": 66234,
+   "word": "머리",
+   "pos": "noun",
+   "gloss": "head",
+   "level": 1,
+   "pron": "머리",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "A part of the human or animal body above the neck that includes the face and hair.",
+   "savedAt": 1796953301685
+  },
+  "29970": {
+   "id": 29970,
+   "word": "어깨",
+   "pos": "noun",
+   "gloss": "shoulder",
+   "level": 1,
+   "pron": "어깨",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "The body part between the lower end of the neck and the upper end of the arm.",
+   "savedAt": 1796953300685
+  },
+  "32794": {
+   "id": 32794,
+   "word": "팔",
+   "pos": "noun",
+   "gloss": "arm",
+   "level": 1,
+   "pron": "팔",
+   "forms": [],
+   "homonym": 1,
+   "roman": "",
+   "definition": "The body part from the shoulder to the wrist.",
+   "savedAt": 1796953299685
+  },
+  "17608": {
+   "id": 17608,
+   "word": "손",
+   "pos": "noun",
+   "gloss": "hand",
+   "level": 1,
+   "pron": "손",
+   "forms": [],
+   "homonym": 1,
+   "roman": "",
+   "definition": "A body part connected at the end of the wrist that is used to touch or grab something.",
+   "savedAt": 1796953298685
+  },
+  "30201": {
+   "id": 30201,
+   "word": "허리",
+   "pos": "noun",
+   "gloss": "waist",
+   "level": 1,
+   "pron": "허리",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "The part between the ribs and hip bones in the human or animal body.",
+   "savedAt": 1796953297685
+  },
+  "62840": {
+   "id": 62840,
+   "word": "다리",
+   "pos": "noun",
+   "gloss": "leg",
+   "level": 1,
+   "pron": "다리",
+   "forms": [],
+   "homonym": 1,
+   "roman": "",
+   "definition": "A body part attached to the bottom of the torso of a person or animal that is used to walk or run.",
+   "savedAt": 1796953296685
+  },
+  "55313": {
+   "id": 55313,
+   "word": "무릎",
+   "pos": "noun",
+   "gloss": "knee",
+   "level": 1,
+   "pron": "무릅",
+   "forms": [
+    [
+     "무릎이",
+     []
+    ],
+    [
+     "무릎도",
+     []
+    ],
+    [
+     "무릎만",
+     []
+    ]
+   ],
+   "homonym": 0,
+   "roman": "",
+   "definition": "The round, protruded part between the thigh and the calf.",
+   "savedAt": 1796953295685
+  },
+  "67886": {
+   "id": 67886,
+   "word": "발",
+   "pos": "noun",
+   "gloss": "foot",
+   "level": 1,
+   "pron": "발",
+   "forms": [],
+   "homonym": 1,
+   "roman": "",
+   "definition": "The bottom most part of a human's or animal's leg.",
+   "savedAt": 1796953294685
+  },
+  "72704": {
+   "id": 72704,
+   "word": "눈",
+   "pos": "noun",
+   "gloss": "eye",
+   "level": 1,
+   "pron": "눈",
+   "forms": [],
+   "homonym": 1,
+   "roman": "",
+   "definition": "The sensory organ on the face of a person or animal that can see an object when stimulated by the light.",
+   "savedAt": 1796953293685
+  },
+  "46814": {
+   "id": 46814,
+   "word": "코",
+   "pos": "noun",
+   "gloss": "nose",
+   "level": 1,
+   "pron": "코",
+   "forms": [],
+   "homonym": 1,
+   "roman": "",
+   "definition": "The body part that is used for breathing and smelling.",
+   "savedAt": 1796953292685
+  },
+  "62276": {
+   "id": 62276,
+   "word": "입",
+   "pos": "noun",
+   "gloss": "mouth",
+   "level": 1,
+   "pron": "입",
+   "forms": [
+    [
+     "입이",
+     []
+    ],
+    [
+     "입도",
+     []
+    ],
+    [
+     "입만",
+     []
+    ]
+   ],
+   "homonym": 0,
+   "roman": "",
+   "definition": "A bodily organ extending from the lips to the throat that one uses to eat and make sounds.",
+   "savedAt": 1796953291685
+  },
+  "60201": {
+   "id": 60201,
+   "word": "귀",
+   "pos": "noun",
+   "gloss": "ear",
+   "level": 1,
+   "pron": "귀",
+   "forms": [],
+   "homonym": 1,
+   "roman": "",
+   "definition": "The part of a human or animal's body that hears sounds, located on both sides of the head.",
+   "savedAt": 1796953290685
+  },
+  "69529": {
+   "id": 69529,
+   "word": "이",
+   "pos": "noun",
+   "gloss": "tooth",
+   "level": 1,
+   "pron": "이",
+   "forms": [],
+   "homonym": 3,
+   "roman": "",
+   "definition": "A part in the human or animal mouth that is used to bite something or chew food.",
+   "savedAt": 1796953289685
+  },
+  "63967": {
+   "id": 63967,
+   "word": "손목시계",
+   "pos": "noun",
+   "gloss": "wristwatch",
+   "level": 2,
+   "pron": "손목씨계",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "A small watch made to wear on the wrist.",
+   "savedAt": 1796953288685
+  },
+  "30190": {
+   "id": 30190,
+   "word": "시계",
+   "pos": "noun",
+   "gloss": "clock",
+   "level": 1,
+   "pron": "시계",
+   "forms": [],
+   "homonym": 1,
+   "roman": "",
+   "definition": "A machine that shows the time.",
+   "savedAt": 1796953287685
+  },
+  "71353": {
+   "id": 71353,
+   "word": "표",
+   "pos": "noun",
+   "gloss": "ticket",
+   "level": 1,
+   "pron": "표",
+   "forms": [],
+   "homonym": 2,
+   "roman": "",
+   "definition": "A note that certifies that the holder of the note has a certain right.",
+   "savedAt": 1796953286685
+  },
+  "58170": {
+   "id": 58170,
+   "word": "핸드폰",
+   "pos": "noun",
+   "gloss": "mobile phone; cellular phone",
+   "level": 1,
+   "pron": "",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "A small, cordless phone that can be carried around and used.",
+   "savedAt": 1796953285685
+  },
+  "601385": {
+   "id": 601385,
+   "word": "애플리케이션",
+   "pos": "noun",
+   "gloss": "application",
+   "level": 2,
+   "pron": "",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "An application developed to run on an operating system such as a smartphone or computer.",
+   "savedAt": 1796953284685
+  },
+  "72167": {
+   "id": 72167,
+   "word": "컴퓨터",
+   "pos": "noun",
+   "gloss": "computer",
+   "level": 1,
+   "pron": "",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "A machine made from electronic circuits that quickly and accurately processes mass data such as documents, photographs, videos, etc.",
+   "savedAt": 1796953283685
+  },
+  "66029": {
+   "id": 66029,
+   "word": "라디오",
+   "pos": "noun",
+   "gloss": "radio",
+   "level": 1,
+   "pron": "",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "In a broadcasting station, the act of sending sounds through a radio wave to enable a person with a receiving device to listen to them; or such a broadcast.",
+   "savedAt": 1796953282685
+  },
+  "61329": {
+   "id": 61329,
+   "word": "사전",
+   "pos": "noun",
+   "gloss": "dictionary",
+   "level": 1,
+   "pron": "사전",
+   "forms": [],
+   "homonym": 2,
+   "roman": "",
+   "definition": "A book that lists a number of words in a certain order, and explains their pronunciation, meaning, origin, usage, etc.",
+   "savedAt": 1796953281685
+  },
+  "57287": {
+   "id": 57287,
+   "word": "단어",
+   "pos": "noun",
+   "gloss": "word",
+   "level": 1,
+   "pron": "다너",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "The smallest independent unit of language, which has a certain meaning or function.",
+   "savedAt": 1796953280685
+  },
+  "32788": {
+   "id": 32788,
+   "word": "노트",
+   "pos": "noun",
+   "gloss": "notebook",
+   "level": 1,
+   "pron": "",
+   "forms": [],
+   "homonym": 1,
+   "roman": "",
+   "definition": "A book made by binding pieces of white or lined paper for writing or drawing pictures.",
+   "savedAt": 1796953279685
+  },
+  "72039": {
+   "id": 72039,
+   "word": "책상",
+   "pos": "noun",
+   "gloss": "desk",
+   "level": 1,
+   "pron": "책쌍",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "A table at which one reads a book, writes, or handles office work.",
+   "savedAt": 1796953278685
+  },
+  "71121": {
+   "id": 71121,
+   "word": "의자",
+   "pos": "noun",
+   "gloss": "chair; stool",
+   "level": 1,
+   "pron": "의자",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "An apparatus made for a person to sit with his/her hip and thighs placed on it.",
+   "savedAt": 1796953277685
+  },
+  "62508": {
+   "id": 62508,
+   "word": "소파",
+   "pos": "noun",
+   "gloss": "sofa; couch",
+   "level": 1,
+   "pron": "",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "A long, soft chair that one can sit on and rest one's back against.",
+   "savedAt": 1796953276685
+  },
+  "58524": {
+   "id": 58524,
+   "word": "베개",
+   "pos": "noun",
+   "gloss": "pillow",
+   "level": 2,
+   "pron": "베개",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "An object on which one's head is rested when asleep or lying.",
+   "savedAt": 1796953275685
+  },
+  "65337": {
+   "id": 65337,
+   "word": "신문",
+   "pos": "noun",
+   "gloss": "newspaper; paper",
+   "level": 1,
+   "pron": "신문",
+   "forms": [],
+   "homonym": 2,
+   "roman": "",
+   "definition": "A publication that delivers to its readership information about new events occurring around the world on a regular basis.",
+   "savedAt": 1796953274685
+  },
+  "75802": {
+   "id": 75802,
+   "word": "종이",
+   "pos": "noun",
+   "gloss": "paper",
+   "level": 1,
+   "pron": "종이",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "A thin material made of wood pulp that is used for multiple purposes such as writing, painting, priniting, etc.",
+   "savedAt": 1796953273685
+  },
+  "15252": {
+   "id": 15252,
+   "word": "공책",
+   "pos": "noun",
+   "gloss": "notebook",
+   "level": 1,
+   "pron": "공책",
+   "forms": [
+    [
+     "공책이",
+     []
+    ],
+    [
+     "공책도",
+     []
+    ],
+    [
+     "공책만",
+     []
+    ]
+   ],
+   "homonym": 0,
+   "roman": "",
+   "definition": "A book of blank or lined paper to write or draw on.",
+   "savedAt": 1796953272685
+  },
+  "67785": {
+   "id": 67785,
+   "word": "연필",
+   "pos": "noun",
+   "gloss": "pencil",
+   "level": 1,
+   "pron": "연필",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "An implement used to write or draw by putting thin and long black lead in a wooden stick.",
+   "savedAt": 1796953271685
+  },
+  "71488": {
+   "id": 71488,
+   "word": "지우개",
+   "pos": "noun",
+   "gloss": "eraser",
+   "level": 1,
+   "pron": "지우개",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "An object made of rubber, used to erase something written with a pencil.",
+   "savedAt": 1796953270685
+  },
+  "63801": {
+   "id": 63801,
+   "word": "가위",
+   "pos": "noun",
+   "gloss": "scissors",
+   "level": 1,
+   "pron": "가위",
+   "forms": [],
+   "homonym": 1,
+   "roman": "",
+   "definition": "A tool for cutting paper, fabric, hair, etc.",
+   "savedAt": 1796953269685
+  },
+  "65154": {
+   "id": 65154,
+   "word": "숟가락",
+   "pos": "noun",
+   "gloss": "spoon",
+   "level": 1,
+   "pron": "숟까락",
+   "forms": [
+    [
+     "숟가락이",
+     []
+    ],
+    [
+     "숟가락도",
+     []
+    ],
+    [
+     "숟가락만",
+     []
+    ]
+   ],
+   "homonym": 0,
+   "roman": "",
+   "definition": "A utensil used to scoop up rice, etc.",
+   "savedAt": 1796953268685
+  },
+  "77501": {
+   "id": 77501,
+   "word": "젓가락",
+   "pos": "noun",
+   "gloss": "chopsticks",
+   "level": 1,
+   "pron": "저까락",
+   "forms": [
+    [
+     "젓가락이",
+     []
+    ],
+    [
+     "젓가락도",
+     []
+    ],
+    [
+     "젓가락만",
+     []
+    ]
+   ],
+   "homonym": 0,
+   "roman": "",
+   "definition": "A pair of long, slender sticks used to pick up things or food to eat.",
+   "savedAt": 1796953267685
+  },
+  "26905": {
+   "id": 26905,
+   "word": "칼",
+   "pos": "noun",
+   "gloss": "knife",
+   "level": 1,
+   "pron": "칼",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "A tool that is used to cut, peel or chop something.",
+   "savedAt": 1796953266685
+  },
+  "38904": {
+   "id": 38904,
+   "word": "나이프",
+   "pos": "noun",
+   "gloss": "penknife",
+   "level": 2,
+   "pron": "",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "A small knife kept inside the pocket.",
+   "savedAt": 1796953265685
+  },
+  "84716": {
+   "id": 84716,
+   "word": "포크",
+   "pos": "noun",
+   "gloss": "fork",
+   "level": 2,
+   "pron": "",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "An implement used to eat food by picking it up or laying food on it.",
+   "savedAt": 1796953264685
+  },
+  "41163": {
+   "id": 41163,
+   "word": "냄비",
+   "pos": "noun",
+   "gloss": "sauce pan",
+   "level": 1,
+   "pron": "냄비",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "A kitchen tool that is smaller than a pot and has a lid and handle, used for boiling food.",
+   "savedAt": 1796953263685
+  },
+  "84488": {
+   "id": 84488,
+   "word": "프라이팬",
+   "pos": "noun",
+   "gloss": "frying pan",
+   "level": 1,
+   "pron": "",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "A low, wide pan with a handle, used to stir-fry or fry food in oil.",
+   "savedAt": 1796953262685
+  },
+  "69297": {
+   "id": 69297,
+   "word": "모자",
+   "pos": "noun",
+   "gloss": "hat",
+   "level": 1,
+   "pron": "모자",
+   "forms": [],
+   "homonym": 2,
+   "roman": "",
+   "definition": "An object worn on the head in order to be polite or to keep out the cold or heat, etc.",
+   "savedAt": 1796953261685
+  },
+  "57331": {
+   "id": 57331,
+   "word": "치마",
+   "pos": "noun",
+   "gloss": "skirt",
+   "level": 1,
+   "pron": "치마",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "An outer lower garment that doesn't have pant legs, usually worn by women.",
+   "savedAt": 1796953260685
+  },
+  "30213": {
+   "id": 30213,
+   "word": "신발",
+   "pos": "noun",
+   "gloss": "shoes; footwear",
+   "level": 1,
+   "pron": "신발",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "An object worn in order to protect one's feet when standing or walking.",
+   "savedAt": 1796953259685
+  },
+  "44797": {
+   "id": 44797,
+   "word": "휴지",
+   "pos": "noun",
+   "gloss": "waste paper",
+   "level": 1,
+   "pron": "휴지",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "Useless paper",
+   "savedAt": 1796953258685
+  },
+  "29590": {
+   "id": 29590,
+   "word": "쓰레기",
+   "pos": "noun",
+   "gloss": "rubbish; trash; garbage",
+   "level": 1,
+   "pron": "쓰레기",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "Dust swept away, or something that has been thrown away or to discarded.",
+   "savedAt": 1796953257685
+  },
+  "36678": {
+   "id": 36678,
+   "word": "버스",
+   "pos": "noun",
+   "gloss": "bus",
+   "level": 1,
+   "pron": "",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "A large vehicle designed to carry passengers along a fixed route for a fare.",
+   "savedAt": 1796953256685
+  },
+  "62525": {
+   "id": 62525,
+   "word": "차",
+   "pos": "noun",
+   "gloss": "car; automobile; vehicle",
+   "level": 1,
+   "pron": "차",
+   "forms": [],
+   "homonym": 2,
+   "roman": "",
+   "definition": "An apparatus with wheels that is designed to carry people or cargo.",
+   "savedAt": 1796953255685
+  },
+  "60632": {
+   "id": 60632,
+   "word": "기차",
+   "pos": "noun",
+   "gloss": "train",
+   "level": 1,
+   "pron": "기차",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "A lengthy series of vehicles that carry people or goods and run on a railroad, usually by the power of diesel fuel or electric power.",
+   "savedAt": 1796953254685
+  },
+  "31505": {
+   "id": 31505,
+   "word": "피아노",
+   "pos": "noun",
+   "gloss": "piano",
+   "level": 1,
+   "pron": "",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "A musical instrument that produces sound when its black and white keys are tapped or pressed with fingers.",
+   "savedAt": 1796953253685
+  },
+  "38467": {
+   "id": 38467,
+   "word": "기타",
+   "pos": "noun",
+   "gloss": "guitar",
+   "level": 1,
+   "pron": "",
+   "forms": [],
+   "homonym": 2,
+   "roman": "",
+   "definition": "A musical instument that has six strings fastened to a long body, which is flat front and back and slender in the center, and is played by plucking the strings with one's fingers.",
+   "savedAt": 1796953252685
+  },
+  "71468": {
+   "id": 71468,
+   "word": "책",
+   "pos": "noun",
+   "gloss": "books; publications",
+   "level": 1,
+   "pron": "책",
+   "forms": [
+    [
+     "책이",
+     []
+    ],
+    [
+     "책도",
+     []
+    ],
+    [
+     "책만",
+     []
+    ]
+   ],
+   "homonym": 0,
+   "roman": "",
+   "definition": "Pieces of writing, pictures, etc., that are printed and bound.",
+   "savedAt": 1796953251685
+  },
+  "24147": {
+   "id": 24147,
+   "word": "편지",
+   "pos": "noun",
+   "gloss": "letter",
+   "level": 1,
+   "pron": "편ː지",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "The act of saying what one has to say in writing and sending it to another person.",
+   "savedAt": 1796953250685
+  },
+  "61154": {
+   "id": 61154,
+   "word": "불",
+   "pos": "noun",
+   "gloss": "fire",
+   "level": 1,
+   "pron": "불",
+   "forms": [],
+   "homonym": 1,
+   "roman": "",
+   "definition": "The act of a substance burning while emitting light and heat.",
+   "savedAt": 1796953249685
+  },
+  "71103": {
+   "id": 71103,
+   "word": "우산",
+   "pos": "noun",
+   "gloss": "umbrella; parasol",
+   "level": 1,
+   "pron": "우ː산",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "An implement that folds out like a canopy on a rod, which one holds over one's head as a cover from rain.",
+   "savedAt": 1796953248685
+  },
+  "60737": {
+   "id": 60737,
+   "word": "비옷",
+   "pos": "noun",
+   "gloss": "raincoat",
+   "level": 1,
+   "pron": "비옫",
+   "forms": [
+    [
+     "비옷이",
+     []
+    ],
+    [
+     "비옷도",
+     []
+    ],
+    [
+     "비옷만",
+     []
+    ]
+   ],
+   "homonym": 0,
+   "roman": "",
+   "definition": "A water-proof coat that a person wears on his/her clothes for protection from the rain.",
+   "savedAt": 1796953247685
+  },
+  "30159": {
+   "id": 30159,
+   "word": "옷",
+   "pos": "noun",
+   "gloss": "clothes; garment",
+   "level": 1,
+   "pron": "옫",
+   "forms": [
+    [
+     "옷이",
+     []
+    ],
+    [
+     "옷도",
+     []
+    ],
+    [
+     "옷만",
+     []
+    ]
+   ],
+   "homonym": 0,
+   "roman": "",
+   "definition": "An item that one wears to cover his/her body, protect himself/herself from cold, heat, etc., and look fashionable.",
+   "savedAt": 1796953246685
+  },
+  "74375": {
+   "id": 74375,
+   "word": "재킷",
+   "pos": "noun",
+   "gloss": "jacket",
+   "level": 2,
+   "pron": "",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "A short upper garment with a parted front and sleeves.",
+   "savedAt": 1796953245685
+  },
+  "17596": {
+   "id": 17596,
+   "word": "물",
+   "pos": "noun",
+   "gloss": "water",
+   "level": 1,
+   "pron": "물",
+   "forms": [],
+   "homonym": 1,
+   "roman": "",
+   "definition": "A liquid that constitutes rivers, lakes, oceans, underground reservoirs, etc., a pure form of which is colorless, orderless, tasteless and transparent.",
+   "savedAt": 1796953244685
+  },
+  "26890": {
+   "id": 26890,
+   "word": "우유",
+   "pos": "noun",
+   "gloss": "milk",
+   "level": 1,
+   "pron": "우유",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "The milk of a cow; a white liquid used to produce ice cream, butter, cheese, etc.",
+   "savedAt": 1796953243685
+  },
+  "27372": {
+   "id": 27372,
+   "word": "커피",
+   "pos": "noun",
+   "gloss": "coffee fruit; coffee powder",
+   "level": 1,
+   "pron": "",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "The fruit of a coffee tree drunk as a brew, after being roasted, ground, and boiled, or its powder.",
+   "savedAt": 1796953242685
+  },
+  "61117": {
+   "id": 61117,
+   "word": "차",
+   "pos": "noun",
+   "gloss": "tea",
+   "level": 1,
+   "pron": "차",
+   "forms": [],
+   "homonym": 1,
+   "roman": "",
+   "definition": "A beverage made by infusing or brewing leaves, roots, fruits, etc., of a plant with a good smell or flavor.",
+   "savedAt": 1796953241685
+  },
+  "18286": {
+   "id": 18286,
+   "word": "과자",
+   "pos": "noun",
+   "gloss": "snack",
+   "level": 1,
+   "pron": "과자",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "Snacks baked or fried by mixing milk, sugar, etc., into flour or rice powder.",
+   "savedAt": 1796953240685
+  },
+  "26909": {
+   "id": 26909,
+   "word": "피자",
+   "pos": "noun",
+   "gloss": "pizza",
+   "level": 0,
+   "pron": "",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "Food originating in Italy, made by baking a round, flat piece of dough topped with tomato, meat, cheese, etc.",
+   "savedAt": 1796953239685
+  },
+  "72155": {
+   "id": 72155,
+   "word": "치즈",
+   "pos": "noun",
+   "gloss": "cheese",
+   "level": 0,
+   "pron": "",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "Food that is made by taking out the substance rich in protein from milk and drying and fermenting it.",
+   "savedAt": 1796953238685
+  },
+  "45275": {
+   "id": 45275,
+   "word": "두부",
+   "pos": "noun",
+   "gloss": "tofu",
+   "level": 1,
+   "pron": "두부",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "A white, soft food made by grinding beans.",
+   "savedAt": 1796953237685
+  },
+  "66371": {
+   "id": 66371,
+   "word": "사과",
+   "pos": "noun",
+   "gloss": "apple",
+   "level": 1,
+   "pron": "사과",
+   "forms": [],
+   "homonym": 1,
+   "roman": "",
+   "definition": "A round-shaped sweet and sour fruit with red skin.",
+   "savedAt": 1796953236685
+  },
+  "62808": {
+   "id": 62808,
+   "word": "포도",
+   "pos": "noun",
+   "gloss": "grape",
+   "level": 1,
+   "pron": "포도",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "Purple, small fruits forming a bundle, tasting sweet and a little sour.",
+   "savedAt": 1796953235685
+  },
+  "29555": {
+   "id": 29555,
+   "word": "수박",
+   "pos": "noun",
+   "gloss": "watermelon",
+   "level": 1,
+   "pron": "수ː박",
+   "forms": [
+    [
+     "수박이",
+     []
+    ],
+    [
+     "수박도",
+     []
+    ],
+    [
+     "수박만",
+     []
+    ]
+   ],
+   "homonym": 0,
+   "roman": "",
+   "definition": "A big, green, round fruit with blackish blue stripes on it which contains red, watery flesh.",
+   "savedAt": 1796953234685
+  },
+  "89390": {
+   "id": 89390,
+   "word": "토마토",
+   "pos": "noun",
+   "gloss": "tomato",
+   "level": 1,
+   "pron": "",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "A round, fist-sized fruit that turns from green to red when ripe.",
+   "savedAt": 1796953233685
+  },
+  "90066": {
+   "id": 90066,
+   "word": "야채",
+   "pos": "noun",
+   "gloss": "vegetable",
+   "level": 1,
+   "pron": "야ː채",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "A plant cultivated in the field, whose leaves, stems, or fruits are mostly edible.",
+   "savedAt": 1796953232685
+  },
+  "68059": {
+   "id": 68059,
+   "word": "오이",
+   "pos": "noun",
+   "gloss": "cucumber",
+   "level": 1,
+   "pron": "오이",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "A plant which has yellow flowers and long, oval-shaped, green fruits in summer, or its fruit.",
+   "savedAt": 1796953231685
+  },
+  "54831": {
+   "id": 54831,
+   "word": "무",
+   "pos": "noun",
+   "gloss": "radish",
+   "level": 1,
+   "pron": "무ː",
+   "forms": [],
+   "homonym": 1,
+   "roman": "",
+   "definition": "A white, forearm-sized vegetable that features feather-like leaves on its roots, used for making kimchi, etc.",
+   "savedAt": 1796953230685
+  },
+  "18366": {
+   "id": 18366,
+   "word": "고추",
+   "pos": "noun",
+   "gloss": "red pepper; hot pepper",
+   "level": 1,
+   "pron": "고추",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "A finger-sized, spicy fruit, whose initial green color changes to red when ripe.",
+   "savedAt": 1796953229685
+  },
+  "63806": {
+   "id": 63806,
+   "word": "가지",
+   "pos": "noun",
+   "gloss": "eggplant",
+   "level": 1,
+   "pron": "가지",
+   "forms": [],
+   "homonym": 2,
+   "roman": "",
+   "definition": "A long, purple-black, cylinder-like fruit, cooked as a side dish, or the plant bearing this fruit.",
+   "savedAt": 1796953228685
+  },
+  "38882": {
+   "id": 38882,
+   "word": "나비",
+   "pos": "noun",
+   "gloss": "butterfly",
+   "level": 2,
+   "pron": "나비",
+   "forms": [],
+   "homonym": 3,
+   "roman": "",
+   "definition": "A slender-bodied insect with broad, beautiful wings that sucks nectar through its long tube-shaped mouth.",
+   "savedAt": 1796953227685
+  },
+  "73448": {
+   "id": 73448,
+   "word": "여우",
+   "pos": "noun",
+   "gloss": "fox",
+   "level": 3,
+   "pron": "여우",
+   "forms": [],
+   "homonym": 1,
+   "roman": "",
+   "definition": "An animal that is similar to the dog but has a slenderer body with a yellowish brown or reddish brown coat, a long, pointed snout and a long, thick tail.",
+   "savedAt": 1796953226685
+  },
+  "62269": {
+   "id": 62269,
+   "word": "돼지",
+   "pos": "noun",
+   "gloss": "pig",
+   "level": 1,
+   "pron": "돼ː지",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "An animal with a fat body, short legs and tail and small eyes, which is raised for meat.",
+   "savedAt": 1796953225685
+  },
+  "15737": {
+   "id": 15737,
+   "word": "개미",
+   "pos": "noun",
+   "gloss": "ant",
+   "level": 2,
+   "pron": "개ː미",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "A small, thin-waisted, crawling insect living underground in a group.",
+   "savedAt": 1796953224685
+  },
+  "64364": {
+   "id": 64364,
+   "word": "개구리",
+   "pos": "noun",
+   "gloss": "frog",
+   "level": 2,
+   "pron": "개구리",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "An animal with four webbed feet and long hind legs, good for swimming and leaping, respectively, which lives in rice paddies or streams, and makes a sound by inflating its vocal sac.",
+   "savedAt": 1796953223685
+  },
+  "89388": {
+   "id": 89388,
+   "word": "토끼",
+   "pos": "noun",
+   "gloss": "rabbit",
+   "level": 1,
+   "pron": "토끼",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "An animal with long ears and a short tail whose hind legs are more developed than its front legs.",
+   "savedAt": 1796953222685
+  },
+  "28148": {
+   "id": 28148,
+   "word": "코끼리",
+   "pos": "noun",
+   "gloss": "elephant",
+   "level": 1,
+   "pron": "코끼리",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "The largest animal living on land that has a very long nose and two large tusks.",
+   "savedAt": 1796953221685
+  },
+  "32577": {
+   "id": 32577,
+   "word": "꼬리",
+   "pos": "noun",
+   "gloss": "tail",
+   "level": 2,
+   "pron": "꼬리",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "The part of an animal's body that protrudes from its rear end.",
+   "savedAt": 1796953220685
+  },
+  "32750": {
+   "id": 32750,
+   "word": "나무",
+   "pos": "noun",
+   "gloss": "tree",
+   "level": 1,
+   "pron": "나무",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "A plant with a hard stem, branches and leaves.",
+   "savedAt": 1796953219685
+  },
+  "55780": {
+   "id": 55780,
+   "word": "모래",
+   "pos": "noun",
+   "gloss": "sand",
+   "level": 2,
+   "pron": "모래",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "Grains of rock that have been broken into tiny pieces by the force of nature.",
+   "savedAt": 1796953218685
+  },
+  "62079": {
+   "id": 62079,
+   "word": "빛",
+   "pos": "noun",
+   "gloss": "light",
+   "level": 2,
+   "pron": "빋",
+   "forms": [
+    [
+     "빛이",
+     []
+    ],
+    [
+     "빛도",
+     []
+    ],
+    [
+     "빛만",
+     []
+    ]
+   ],
+   "homonym": 0,
+   "roman": "",
+   "definition": "Rays that emanate from objects such as the sun, fire or an electric lamp and illuminate other objects and their surroundings.",
+   "savedAt": 1796953217685
+  },
+  "26886": {
+   "id": 26886,
+   "word": "아이스크림",
+   "pos": "noun",
+   "gloss": "ice cream",
+   "level": 1,
+   "pron": "",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "Food frozen in a creamy state with sugar, milk, fruit juice, etc.",
+   "savedAt": 1796953216685
+  },
+  "26899": {
+   "id": 26899,
+   "word": "주스",
+   "pos": "noun",
+   "gloss": "juice",
+   "level": 1,
+   "pron": "",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "A liquid extracted from fruits or vegetables, or a drink made of such liquid.",
+   "savedAt": 1796953215685
+  },
+  "32543": {
+   "id": 32543,
+   "word": "김치찌개",
+   "pos": "noun",
+   "gloss": "kimchi jjigae",
+   "level": 0,
+   "pron": "김치찌개",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "Jjigae, stew, boiled with kimchi.",
+   "savedAt": 1796953214685
+  },
+  "60630": {
+   "id": 60630,
+   "word": "날씨",
+   "pos": "noun",
+   "gloss": "weather",
+   "level": 1,
+   "pron": "날씨",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "The daily temperature or the conditions of rain, clouds, wind, fog, etc., in the atmosphere.",
+   "savedAt": 1796953213685
+  },
+  "64367": {
+   "id": 64367,
+   "word": "겨울",
+   "pos": "noun",
+   "gloss": "winter",
+   "level": 1,
+   "pron": "겨울",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "One of four seasons which is the coldest, and comes between fall and spring.",
+   "savedAt": 1796953212685
+  },
+  "36681": {
+   "id": 36681,
+   "word": "비",
+   "pos": "noun",
+   "gloss": "rain",
+   "level": 1,
+   "pron": "비",
+   "forms": [],
+   "homonym": 1,
+   "roman": "",
+   "definition": "Water drops generated from cloud-forming vapors high in the sky that get cold, condense, and fall.",
+   "savedAt": 1796953211685
+  },
+  "66246": {
+   "id": 66246,
+   "word": "문제",
+   "pos": "noun",
+   "gloss": "problem; question",
+   "level": 1,
+   "pron": "문ː제",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "A question that demands an answer.",
+   "savedAt": 1796953210685
+  },
+  "71115": {
+   "id": 71115,
+   "word": "음악",
+   "pos": "noun",
+   "gloss": "music",
+   "level": 1,
+   "pron": "으막",
+   "forms": [
+    [
+     "음악이",
+     []
+    ],
+    [
+     "음악도",
+     []
+    ],
+    [
+     "음악만",
+     []
+    ]
+   ],
+   "homonym": 0,
+   "roman": "",
+   "definition": "A field of art, in which one expresses one's thoughts or emotions by using one's voice or a musical instrument to make sounds with beats and melody.",
+   "savedAt": 1796953209685
+  },
+  "71624": {
+   "id": 71624,
+   "word": "영화",
+   "pos": "noun",
+   "gloss": "film; movie",
+   "level": 1,
+   "pron": "영화",
+   "forms": [],
+   "homonym": 1,
+   "roman": "",
+   "definition": "A composite art which captures moving objects on film with a certain message and then shows it on a screen by using a projector.",
+   "savedAt": 1796953208685
+  },
+  "18264": {
+   "id": 18264,
+   "word": "과일",
+   "pos": "noun",
+   "gloss": "fruit",
+   "level": 1,
+   "pron": "과ː일",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "Edible fruit that grows on the stem or branch of a tree, such as apples, pears, grapes, chestnuts, etc.",
+   "savedAt": 1796953207685
+  },
+  "71692": {
+   "id": 71692,
+   "word": "이름",
+   "pos": "noun",
+   "gloss": "name",
+   "level": 1,
+   "pron": "이름",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "A word used to refer to or address an animal, object, phenomenon, etc., to distinguish it from others.",
+   "savedAt": 1796953206685
+  },
+  "66649": {
+   "id": 66649,
+   "word": "사랑",
+   "pos": "noun",
+   "gloss": "love",
+   "level": 1,
+   "pron": "사랑",
+   "forms": [],
+   "homonym": 1,
+   "roman": "",
+   "definition": "The state of being sexually attracted to and having strong affection for a person.",
+   "savedAt": 1796953205685
+  },
+  "20911": {
+   "id": 20911,
+   "word": "마음",
+   "pos": "noun",
+   "gloss": "personality",
+   "level": 1,
+   "pron": "마음",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "A trait that a person was born with.",
+   "savedAt": 1796953204685
+  },
+  "13993": {
+   "id": 13993,
+   "word": "신",
+   "pos": "noun",
+   "gloss": "god; deity",
+   "level": 3,
+   "pron": "신",
+   "forms": [],
+   "homonym": 3,
+   "roman": "",
+   "definition": "An object of religious worship that is believed to have supernatural power and control the fate of humans.",
+   "savedAt": 1796953203685
+  },
+  "20192": {
+   "id": 20192,
+   "word": "기분",
+   "pos": "noun",
+   "gloss": "mood; feelings",
+   "level": 1,
+   "pron": "기분",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "The state of one's emotion such as displeasure, pleasure, gloom, anger, etc.",
+   "savedAt": 1796953202685
+  },
+  "64253": {
+   "id": 64253,
+   "word": "속보",
+   "pos": "noun",
+   "gloss": "breaking news; newsflash",
+   "level": 3,
+   "pron": "속뽀",
+   "forms": [],
+   "homonym": 2,
+   "roman": "",
+   "definition": "The act in a newspaper or broadcast of reporting certain news urgently, or such news.",
+   "savedAt": 1796953201685
+  },
+  "67596": {
+   "id": 67596,
+   "word": "열풍",
+   "pos": "noun",
+   "gloss": "strong wind",
+   "level": 3,
+   "pron": "열풍",
+   "forms": [],
+   "homonym": 1,
+   "roman": "",
+   "definition": "A strong wind blowing violently.",
+   "savedAt": 1796953200685
+  },
+  "67075": {
+   "id": 67075,
+   "word": "어제",
+   "pos": "noun",
+   "gloss": "yesterday",
+   "level": 1,
+   "pron": "어제",
+   "forms": [],
+   "homonym": 1,
+   "roman": "",
+   "definition": "The day before the present day.",
+   "savedAt": 1796953199685
+  },
+  "16134": {
+   "id": 16134,
+   "word": "모레",
+   "pos": "noun",
+   "gloss": "day after tomorrow",
+   "level": 1,
+   "pron": "모ː레",
+   "forms": [],
+   "homonym": 1,
+   "roman": "",
+   "definition": "The day following tomorrow.",
+   "savedAt": 1796953198685
+  },
+  "37078": {
+   "id": 37078,
+   "word": "그저께",
+   "pos": "noun",
+   "gloss": "the day before yesterday",
+   "level": 1,
+   "pron": "그저께",
+   "forms": [],
+   "homonym": 1,
+   "roman": "",
+   "definition": "The day before yesterday; two days before today.",
+   "savedAt": 1796953197685
+  },
+  "68206": {
+   "id": 68206,
+   "word": "오늘",
+   "pos": "noun",
+   "gloss": "today",
+   "level": 1,
+   "pron": "오늘",
+   "forms": [],
+   "homonym": 1,
+   "roman": "",
+   "definition": "The day that is passing at the present time.",
+   "savedAt": 1796953196685
+  },
+  "70090": {
+   "id": 70090,
+   "word": "예전",
+   "pos": "noun",
+   "gloss": "past; old days",
+   "level": 3,
+   "pron": "예ː전",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "Past days after which quite a long time has passed.",
+   "savedAt": 1796953195685
+  },
+  "17301": {
+   "id": 17301,
+   "word": "전",
+   "pos": "noun",
+   "gloss": "past",
+   "level": 1,
+   "pron": "전",
+   "forms": [],
+   "homonym": 2,
+   "roman": "",
+   "definition": "A point in time in the past.",
+   "savedAt": 1796953194685
+  },
+  "58105": {
+   "id": 58105,
+   "word": "지난주",
+   "pos": "noun",
+   "gloss": "last week",
+   "level": 1,
+   "pron": "지난주",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "The prior week.",
+   "savedAt": 1796953193685
+  },
+  "71227": {
+   "id": 71227,
+   "word": "저번",
+   "pos": "noun",
+   "gloss": "the other time",
+   "level": 1,
+   "pron": "저ː번",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "A turn or time that was in the past at the time of speaking.",
+   "savedAt": 1796953192685
+  },
+  "26900": {
+   "id": 26900,
+   "word": "지난달",
+   "pos": "noun",
+   "gloss": "last month",
+   "level": 1,
+   "pron": "지난달",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "The month immediately preceding the current month.",
+   "savedAt": 1796953191685
+  },
+  "30184": {
+   "id": 30184,
+   "word": "작년",
+   "pos": "noun",
+   "gloss": "last year",
+   "level": 1,
+   "pron": "장년",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "The previous year of the current year.",
+   "savedAt": 1796953190685
+  },
+  "65975": {
+   "id": 65975,
+   "word": "아까",
+   "pos": "adverb",
+   "gloss": "a little while ago; a moment ago",
+   "level": 1,
+   "pron": "아까",
+   "forms": [],
+   "homonym": 2,
+   "roman": "",
+   "definition": "A minute ago.",
+   "savedAt": 1796953189685
+  },
+  "57833": {
+   "id": 57833,
+   "word": "방금",
+   "pos": "adverb",
+   "gloss": "a moment ago",
+   "level": 1,
+   "pron": "방금",
+   "forms": [],
+   "homonym": 2,
+   "roman": "",
+   "definition": "Just before the time of speaking.",
+   "savedAt": 1796953188685
+  },
+  "30194": {
+   "id": 30194,
+   "word": "내일",
+   "pos": "adverb",
+   "gloss": "tomorrow",
+   "level": 1,
+   "pron": "내일",
+   "forms": [],
+   "homonym": 2,
+   "roman": "",
+   "definition": "On the day after today.",
+   "savedAt": 1796953187685
+  },
+  "62275": {
+   "id": 62275,
+   "word": "나중",
+   "pos": "noun",
+   "gloss": "next time; later",
+   "level": 1,
+   "pron": "나ː중",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "The moment after a certain time passes.",
+   "savedAt": 1796953186685
+  },
+  "27368": {
+   "id": 27368,
+   "word": "아침",
+   "pos": "noun",
+   "gloss": "morning",
+   "level": 1,
+   "pron": "아침",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "The hours between dawn and the time when the sun is up and daily activities start.",
+   "savedAt": 1796953185685
+  },
+  "70868": {
+   "id": 70868,
+   "word": "점심",
+   "pos": "noun",
+   "gloss": "lunch",
+   "level": 1,
+   "pron": "점ː심",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "A meal eaten in the afternoon between breakfast and dinner.",
+   "savedAt": 1796953184685
+  },
+  "67457": {
+   "id": 67457,
+   "word": "오후",
+   "pos": "noun",
+   "gloss": "afternoon",
+   "level": 1,
+   "pron": "오ː후",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "The duration from noon to the time when the sun goes down.",
+   "savedAt": 1796953183685
+  },
+  "70069": {
+   "id": 70069,
+   "word": "월요일",
+   "pos": "noun",
+   "gloss": "Monday",
+   "level": 1,
+   "pron": "워료일",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "The first day of a week.",
+   "savedAt": 1796953182685
+  },
+  "73231": {
+   "id": 73231,
+   "word": "화요일",
+   "pos": "noun",
+   "gloss": "Tuesday",
+   "level": 1,
+   "pron": "화요일",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "The second day of a week that starts from Monday.",
+   "savedAt": 1796953181685
+  },
+  "28236": {
+   "id": 28236,
+   "word": "수요일",
+   "pos": "noun",
+   "gloss": "Wednesday",
+   "level": 1,
+   "pron": "수요일",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "The third day of a week that starts from Monday.",
+   "savedAt": 1796953180685
+  },
+  "55874": {
+   "id": 55874,
+   "word": "목요일",
+   "pos": "noun",
+   "gloss": "Thursday",
+   "level": 1,
+   "pron": "모교일",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "The fourth day of a week starting from Monday.",
+   "savedAt": 1796953179685
+  },
+  "17289": {
+   "id": 17289,
+   "word": "금요일",
+   "pos": "noun",
+   "gloss": "Friday",
+   "level": 1,
+   "pron": "그묘일",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "The fifth day from Monday in a week.",
+   "savedAt": 1796953178685
+  },
+  "30214": {
+   "id": 30214,
+   "word": "토요일",
+   "pos": "noun",
+   "gloss": "Saturday",
+   "level": 1,
+   "pron": "토요일",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "The sixth day of a week starting from Monday.",
+   "savedAt": 1796953177685
+  },
+  "30198": {
+   "id": 30198,
+   "word": "일요일",
+   "pos": "noun",
+   "gloss": "Sunday",
+   "level": 1,
+   "pron": "이료일",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "The last day of a week starting from Monday.",
+   "savedAt": 1796953176685
+  },
+  "49315": {
+   "id": 49315,
+   "word": "하루",
+   "pos": "noun",
+   "gloss": "day",
+   "level": 1,
+   "pron": "하루",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "The 24 hours from midnight to the following midnight.",
+   "savedAt": 1796953175685
+  },
+  "70754": {
+   "id": 70754,
+   "word": "이틀",
+   "pos": "noun",
+   "gloss": "the second day",
+   "level": 1,
+   "pron": "이틀",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "Two days.",
+   "savedAt": 1796953174685
+  },
+  "62144": {
+   "id": 62144,
+   "word": "사흘",
+   "pos": "noun",
+   "gloss": "three days",
+   "level": 1,
+   "pron": "사흘",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "Three days.",
+   "savedAt": 1796953173685
+  },
+  "16315": {
+   "id": 16315,
+   "word": "나흘",
+   "pos": "noun",
+   "gloss": "four days",
+   "level": 1,
+   "pron": "나흘",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "The four days.",
+   "savedAt": 1796953172685
+  },
+  "30189": {
+   "id": 30189,
+   "word": "일주일",
+   "pos": "noun",
+   "gloss": "one week; a week",
+   "level": 1,
+   "pron": "일쭈일",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "Seven days from Monday to Sunday, or one week.",
+   "savedAt": 1796953171685
+  },
+  "60490": {
+   "id": 60490,
+   "word": "달",
+   "pos": "bound noun",
+   "gloss": "month",
+   "level": 1,
+   "pron": "달",
+   "forms": [],
+   "homonym": 2,
+   "roman": "",
+   "definition": "A bound noun that serves as a unit for counting one of 12 divisions of a year.",
+   "savedAt": 1796953170685
+  },
+  "70749": {
+   "id": 70749,
+   "word": "동안",
+   "pos": "noun",
+   "gloss": "while",
+   "level": 1,
+   "pron": "동안",
+   "forms": [],
+   "homonym": 1,
+   "roman": "",
+   "definition": "The period from one time to another.",
+   "savedAt": 1796953169685
+  },
+  "62263": {
+   "id": 62263,
+   "word": "그러나",
+   "pos": "adverb",
+   "gloss": "but; however",
+   "level": 1,
+   "pron": "그러나",
+   "forms": [],
+   "homonym": 1,
+   "roman": "",
+   "definition": "A word used to indicate that a statement is the opposite of the following statement.",
+   "savedAt": 1796953168685
+  },
+  "72412": {
+   "id": 72412,
+   "word": "하지만",
+   "pos": "adverb",
+   "gloss": "but; however",
+   "level": 1,
+   "pron": "하지만",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "A word used to connect two statements that are opposite in meaning to each other.",
+   "savedAt": 1796953167685
+  },
+  "61169": {
+   "id": 61169,
+   "word": "그래서",
+   "pos": "adverb",
+   "gloss": "so; therefore",
+   "level": 1,
+   "pron": "그래서",
+   "forms": [],
+   "homonym": 1,
+   "roman": "",
+   "definition": "A word used when the preceding statement is the basis for the following statement.",
+   "savedAt": 1796953166685
+  },
+  "70717": {
+   "id": 70717,
+   "word": "그런데",
+   "pos": "adverb",
+   "gloss": "by the way",
+   "level": 1,
+   "pron": "그런데",
+   "forms": [],
+   "homonym": 1,
+   "roman": "",
+   "definition": "A word used to change the direction of a story while relating it to the preceding statement.",
+   "savedAt": 1796953165685
+  },
+  "58276": {
+   "id": 58276,
+   "word": "그러면",
+   "pos": "adverb",
+   "gloss": "if so",
+   "level": 1,
+   "pron": "그러면",
+   "forms": [],
+   "homonym": 1,
+   "roman": "",
+   "definition": "A conjunctive adverb used when the following statement is conditional upon the preceding one.",
+   "savedAt": 1796953164685
+  },
+  "62240": {
+   "id": 62240,
+   "word": "그리고",
+   "pos": "adverb",
+   "gloss": "and",
+   "level": 1,
+   "pron": "그리고",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "A word used to connect the preceding statement with the following one.",
+   "savedAt": 1796953163685
+  },
+  "58609": {
+   "id": 58609,
+   "word": "그러니까",
+   "pos": "adverb",
+   "gloss": "so",
+   "level": 1,
+   "pron": "그러니까",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "For that reason, or therefore.",
+   "savedAt": 1796953162685
+  },
+  "36276": {
+   "id": 36276,
+   "word": "그러므로",
+   "pos": "adverb",
+   "gloss": "therefore; so; hence",
+   "level": 1,
+   "pron": "그러므로",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "An adverb used when the preceding statement is the reason for, grounds for, or condition of the following statement.",
+   "savedAt": 1796953161685
+  },
+  "62597": {
+   "id": 62597,
+   "word": "주무시다",
+   "pos": "verb",
+   "gloss": "sleep",
+   "level": 1,
+   "pron": "주무시다",
+   "forms": [
+    [
+     "주무시어",
+     []
+    ],
+    [
+     "주무시니",
+     []
+    ]
+   ],
+   "homonym": 0,
+   "roman": "",
+   "definition": "(honorific) To sleep.",
+   "savedAt": 1796953160685
+  },
+  "36013": {
+   "id": 36013,
+   "word": "근데",
+   "pos": "adverb",
+   "gloss": "by the way",
+   "level": 2,
+   "pron": "근데",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "A word used to change the direction of a story while relating it to the preceding content.",
+   "savedAt": 1796953159685
+  },
+  "65532": {
+   "id": 65532,
+   "word": "뛰다",
+   "pos": "verb",
+   "gloss": "jump; hop; leap",
+   "level": 2,
+   "pron": "뛰다",
+   "forms": [
+    [
+     "뛰어",
+     []
+    ],
+    [
+     "뛰니",
+     []
+    ]
+   ],
+   "homonym": 1,
+   "roman": "",
+   "definition": "To make a body jump high.",
+   "savedAt": 1796953158685
+  },
+  "64531": {
+   "id": 64531,
+   "word": "다음",
+   "pos": "noun",
+   "gloss": "next; following",
+   "level": 1,
+   "pron": "다음",
+   "forms": [],
+   "homonym": 0,
+   "roman": "",
+   "definition": "Something that comes right after another in a sequence of time, place, turn, etc.",
+   "savedAt": 1796953157685
+  },
+  "26897": {
+   "id": 26897,
+   "word": "주",
+   "pos": "noun",
+   "gloss": "week",
+   "level": 3,
+   "pron": "주",
+   "forms": [],
+   "homonym": 3,
+   "roman": "",
+   "definition": "The seven-day period from Monday to Sunday.",
+   "savedAt": 1796953156685
+  },
+  "26823": {
+   "id": 26823,
+   "word": "년",
+   "pos": "bound noun",
+   "gloss": "nyeon",
+   "level": 1,
+   "pron": "년",
+   "forms": [],
+   "homonym": 2,
+   "roman": "",
+   "definition": "A bound noun that serves as a unit for counting the number of years.",
+   "savedAt": 1796953155685
+  }
+ }
+}

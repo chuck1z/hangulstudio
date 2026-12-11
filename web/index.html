@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HangulStudio</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='1' y='1' width='30' height='30' fill='%23fff' stroke='%232f7d5b' stroke-width='2'/%3E%3Ctext x='16' y='23' font-size='19' text-anchor='middle' fill='%2314213d'%3E%ED%95%9C%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=IBM+Plex+Sans+KR:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <header class="top">
+    <h1><a href="#dictionary">HangulStudio</a></h1>
+    <nav aria-label="Sections">
+      <a id="nav-dictionary" href="#dictionary">Dictionary</a>
+      <a id="nav-translate" href="#translate">Translate</a>
+      <a id="nav-conjugate" href="#conjugate">Conjugate</a>
+      <a id="nav-numbers" href="#numbers">Numbers</a>
+      <a id="nav-quiz" href="#quiz">Quiz</a>
+    </nav>
+    <div class="row tools">
+      <button id="voice" type="button" class="text-button">Voice</button>
+      <button id="backup" type="button" class="text-button">Backup</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="module-dictionary" class="dictionary" aria-label="Dictionary">
+      <div class="browse">
+        <input id="search" type="search" autocomplete="off" aria-label="Search the dictionary" placeholder="Search 춥다, cold, or chupda" title="Press / to search from anywhere">
+        <div id="scope"></div>
+        <div id="filters" class="row">
+          <select id="level" aria-label="Level">
+            <option value="1">Beginner</option>
+            <option value="2">Intermediate</option>
+            <option value="3">Advanced</option>
+            <option value="0">All levels</option>
+          </select>
+          <select id="pos" aria-label="Part of speech">
+            <option value="">All word types</option>
+            <option value="noun">Nouns</option>
+            <option value="verb">Verbs</option>
+            <option value="adjective">Adjectives</option>
+            <option value="adverb">Adverbs</option>
+            <option value="other">Other</option>
+          </select>
+        </div>
+        <div class="row spread">
+          <span id="result-count" class="hint" aria-live="polite"></span>
+          <button id="add-word" type="button" class="text-button">Add a word</button>
+        </div>
+        <button id="batch" type="button" hidden>Get examples for words that have none</button>
+        <ul id="results" class="results"></ul>
+        <button id="more" type="button" hidden>Show more</button>
+      </div>
+      <article id="entry" class="entry"></article>
+    </section>
+
+    <section id="module-translate" class="sheet wide stack" aria-label="Translate" hidden></section>
+
+    <section id="module-conjugate" class="sheet wide stack" aria-label="Conjugate" hidden>
+      <form id="conjugate-form" class="row">
+        <input id="conjugate-input" lang="ko" autocomplete="off" aria-label="Verb or adjective ending in 다" placeholder="먹다, 춥다, 모르다">
+        <button type="submit" class="primary">Conjugate</button>
+      </form>
+      <div id="shortcuts" class="row chips"></div>
+      <div id="homonyms" class="row chips"></div>
+      <div id="speech-level"></div>
+      <div id="conjugation" aria-live="polite"></div>
+    </section>
+
+    <section id="module-numbers" class="sheet wide stack numbers" aria-label="Numbers" hidden></section>
+
+    <section id="module-quiz" aria-label="Quiz" hidden>
+      <div id="quiz"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Dictionary: <a href="https://krdict.korean.go.kr/" rel="noreferrer">Basic Korean Dictionary</a> by the National Institute of Korean Language, <a href="https://creativecommons.org/licenses/by-sa/2.0/kr/" rel="noreferrer">CC BY-SA 2.0 KR</a>. <span id="dictionary-info"></span></p>
+    <p>Speech: <a href="https://github.com/rany2/edge-tts" rel="noreferrer">edge-tts</a>. Your saved words and examples stay in this browser; use Backup to keep a copy.</p>
+    <p>Translation: Google Translate, DeepL or Argos Translate, whichever you choose.</p>
+  </footer>
+
+  <div id="toasts" aria-live="polite"></div>
+</body>
+</html>

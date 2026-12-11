@@ -1,0 +1,6360 @@
+{
+ "app": "HangulStudio",
+ "version": 1,
+ "exportedAt": "2026-12-11T02:20:50+00:00",
+ "saved": {
+  "own-vocab-1": {
+   "id": "own-vocab-1",
+   "word": "가다",
+   "gloss": "go",
+   "pos": "verb",
+   "roman": "",
+   "savedAt": 1796955650469
+  },
+  "own-vocab-2": {
+   "id": "own-vocab-2",
+   "word": "오다",
+   "gloss": "come",
+   "pos": "verb",
+   "roman": "",
+   "savedAt": 1796955650468
+  },
+  "own-vocab-3": {
+   "id": "own-vocab-3",
+   "word": "자다",
+   "gloss": "sleep",
+   "pos": "verb",
+   "roman": "",
+   "savedAt": 1796955650467
+  },
+  "own-vocab-4": {
+   "id": "own-vocab-4",
+   "word": "사다",
+   "gloss": "buy",
+   "pos": "verb",
+   "roman": "",
+   "savedAt": 1796955650466
+  },
+  "own-vocab-5": {
+   "id": "own-vocab-5",
+   "word": "보다",
+   "gloss": "see; watch",
+   "pos": "verb",
+   "roman": "",
+   "savedAt": 1796955650465
+  },
+  "own-vocab-6": {
+   "id": "own-vocab-6",
+   "word": "살다",
+   "gloss": "live",
+   "pos": "verb",
+   "roman": "",
+   "savedAt": 1796955650464
+  },
+  "own-vocab-7": {
+   "id": "own-vocab-7",
+   "word": "먹다",
+   "gloss": "eat",
+   "pos": "verb",
+   "roman": "",
+   "savedAt": 1796955650463
+  },
+  "own-vocab-8": {
+   "id": "own-vocab-8",
+   "word": "읽다",
+   "gloss": "read",
+   "pos": "verb",
+   "roman": "",
+   "savedAt": 1796955650462
+  },
+  "own-vocab-9": {
+   "id": "own-vocab-9",
+   "word": "만들다",
+   "gloss": "make",
+   "pos": "verb",
+   "roman": "",
+   "savedAt": 1796955650461
+  },
+  "own-vocab-10": {
+   "id": "own-vocab-10",
+   "word": "공부하다",
+   "gloss": "study",
+   "pos": "verb",
+   "roman": "",
+   "savedAt": 1796955650460
+  },
+  "own-vocab-11": {
+   "id": "own-vocab-11",
+   "word": "사랑하다",
+   "gloss": "love",
+   "pos": "verb",
+   "roman": "",
+   "savedAt": 1796955650459
+  },
+  "own-vocab-12": {
+   "id": "own-vocab-12",
+   "word": "일하다",
+   "gloss": "work",
+   "pos": "verb",
+   "roman": "",
+   "savedAt": 1796955650458
+  },
+  "own-vocab-13": {
+   "id": "own-vocab-13",
+   "word": "배우다",
+   "gloss": "learn",
+   "pos": "verb",
+   "roman": "",
+   "savedAt": 1796955650457
+  },
+  "own-vocab-14": {
+   "id": "own-vocab-14",
+   "word": "쓰다",
+   "gloss": "write; use (an umbrella)",
+   "pos": "verb",
+   "roman": "",
+   "savedAt": 1796955650456
+  },
+  "own-vocab-15": {
+   "id": "own-vocab-15",
+   "word": "뛰다",
+   "gloss": "run; jump",
+   "pos": "verb",
+   "roman": "",
+   "savedAt": 1796955650455
+  },
+  "own-vocab-16": {
+   "id": "own-vocab-16",
+   "word": "떠나다",
+   "gloss": "leave",
+   "pos": "verb",
+   "roman": "",
+   "savedAt": 1796955650454
+  },
+  "own-vocab-17": {
+   "id": "own-vocab-17",
+   "word": "끄다",
+   "gloss": "turn off",
+   "pos": "verb",
+   "roman": "",
+   "savedAt": 1796955650453
+  },
+  "own-vocab-18": {
+   "id": "own-vocab-18",
+   "word": "씻다",
+   "gloss": "wash",
+   "pos": "verb",
+   "roman": "",
+   "savedAt": 1796955650452
+  },
+  "own-vocab-19": {
+   "id": "own-vocab-19",
+   "word": "찾다",
+   "gloss": "look for; find",
+   "pos": "verb",
+   "roman": "",
+   "savedAt": 1796955650451
+  },
+  "own-vocab-20": {
+   "id": "own-vocab-20",
+   "word": "결혼하다",
+   "gloss": "get married",
+   "pos": "verb",
+   "roman": "",
+   "savedAt": 1796955650450
+  },
+  "own-vocab-21": {
+   "id": "own-vocab-21",
+   "word": "좋아하다",
+   "gloss": "like",
+   "pos": "verb",
+   "roman": "",
+   "savedAt": 1796955650449
+  },
+  "own-vocab-22": {
+   "id": "own-vocab-22",
+   "word": "듣다",
+   "gloss": "listen; hear",
+   "pos": "verb",
+   "roman": "",
+   "savedAt": 1796955650448
+  },
+  "own-vocab-23": {
+   "id": "own-vocab-23",
+   "word": "묻다",
+   "gloss": "ask",
+   "pos": "verb",
+   "roman": "",
+   "savedAt": 1796955650447
+  },
+  "own-vocab-24": {
+   "id": "own-vocab-24",
+   "word": "걷다",
+   "gloss": "walk",
+   "pos": "verb",
+   "roman": "",
+   "savedAt": 1796955650446
+  },
+  "own-vocab-25": {
+   "id": "own-vocab-25",
+   "word": "믿다",
+   "gloss": "believe",
+   "pos": "verb",
+   "roman": "",
+   "savedAt": 1796955650445
+  },
+  "own-vocab-26": {
+   "id": "own-vocab-26",
+   "word": "받다",
+   "gloss": "receive",
+   "pos": "verb",
+   "roman": "",
+   "savedAt": 1796955650444
+  },
+  "own-vocab-27": {
+   "id": "own-vocab-27",
+   "word": "닫다",
+   "gloss": "close",
+   "pos": "verb",
+   "roman": "",
+   "savedAt": 1796955650443
+  },
+  "own-vocab-28": {
+   "id": "own-vocab-28",
+   "word": "만나다",
+   "gloss": "meet",
+   "pos": "verb",
+   "roman": "",
+   "savedAt": 1796955650442
+  },
+  "own-vocab-29": {
+   "id": "own-vocab-29",
+   "word": "잡다",
+   "gloss": "catch; grab",
+   "pos": "verb",
+   "roman": "",
+   "savedAt": 1796955650441
+  },
+  "own-vocab-30": {
+   "id": "own-vocab-30",
+   "word": "입다",
+   "gloss": "wear (clothes)",
+   "pos": "verb",
+   "roman": "",
+   "savedAt": 1796955650440
+  },
+  "own-vocab-31": {
+   "id": "own-vocab-31",
+   "word": "놀다",
+   "gloss": "play; hang out",
+   "pos": "verb",
+   "roman": "",
+   "savedAt": 1796955650439
+  },
+  "own-vocab-32": {
+   "id": "own-vocab-32",
+   "word": "노래하다",
+   "gloss": "sing",
+   "pos": "verb",
+   "roman": "",
+   "savedAt": 1796955650438
+  },
+  "own-vocab-33": {
+   "id": "own-vocab-33",
+   "word": "돕다",
+   "gloss": "help",
+   "pos": "verb",
+   "roman": "",
+   "savedAt": 1796955650437
+  },
+  "own-vocab-34": {
+   "id": "own-vocab-34",
+   "word": "마시다",
+   "gloss": "drink",
+   "pos": "verb",
+   "roman": "",
+   "savedAt": 1796955650436
+  },
+  "own-vocab-35": {
+   "id": "own-vocab-35",
+   "word": "기다리다",
+   "gloss": "wait",
+   "pos": "verb",
+   "roman": "",
+   "savedAt": 1796955650435
+  },
+  "own-vocab-36": {
+   "id": "own-vocab-36",
+   "word": "내리다",
+   "gloss": "get off; come down",
+   "pos": "verb",
+   "roman": "",
+   "savedAt": 1796955650434
+  },
+  "own-vocab-37": {
+   "id": "own-vocab-37",
+   "word": "산책하다",
+   "gloss": "take a walk",
+   "pos": "verb",
+   "roman": "",
+   "savedAt": 1796955650433
+  },
+  "own-vocab-38": {
+   "id": "own-vocab-38",
+   "word": "크다",
+   "gloss": "big",
+   "pos": "adjective",
+   "roman": "",
+   "savedAt": 1796955650432
+  },
+  "own-vocab-39": {
+   "id": "own-vocab-39",
+   "word": "작다",
+   "gloss": "small",
+   "pos": "adjective",
+   "roman": "",
+   "savedAt": 1796955650431
+  },
+  "own-vocab-40": {
+   "id": "own-vocab-40",
+   "word": "많다",
+   "gloss": "many; a lot",
+   "pos": "adjective",
+   "roman": "",
+   "savedAt": 1796955650430
+  },
+  "own-vocab-41": {
+   "id": "own-vocab-41",
+   "word": "좋다",
+   "gloss": "good",
+   "pos": "adjective",
+   "roman": "",
+   "savedAt": 1796955650429
+  },
+  "own-vocab-42": {
+   "id": "own-vocab-42",
+   "word": "행복하다",
+   "gloss": "happy",
+   "pos": "adjective",
+   "roman": "",
+   "savedAt": 1796955650428
+  },
+  "own-vocab-43": {
+   "id": "own-vocab-43",
+   "word": "비싸다",
+   "gloss": "expensive",
+   "pos": "adjective",
+   "roman": "",
+   "savedAt": 1796955650427
+  },
+  "own-vocab-44": {
+   "id": "own-vocab-44",
+   "word": "싸다",
+   "gloss": "cheap",
+   "pos": "adjective",
+   "roman": "",
+   "savedAt": 1796955650426
+  },
+  "own-vocab-45": {
+   "id": "own-vocab-45",
+   "word": "짜다",
+   "gloss": "salty",
+   "pos": "adjective",
+   "roman": "",
+   "savedAt": 1796955650425
+  },
+  "own-vocab-46": {
+   "id": "own-vocab-46",
+   "word": "쓰다",
+   "gloss": "bitter",
+   "pos": "adjective",
+   "roman": "",
+   "savedAt": 1796955650424
+  },
+  "own-vocab-47": {
+   "id": "own-vocab-47",
+   "word": "예쁘다",
+   "gloss": "pretty",
+   "pos": "adjective",
+   "roman": "",
+   "savedAt": 1796955650423
+  },
+  "own-vocab-48": {
+   "id": "own-vocab-48",
+   "word": "바쁘다",
+   "gloss": "busy",
+   "pos": "adjective",
+   "roman": "",
+   "savedAt": 1796955650422
+  },
+  "own-vocab-49": {
+   "id": "own-vocab-49",
+   "word": "나쁘다",
+   "gloss": "bad",
+   "pos": "adjective",
+   "roman": "",
+   "savedAt": 1796955650421
+  },
+  "own-vocab-50": {
+   "id": "own-vocab-50",
+   "word": "아프다",
+   "gloss": "sick; hurt",
+   "pos": "adjective",
+   "roman": "",
+   "savedAt": 1796955650420
+  },
+  "own-vocab-51": {
+   "id": "own-vocab-51",
+   "word": "슬프다",
+   "gloss": "sad",
+   "pos": "adjective",
+   "roman": "",
+   "savedAt": 1796955650419
+  },
+  "own-vocab-52": {
+   "id": "own-vocab-52",
+   "word": "덥다",
+   "gloss": "hot (weather)",
+   "pos": "adjective",
+   "roman": "",
+   "savedAt": 1796955650418
+  },
+  "own-vocab-53": {
+   "id": "own-vocab-53",
+   "word": "뜨겁다",
+   "gloss": "hot (to the touch)",
+   "pos": "adjective",
+   "roman": "",
+   "savedAt": 1796955650417
+  },
+  "own-vocab-54": {
+   "id": "own-vocab-54",
+   "word": "춥다",
+   "gloss": "cold (weather)",
+   "pos": "adjective",
+   "roman": "",
+   "savedAt": 1796955650416
+  },
+  "own-vocab-55": {
+   "id": "own-vocab-55",
+   "word": "차갑다",
+   "gloss": "cold (to the touch)",
+   "pos": "adjective",
+   "roman": "",
+   "savedAt": 1796955650415
+  },
+  "own-vocab-56": {
+   "id": "own-vocab-56",
+   "word": "어렵다",
+   "gloss": "difficult",
+   "pos": "adjective",
+   "roman": "",
+   "savedAt": 1796955650414
+  },
+  "own-vocab-57": {
+   "id": "own-vocab-57",
+   "word": "좁다",
+   "gloss": "narrow",
+   "pos": "adjective",
+   "roman": "",
+   "savedAt": 1796955650413
+  },
+  "own-vocab-58": {
+   "id": "own-vocab-58",
+   "word": "쉽다",
+   "gloss": "easy",
+   "pos": "adjective",
+   "roman": "",
+   "savedAt": 1796955650412
+  },
+  "own-vocab-59": {
+   "id": "own-vocab-59",
+   "word": "맛있다",
+   "gloss": "delicious",
+   "pos": "adjective",
+   "roman": "",
+   "savedAt": 1796955650411
+  },
+  "own-vocab-60": {
+   "id": "own-vocab-60",
+   "word": "고맙다",
+   "gloss": "thankful",
+   "pos": "adjective",
+   "roman": "",
+   "savedAt": 1796955650410
+  },
+  "own-vocab-61": {
+   "id": "own-vocab-61",
+   "word": "학교",
+   "gloss": "school",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650409
+  },
+  "own-vocab-62": {
+   "id": "own-vocab-62",
+   "word": "대학교",
+   "gloss": "university",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650408
+  },
+  "own-vocab-63": {
+   "id": "own-vocab-63",
+   "word": "학원",
+   "gloss": "private academy",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650407
+  },
+  "own-vocab-64": {
+   "id": "own-vocab-64",
+   "word": "회사",
+   "gloss": "company",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650406
+  },
+  "own-vocab-65": {
+   "id": "own-vocab-65",
+   "word": "은행",
+   "gloss": "bank",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650405
+  },
+  "own-vocab-66": {
+   "id": "own-vocab-66",
+   "word": "우체국",
+   "gloss": "post office",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650404
+  },
+  "own-vocab-67": {
+   "id": "own-vocab-67",
+   "word": "소방서",
+   "gloss": "fire station",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650403
+  },
+  "own-vocab-68": {
+   "id": "own-vocab-68",
+   "word": "약국",
+   "gloss": "pharmacy",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650402
+  },
+  "own-vocab-69": {
+   "id": "own-vocab-69",
+   "word": "미용실",
+   "gloss": "hair salon",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650401
+  },
+  "own-vocab-70": {
+   "id": "own-vocab-70",
+   "word": "화장실",
+   "gloss": "bathroom; toilet",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650400
+  },
+  "own-vocab-71": {
+   "id": "own-vocab-71",
+   "word": "시장",
+   "gloss": "market",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650399
+  },
+  "own-vocab-72": {
+   "id": "own-vocab-72",
+   "word": "공항",
+   "gloss": "airport",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650398
+  },
+  "own-vocab-73": {
+   "id": "own-vocab-73",
+   "word": "동물원",
+   "gloss": "zoo",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650397
+  },
+  "own-vocab-74": {
+   "id": "own-vocab-74",
+   "word": "카페",
+   "gloss": "café",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650396
+  },
+  "own-vocab-75": {
+   "id": "own-vocab-75",
+   "word": "도시",
+   "gloss": "city",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650395
+  },
+  "own-vocab-76": {
+   "id": "own-vocab-76",
+   "word": "호주",
+   "gloss": "Australia",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650394
+  },
+  "own-vocab-77": {
+   "id": "own-vocab-77",
+   "word": "파리",
+   "gloss": "Paris",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650393
+  },
+  "own-vocab-78": {
+   "id": "own-vocab-78",
+   "word": "한국",
+   "gloss": "Korea",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650392
+  },
+  "own-vocab-79": {
+   "id": "own-vocab-79",
+   "word": "집",
+   "gloss": "house; home",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650391
+  },
+  "own-vocab-80": {
+   "id": "own-vocab-80",
+   "word": "방",
+   "gloss": "room",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650390
+  },
+  "own-vocab-81": {
+   "id": "own-vocab-81",
+   "word": "운동장",
+   "gloss": "sports field",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650389
+  },
+  "own-vocab-82": {
+   "id": "own-vocab-82",
+   "word": "경찰서",
+   "gloss": "police station",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650388
+  },
+  "own-vocab-83": {
+   "id": "own-vocab-83",
+   "word": "서점",
+   "gloss": "bookstore",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650387
+  },
+  "own-vocab-84": {
+   "id": "own-vocab-84",
+   "word": "병원",
+   "gloss": "hospital",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650386
+  },
+  "own-vocab-85": {
+   "id": "own-vocab-85",
+   "word": "도서관",
+   "gloss": "library",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650385
+  },
+  "own-vocab-86": {
+   "id": "own-vocab-86",
+   "word": "백화점",
+   "gloss": "department store",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650384
+  },
+  "own-vocab-87": {
+   "id": "own-vocab-87",
+   "word": "공원",
+   "gloss": "park",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650383
+  },
+  "own-vocab-88": {
+   "id": "own-vocab-88",
+   "word": "노래방",
+   "gloss": "karaoke room",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650382
+  },
+  "own-vocab-89": {
+   "id": "own-vocab-89",
+   "word": "한국 식당",
+   "gloss": "Korean restaurant",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650381
+  },
+  "own-vocab-90": {
+   "id": "own-vocab-90",
+   "word": "위",
+   "gloss": "on top; above",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650380
+  },
+  "own-vocab-91": {
+   "id": "own-vocab-91",
+   "word": "아래",
+   "gloss": "below; under",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650379
+  },
+  "own-vocab-92": {
+   "id": "own-vocab-92",
+   "word": "밑",
+   "gloss": "below; under",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650378
+  },
+  "own-vocab-93": {
+   "id": "own-vocab-93",
+   "word": "앞",
+   "gloss": "front",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650377
+  },
+  "own-vocab-94": {
+   "id": "own-vocab-94",
+   "word": "뒤",
+   "gloss": "behind; back",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650376
+  },
+  "own-vocab-95": {
+   "id": "own-vocab-95",
+   "word": "왼쪽",
+   "gloss": "left",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650375
+  },
+  "own-vocab-96": {
+   "id": "own-vocab-96",
+   "word": "오른쪽",
+   "gloss": "right",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650374
+  },
+  "own-vocab-97": {
+   "id": "own-vocab-97",
+   "word": "옆",
+   "gloss": "next to; beside",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650373
+  },
+  "own-vocab-98": {
+   "id": "own-vocab-98",
+   "word": "안",
+   "gloss": "inside",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650372
+  },
+  "own-vocab-99": {
+   "id": "own-vocab-99",
+   "word": "속",
+   "gloss": "inside",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650371
+  },
+  "own-vocab-100": {
+   "id": "own-vocab-100",
+   "word": "밖",
+   "gloss": "outside",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650370
+  },
+  "own-vocab-101": {
+   "id": "own-vocab-101",
+   "word": "겉",
+   "gloss": "outside",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650369
+  },
+  "own-vocab-102": {
+   "id": "own-vocab-102",
+   "word": "가운데",
+   "gloss": "middle",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650368
+  },
+  "own-vocab-103": {
+   "id": "own-vocab-103",
+   "word": "학생",
+   "gloss": "student",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650367
+  },
+  "own-vocab-104": {
+   "id": "own-vocab-104",
+   "word": "선생님",
+   "gloss": "teacher",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650366
+  },
+  "own-vocab-105": {
+   "id": "own-vocab-105",
+   "word": "경찰",
+   "gloss": "police officer",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650365
+  },
+  "own-vocab-106": {
+   "id": "own-vocab-106",
+   "word": "회사원",
+   "gloss": "office worker",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650364
+  },
+  "own-vocab-107": {
+   "id": "own-vocab-107",
+   "word": "의사",
+   "gloss": "doctor",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650363
+  },
+  "own-vocab-108": {
+   "id": "own-vocab-108",
+   "word": "간호사",
+   "gloss": "nurse",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650362
+  },
+  "own-vocab-109": {
+   "id": "own-vocab-109",
+   "word": "가정주부",
+   "gloss": "homemaker",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650361
+  },
+  "own-vocab-110": {
+   "id": "own-vocab-110",
+   "word": "유튜버",
+   "gloss": "YouTuber",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650360
+  },
+  "own-vocab-111": {
+   "id": "own-vocab-111",
+   "word": "배우",
+   "gloss": "actor",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650359
+  },
+  "own-vocab-112": {
+   "id": "own-vocab-112",
+   "word": "기자",
+   "gloss": "journalist",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650358
+  },
+  "own-vocab-113": {
+   "id": "own-vocab-113",
+   "word": "가수",
+   "gloss": "singer",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650357
+  },
+  "own-vocab-114": {
+   "id": "own-vocab-114",
+   "word": "요리사",
+   "gloss": "cook; chef",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650356
+  },
+  "own-vocab-115": {
+   "id": "own-vocab-115",
+   "word": "아버지",
+   "gloss": "father",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650355
+  },
+  "own-vocab-116": {
+   "id": "own-vocab-116",
+   "word": "아빠",
+   "gloss": "dad",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650354
+  },
+  "own-vocab-117": {
+   "id": "own-vocab-117",
+   "word": "엄마",
+   "gloss": "mom",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650353
+  },
+  "own-vocab-118": {
+   "id": "own-vocab-118",
+   "word": "이모",
+   "gloss": "aunt (mother's sister)",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650352
+  },
+  "own-vocab-119": {
+   "id": "own-vocab-119",
+   "word": "고모",
+   "gloss": "aunt (father's sister)",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650351
+  },
+  "own-vocab-120": {
+   "id": "own-vocab-120",
+   "word": "부모",
+   "gloss": "parents",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650350
+  },
+  "own-vocab-121": {
+   "id": "own-vocab-121",
+   "word": "오빠",
+   "gloss": "older brother (of a woman)",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650349
+  },
+  "own-vocab-122": {
+   "id": "own-vocab-122",
+   "word": "아우",
+   "gloss": "younger sibling (old-fashioned)",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650348
+  },
+  "own-vocab-123": {
+   "id": "own-vocab-123",
+   "word": "아이",
+   "gloss": "child",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650347
+  },
+  "own-vocab-124": {
+   "id": "own-vocab-124",
+   "word": "아가씨",
+   "gloss": "young lady",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650346
+  },
+  "own-vocab-125": {
+   "id": "own-vocab-125",
+   "word": "여자",
+   "gloss": "woman",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650345
+  },
+  "own-vocab-126": {
+   "id": "own-vocab-126",
+   "word": "남자",
+   "gloss": "man",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650344
+  },
+  "own-vocab-127": {
+   "id": "own-vocab-127",
+   "word": "어머니",
+   "gloss": "mother",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650343
+  },
+  "own-vocab-128": {
+   "id": "own-vocab-128",
+   "word": "동생",
+   "gloss": "younger sibling",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650342
+  },
+  "own-vocab-129": {
+   "id": "own-vocab-129",
+   "word": "친구",
+   "gloss": "friend",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650341
+  },
+  "own-vocab-130": {
+   "id": "own-vocab-130",
+   "word": "남자친구",
+   "gloss": "boyfriend",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650340
+  },
+  "own-vocab-131": {
+   "id": "own-vocab-131",
+   "word": "한국 사람",
+   "gloss": "Korean (person)",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650339
+  },
+  "own-vocab-132": {
+   "id": "own-vocab-132",
+   "word": "소방관",
+   "gloss": "firefighter",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650338
+  },
+  "own-vocab-133": {
+   "id": "own-vocab-133",
+   "word": "도둑",
+   "gloss": "thief",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650337
+  },
+  "own-vocab-134": {
+   "id": "own-vocab-134",
+   "word": "저",
+   "gloss": "I (polite)",
+   "pos": "other",
+   "roman": "",
+   "savedAt": 1796955650336
+  },
+  "own-vocab-135": {
+   "id": "own-vocab-135",
+   "word": "나",
+   "gloss": "I (casual)",
+   "pos": "other",
+   "roman": "",
+   "savedAt": 1796955650335
+  },
+  "own-vocab-136": {
+   "id": "own-vocab-136",
+   "word": "저희",
+   "gloss": "we (humble)",
+   "pos": "other",
+   "roman": "",
+   "savedAt": 1796955650334
+  },
+  "own-vocab-137": {
+   "id": "own-vocab-137",
+   "word": "저희들",
+   "gloss": "we (humble)",
+   "pos": "other",
+   "roman": "",
+   "savedAt": 1796955650333
+  },
+  "own-vocab-138": {
+   "id": "own-vocab-138",
+   "word": "우리",
+   "gloss": "we; our",
+   "pos": "other",
+   "roman": "",
+   "savedAt": 1796955650332
+  },
+  "own-vocab-139": {
+   "id": "own-vocab-139",
+   "word": "우리들",
+   "gloss": "we; our",
+   "pos": "other",
+   "roman": "",
+   "savedAt": 1796955650331
+  },
+  "own-vocab-140": {
+   "id": "own-vocab-140",
+   "word": "당신",
+   "gloss": "you (between spouses)",
+   "pos": "other",
+   "roman": "",
+   "savedAt": 1796955650330
+  },
+  "own-vocab-141": {
+   "id": "own-vocab-141",
+   "word": "너",
+   "gloss": "you (casual)",
+   "pos": "other",
+   "roman": "",
+   "savedAt": 1796955650329
+  },
+  "own-vocab-142": {
+   "id": "own-vocab-142",
+   "word": "당신들",
+   "gloss": "you all",
+   "pos": "other",
+   "roman": "",
+   "savedAt": 1796955650328
+  },
+  "own-vocab-143": {
+   "id": "own-vocab-143",
+   "word": "여러분",
+   "gloss": "you all",
+   "pos": "other",
+   "roman": "",
+   "savedAt": 1796955650327
+  },
+  "own-vocab-144": {
+   "id": "own-vocab-144",
+   "word": "여러분들",
+   "gloss": "you all",
+   "pos": "other",
+   "roman": "",
+   "savedAt": 1796955650326
+  },
+  "own-vocab-145": {
+   "id": "own-vocab-145",
+   "word": "너희",
+   "gloss": "you guys (casual)",
+   "pos": "other",
+   "roman": "",
+   "savedAt": 1796955650325
+  },
+  "own-vocab-146": {
+   "id": "own-vocab-146",
+   "word": "너희들",
+   "gloss": "you guys (casual)",
+   "pos": "other",
+   "roman": "",
+   "savedAt": 1796955650324
+  },
+  "own-vocab-147": {
+   "id": "own-vocab-147",
+   "word": "그",
+   "gloss": "he",
+   "pos": "other",
+   "roman": "",
+   "savedAt": 1796955650323
+  },
+  "own-vocab-148": {
+   "id": "own-vocab-148",
+   "word": "그녀",
+   "gloss": "she",
+   "pos": "other",
+   "roman": "",
+   "savedAt": 1796955650322
+  },
+  "own-vocab-149": {
+   "id": "own-vocab-149",
+   "word": "그들",
+   "gloss": "they",
+   "pos": "other",
+   "roman": "",
+   "savedAt": 1796955650321
+  },
+  "own-vocab-150": {
+   "id": "own-vocab-150",
+   "word": "안녕하세요",
+   "gloss": "hello",
+   "pos": "phrase",
+   "roman": "",
+   "savedAt": 1796955650320
+  },
+  "own-vocab-151": {
+   "id": "own-vocab-151",
+   "word": "안녕히 가세요",
+   "gloss": "goodbye (to someone leaving)",
+   "pos": "phrase",
+   "roman": "",
+   "savedAt": 1796955650319
+  },
+  "own-vocab-152": {
+   "id": "own-vocab-152",
+   "word": "잘 가요",
+   "gloss": "goodbye (to someone leaving)",
+   "pos": "phrase",
+   "roman": "",
+   "savedAt": 1796955650318
+  },
+  "own-vocab-153": {
+   "id": "own-vocab-153",
+   "word": "안녕히 계세요",
+   "gloss": "goodbye (when you are leaving)",
+   "pos": "phrase",
+   "roman": "",
+   "savedAt": 1796955650317
+  },
+  "own-vocab-154": {
+   "id": "own-vocab-154",
+   "word": "잘 있어요",
+   "gloss": "goodbye (when you are leaving)",
+   "pos": "phrase",
+   "roman": "",
+   "savedAt": 1796955650316
+  },
+  "own-vocab-155": {
+   "id": "own-vocab-155",
+   "word": "안녕히 주무세요",
+   "gloss": "good night",
+   "pos": "phrase",
+   "roman": "",
+   "savedAt": 1796955650315
+  },
+  "own-vocab-156": {
+   "id": "own-vocab-156",
+   "word": "잘 자요",
+   "gloss": "good night",
+   "pos": "phrase",
+   "roman": "",
+   "savedAt": 1796955650314
+  },
+  "own-vocab-157": {
+   "id": "own-vocab-157",
+   "word": "굿나잇",
+   "gloss": "good night",
+   "pos": "phrase",
+   "roman": "",
+   "savedAt": 1796955650313
+  },
+  "own-vocab-158": {
+   "id": "own-vocab-158",
+   "word": "굿밤",
+   "gloss": "good night",
+   "pos": "phrase",
+   "roman": "",
+   "savedAt": 1796955650312
+  },
+  "own-vocab-159": {
+   "id": "own-vocab-159",
+   "word": "처음 뵙겠습니다",
+   "gloss": "how do you do (first meeting)",
+   "pos": "phrase",
+   "roman": "",
+   "savedAt": 1796955650311
+  },
+  "own-vocab-160": {
+   "id": "own-vocab-160",
+   "word": "만나서 반갑습니다",
+   "gloss": "nice to meet you",
+   "pos": "phrase",
+   "roman": "",
+   "savedAt": 1796955650310
+  },
+  "own-vocab-161": {
+   "id": "own-vocab-161",
+   "word": "오랜만이에요",
+   "gloss": "long time no see",
+   "pos": "phrase",
+   "roman": "",
+   "savedAt": 1796955650309
+  },
+  "own-vocab-162": {
+   "id": "own-vocab-162",
+   "word": "잘 지내요?",
+   "gloss": "how are you?",
+   "pos": "phrase",
+   "roman": "",
+   "savedAt": 1796955650308
+  },
+  "own-vocab-163": {
+   "id": "own-vocab-163",
+   "word": "고마워요",
+   "gloss": "thank you",
+   "pos": "phrase",
+   "roman": "",
+   "savedAt": 1796955650307
+  },
+  "own-vocab-164": {
+   "id": "own-vocab-164",
+   "word": "괜찮아요",
+   "gloss": "it's okay",
+   "pos": "phrase",
+   "roman": "",
+   "savedAt": 1796955650306
+  },
+  "own-vocab-165": {
+   "id": "own-vocab-165",
+   "word": "천만에요",
+   "gloss": "you're welcome",
+   "pos": "phrase",
+   "roman": "",
+   "savedAt": 1796955650305
+  },
+  "own-vocab-166": {
+   "id": "own-vocab-166",
+   "word": "머리",
+   "gloss": "head",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650304
+  },
+  "own-vocab-167": {
+   "id": "own-vocab-167",
+   "word": "어깨",
+   "gloss": "shoulder",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650303
+  },
+  "own-vocab-168": {
+   "id": "own-vocab-168",
+   "word": "팔",
+   "gloss": "arm",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650302
+  },
+  "own-vocab-169": {
+   "id": "own-vocab-169",
+   "word": "손",
+   "gloss": "hand",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650301
+  },
+  "own-vocab-170": {
+   "id": "own-vocab-170",
+   "word": "허리",
+   "gloss": "waist; lower back",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650300
+  },
+  "own-vocab-171": {
+   "id": "own-vocab-171",
+   "word": "다리",
+   "gloss": "leg",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650299
+  },
+  "own-vocab-172": {
+   "id": "own-vocab-172",
+   "word": "무릎",
+   "gloss": "knee",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650298
+  },
+  "own-vocab-173": {
+   "id": "own-vocab-173",
+   "word": "발",
+   "gloss": "foot",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650297
+  },
+  "own-vocab-174": {
+   "id": "own-vocab-174",
+   "word": "눈",
+   "gloss": "eye",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650296
+  },
+  "own-vocab-175": {
+   "id": "own-vocab-175",
+   "word": "코",
+   "gloss": "nose",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650295
+  },
+  "own-vocab-176": {
+   "id": "own-vocab-176",
+   "word": "입",
+   "gloss": "mouth",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650294
+  },
+  "own-vocab-177": {
+   "id": "own-vocab-177",
+   "word": "귀",
+   "gloss": "ear",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650293
+  },
+  "own-vocab-178": {
+   "id": "own-vocab-178",
+   "word": "이",
+   "gloss": "tooth",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650292
+  },
+  "own-vocab-179": {
+   "id": "own-vocab-179",
+   "word": "손목시계",
+   "gloss": "wristwatch",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650291
+  },
+  "own-vocab-180": {
+   "id": "own-vocab-180",
+   "word": "시계",
+   "gloss": "clock; watch",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650290
+  },
+  "own-vocab-181": {
+   "id": "own-vocab-181",
+   "word": "표",
+   "gloss": "ticket",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650289
+  },
+  "own-vocab-182": {
+   "id": "own-vocab-182",
+   "word": "핸드폰",
+   "gloss": "cell phone",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650288
+  },
+  "own-vocab-183": {
+   "id": "own-vocab-183",
+   "word": "애플리케이션",
+   "gloss": "app",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650287
+  },
+  "own-vocab-184": {
+   "id": "own-vocab-184",
+   "word": "어플",
+   "gloss": "app",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650286
+  },
+  "own-vocab-185": {
+   "id": "own-vocab-185",
+   "word": "컴퓨터",
+   "gloss": "computer",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650285
+  },
+  "own-vocab-186": {
+   "id": "own-vocab-186",
+   "word": "라디오",
+   "gloss": "radio",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650284
+  },
+  "own-vocab-187": {
+   "id": "own-vocab-187",
+   "word": "사전",
+   "gloss": "dictionary",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650283
+  },
+  "own-vocab-188": {
+   "id": "own-vocab-188",
+   "word": "단어",
+   "gloss": "word",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650282
+  },
+  "own-vocab-189": {
+   "id": "own-vocab-189",
+   "word": "노트",
+   "gloss": "notebook; notes",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650281
+  },
+  "own-vocab-190": {
+   "id": "own-vocab-190",
+   "word": "책상",
+   "gloss": "desk",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650280
+  },
+  "own-vocab-191": {
+   "id": "own-vocab-191",
+   "word": "의자",
+   "gloss": "chair",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650279
+  },
+  "own-vocab-192": {
+   "id": "own-vocab-192",
+   "word": "소파",
+   "gloss": "sofa",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650278
+  },
+  "own-vocab-193": {
+   "id": "own-vocab-193",
+   "word": "베개",
+   "gloss": "pillow",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650277
+  },
+  "own-vocab-194": {
+   "id": "own-vocab-194",
+   "word": "신문",
+   "gloss": "newspaper",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650276
+  },
+  "own-vocab-195": {
+   "id": "own-vocab-195",
+   "word": "종이",
+   "gloss": "paper",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650275
+  },
+  "own-vocab-196": {
+   "id": "own-vocab-196",
+   "word": "공책",
+   "gloss": "notebook",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650274
+  },
+  "own-vocab-197": {
+   "id": "own-vocab-197",
+   "word": "연필",
+   "gloss": "pencil",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650273
+  },
+  "own-vocab-198": {
+   "id": "own-vocab-198",
+   "word": "지우개",
+   "gloss": "eraser",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650272
+  },
+  "own-vocab-199": {
+   "id": "own-vocab-199",
+   "word": "가위",
+   "gloss": "scissors",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650271
+  },
+  "own-vocab-200": {
+   "id": "own-vocab-200",
+   "word": "숟가락",
+   "gloss": "spoon",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650270
+  },
+  "own-vocab-201": {
+   "id": "own-vocab-201",
+   "word": "젓가락",
+   "gloss": "chopsticks",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650269
+  },
+  "own-vocab-202": {
+   "id": "own-vocab-202",
+   "word": "칼",
+   "gloss": "knife",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650268
+  },
+  "own-vocab-203": {
+   "id": "own-vocab-203",
+   "word": "나이프",
+   "gloss": "knife",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650267
+  },
+  "own-vocab-204": {
+   "id": "own-vocab-204",
+   "word": "포크",
+   "gloss": "fork",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650266
+  },
+  "own-vocab-205": {
+   "id": "own-vocab-205",
+   "word": "냄비",
+   "gloss": "pot",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650265
+  },
+  "own-vocab-206": {
+   "id": "own-vocab-206",
+   "word": "프라이팬",
+   "gloss": "frying pan",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650264
+  },
+  "own-vocab-207": {
+   "id": "own-vocab-207",
+   "word": "모자",
+   "gloss": "hat",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650263
+  },
+  "own-vocab-208": {
+   "id": "own-vocab-208",
+   "word": "치마",
+   "gloss": "skirt",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650262
+  },
+  "own-vocab-209": {
+   "id": "own-vocab-209",
+   "word": "신발",
+   "gloss": "shoes",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650261
+  },
+  "own-vocab-210": {
+   "id": "own-vocab-210",
+   "word": "휴지",
+   "gloss": "tissue; toilet paper",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650260
+  },
+  "own-vocab-211": {
+   "id": "own-vocab-211",
+   "word": "쓰레기",
+   "gloss": "trash",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650259
+  },
+  "own-vocab-212": {
+   "id": "own-vocab-212",
+   "word": "버스",
+   "gloss": "bus",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650258
+  },
+  "own-vocab-213": {
+   "id": "own-vocab-213",
+   "word": "차",
+   "gloss": "car; tea",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650257
+  },
+  "own-vocab-214": {
+   "id": "own-vocab-214",
+   "word": "기차",
+   "gloss": "train",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650256
+  },
+  "own-vocab-215": {
+   "id": "own-vocab-215",
+   "word": "피아노",
+   "gloss": "piano",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650255
+  },
+  "own-vocab-216": {
+   "id": "own-vocab-216",
+   "word": "기타",
+   "gloss": "guitar",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650254
+  },
+  "own-vocab-217": {
+   "id": "own-vocab-217",
+   "word": "책",
+   "gloss": "book",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650253
+  },
+  "own-vocab-218": {
+   "id": "own-vocab-218",
+   "word": "편지",
+   "gloss": "letter",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650252
+  },
+  "own-vocab-219": {
+   "id": "own-vocab-219",
+   "word": "불",
+   "gloss": "light; fire",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650251
+  },
+  "own-vocab-220": {
+   "id": "own-vocab-220",
+   "word": "우산",
+   "gloss": "umbrella",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650250
+  },
+  "own-vocab-221": {
+   "id": "own-vocab-221",
+   "word": "비옷",
+   "gloss": "raincoat",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650249
+  },
+  "own-vocab-222": {
+   "id": "own-vocab-222",
+   "word": "옷",
+   "gloss": "clothes",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650248
+  },
+  "own-vocab-223": {
+   "id": "own-vocab-223",
+   "word": "재킷",
+   "gloss": "jacket",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650247
+  },
+  "own-vocab-224": {
+   "id": "own-vocab-224",
+   "word": "물",
+   "gloss": "water",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650246
+  },
+  "own-vocab-225": {
+   "id": "own-vocab-225",
+   "word": "우유",
+   "gloss": "milk",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650245
+  },
+  "own-vocab-226": {
+   "id": "own-vocab-226",
+   "word": "커피",
+   "gloss": "coffee",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650244
+  },
+  "own-vocab-227": {
+   "id": "own-vocab-227",
+   "word": "과자",
+   "gloss": "snack; cookie",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650243
+  },
+  "own-vocab-228": {
+   "id": "own-vocab-228",
+   "word": "피자",
+   "gloss": "pizza",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650242
+  },
+  "own-vocab-229": {
+   "id": "own-vocab-229",
+   "word": "치즈",
+   "gloss": "cheese",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650241
+  },
+  "own-vocab-230": {
+   "id": "own-vocab-230",
+   "word": "두부",
+   "gloss": "tofu",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650240
+  },
+  "own-vocab-231": {
+   "id": "own-vocab-231",
+   "word": "사과",
+   "gloss": "apple",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650239
+  },
+  "own-vocab-232": {
+   "id": "own-vocab-232",
+   "word": "포도",
+   "gloss": "grape",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650238
+  },
+  "own-vocab-233": {
+   "id": "own-vocab-233",
+   "word": "체리",
+   "gloss": "cherry",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650237
+  },
+  "own-vocab-234": {
+   "id": "own-vocab-234",
+   "word": "수박",
+   "gloss": "watermelon",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650236
+  },
+  "own-vocab-235": {
+   "id": "own-vocab-235",
+   "word": "토마토",
+   "gloss": "tomato",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650235
+  },
+  "own-vocab-236": {
+   "id": "own-vocab-236",
+   "word": "야채",
+   "gloss": "vegetable",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650234
+  },
+  "own-vocab-237": {
+   "id": "own-vocab-237",
+   "word": "오이",
+   "gloss": "cucumber",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650233
+  },
+  "own-vocab-238": {
+   "id": "own-vocab-238",
+   "word": "무",
+   "gloss": "radish",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650232
+  },
+  "own-vocab-239": {
+   "id": "own-vocab-239",
+   "word": "고추",
+   "gloss": "chili pepper",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650231
+  },
+  "own-vocab-240": {
+   "id": "own-vocab-240",
+   "word": "가지",
+   "gloss": "eggplant",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650230
+  },
+  "own-vocab-241": {
+   "id": "own-vocab-241",
+   "word": "나비",
+   "gloss": "butterfly",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650229
+  },
+  "own-vocab-242": {
+   "id": "own-vocab-242",
+   "word": "여우",
+   "gloss": "fox",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650228
+  },
+  "own-vocab-243": {
+   "id": "own-vocab-243",
+   "word": "돼지",
+   "gloss": "pig",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650227
+  },
+  "own-vocab-244": {
+   "id": "own-vocab-244",
+   "word": "개미",
+   "gloss": "ant",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650226
+  },
+  "own-vocab-245": {
+   "id": "own-vocab-245",
+   "word": "개구리",
+   "gloss": "frog",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650225
+  },
+  "own-vocab-246": {
+   "id": "own-vocab-246",
+   "word": "토끼",
+   "gloss": "rabbit",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650224
+  },
+  "own-vocab-247": {
+   "id": "own-vocab-247",
+   "word": "코끼리",
+   "gloss": "elephant",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650223
+  },
+  "own-vocab-248": {
+   "id": "own-vocab-248",
+   "word": "꼬리",
+   "gloss": "tail",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650222
+  },
+  "own-vocab-249": {
+   "id": "own-vocab-249",
+   "word": "나무",
+   "gloss": "tree",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650221
+  },
+  "own-vocab-250": {
+   "id": "own-vocab-250",
+   "word": "모래",
+   "gloss": "sand",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650220
+  },
+  "own-vocab-251": {
+   "id": "own-vocab-251",
+   "word": "빛",
+   "gloss": "light",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650219
+  },
+  "own-vocab-252": {
+   "id": "own-vocab-252",
+   "word": "아이스크림",
+   "gloss": "ice cream",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650218
+  },
+  "own-vocab-253": {
+   "id": "own-vocab-253",
+   "word": "주스",
+   "gloss": "juice",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650217
+  },
+  "own-vocab-254": {
+   "id": "own-vocab-254",
+   "word": "김치찌개",
+   "gloss": "kimchi stew",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650216
+  },
+  "own-vocab-255": {
+   "id": "own-vocab-255",
+   "word": "날씨",
+   "gloss": "weather",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650215
+  },
+  "own-vocab-256": {
+   "id": "own-vocab-256",
+   "word": "겨울",
+   "gloss": "winter",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650214
+  },
+  "own-vocab-257": {
+   "id": "own-vocab-257",
+   "word": "비",
+   "gloss": "rain",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650213
+  },
+  "own-vocab-258": {
+   "id": "own-vocab-258",
+   "word": "문제",
+   "gloss": "problem; question (on a test)",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650212
+  },
+  "own-vocab-259": {
+   "id": "own-vocab-259",
+   "word": "음악",
+   "gloss": "music",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650211
+  },
+  "own-vocab-260": {
+   "id": "own-vocab-260",
+   "word": "영화",
+   "gloss": "movie",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650210
+  },
+  "own-vocab-261": {
+   "id": "own-vocab-261",
+   "word": "과일",
+   "gloss": "fruit",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650209
+  },
+  "own-vocab-262": {
+   "id": "own-vocab-262",
+   "word": "이름",
+   "gloss": "name",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650208
+  },
+  "own-vocab-263": {
+   "id": "own-vocab-263",
+   "word": "사랑",
+   "gloss": "love",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650207
+  },
+  "own-vocab-264": {
+   "id": "own-vocab-264",
+   "word": "마음",
+   "gloss": "heart; mind",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650206
+  },
+  "own-vocab-265": {
+   "id": "own-vocab-265",
+   "word": "신",
+   "gloss": "god",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650205
+  },
+  "own-vocab-266": {
+   "id": "own-vocab-266",
+   "word": "기분",
+   "gloss": "mood; feeling",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650204
+  },
+  "own-vocab-267": {
+   "id": "own-vocab-267",
+   "word": "속보",
+   "gloss": "breaking news",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650203
+  },
+  "own-vocab-268": {
+   "id": "own-vocab-268",
+   "word": "열풍",
+   "gloss": "craze; boom",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650202
+  },
+  "own-vocab-269": {
+   "id": "own-vocab-269",
+   "word": "어제",
+   "gloss": "yesterday",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650201
+  },
+  "own-vocab-270": {
+   "id": "own-vocab-270",
+   "word": "모레",
+   "gloss": "the day after tomorrow",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650200
+  },
+  "own-vocab-271": {
+   "id": "own-vocab-271",
+   "word": "그저께",
+   "gloss": "the day before yesterday",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650199
+  },
+  "own-vocab-272": {
+   "id": "own-vocab-272",
+   "word": "오늘",
+   "gloss": "today",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650198
+  },
+  "own-vocab-273": {
+   "id": "own-vocab-273",
+   "word": "예전에",
+   "gloss": "before; in the past",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650197
+  },
+  "own-vocab-274": {
+   "id": "own-vocab-274",
+   "word": "전에",
+   "gloss": "before; in the past",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650196
+  },
+  "own-vocab-275": {
+   "id": "own-vocab-275",
+   "word": "지난주",
+   "gloss": "last week",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650195
+  },
+  "own-vocab-276": {
+   "id": "own-vocab-276",
+   "word": "저번주",
+   "gloss": "last week",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650194
+  },
+  "own-vocab-277": {
+   "id": "own-vocab-277",
+   "word": "지난달",
+   "gloss": "last month",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650193
+  },
+  "own-vocab-278": {
+   "id": "own-vocab-278",
+   "word": "저번달",
+   "gloss": "last month",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650192
+  },
+  "own-vocab-279": {
+   "id": "own-vocab-279",
+   "word": "작년",
+   "gloss": "last year",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650191
+  },
+  "own-vocab-280": {
+   "id": "own-vocab-280",
+   "word": "아까",
+   "gloss": "a little while ago",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650190
+  },
+  "own-vocab-281": {
+   "id": "own-vocab-281",
+   "word": "방금",
+   "gloss": "just now",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650189
+  },
+  "own-vocab-282": {
+   "id": "own-vocab-282",
+   "word": "내일",
+   "gloss": "tomorrow",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650188
+  },
+  "own-vocab-283": {
+   "id": "own-vocab-283",
+   "word": "나중에",
+   "gloss": "later",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650187
+  },
+  "own-vocab-284": {
+   "id": "own-vocab-284",
+   "word": "다음주",
+   "gloss": "next week",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650186
+  },
+  "own-vocab-285": {
+   "id": "own-vocab-285",
+   "word": "아침",
+   "gloss": "morning; breakfast",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650185
+  },
+  "own-vocab-286": {
+   "id": "own-vocab-286",
+   "word": "점심",
+   "gloss": "lunch; midday",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650184
+  },
+  "own-vocab-287": {
+   "id": "own-vocab-287",
+   "word": "오후",
+   "gloss": "afternoon",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650183
+  },
+  "own-vocab-288": {
+   "id": "own-vocab-288",
+   "word": "월요일",
+   "gloss": "Monday",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650182
+  },
+  "own-vocab-289": {
+   "id": "own-vocab-289",
+   "word": "화요일",
+   "gloss": "Tuesday",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650181
+  },
+  "own-vocab-290": {
+   "id": "own-vocab-290",
+   "word": "수요일",
+   "gloss": "Wednesday",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650180
+  },
+  "own-vocab-291": {
+   "id": "own-vocab-291",
+   "word": "목요일",
+   "gloss": "Thursday",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650179
+  },
+  "own-vocab-292": {
+   "id": "own-vocab-292",
+   "word": "금요일",
+   "gloss": "Friday",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650178
+  },
+  "own-vocab-293": {
+   "id": "own-vocab-293",
+   "word": "토요일",
+   "gloss": "Saturday",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650177
+  },
+  "own-vocab-294": {
+   "id": "own-vocab-294",
+   "word": "일요일",
+   "gloss": "Sunday",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650176
+  },
+  "own-vocab-295": {
+   "id": "own-vocab-295",
+   "word": "하루",
+   "gloss": "one day",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650175
+  },
+  "own-vocab-296": {
+   "id": "own-vocab-296",
+   "word": "이틀",
+   "gloss": "two days",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650174
+  },
+  "own-vocab-297": {
+   "id": "own-vocab-297",
+   "word": "사흘",
+   "gloss": "three days",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650173
+  },
+  "own-vocab-298": {
+   "id": "own-vocab-298",
+   "word": "나흘",
+   "gloss": "four days",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650172
+  },
+  "own-vocab-299": {
+   "id": "own-vocab-299",
+   "word": "일주일",
+   "gloss": "one week",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650171
+  },
+  "own-vocab-300": {
+   "id": "own-vocab-300",
+   "word": "일 년",
+   "gloss": "one year",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650170
+  },
+  "own-vocab-301": {
+   "id": "own-vocab-301",
+   "word": "달",
+   "gloss": "month; moon",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650169
+  },
+  "own-vocab-302": {
+   "id": "own-vocab-302",
+   "word": "동안",
+   "gloss": "during; for (a period)",
+   "pos": "noun",
+   "roman": "",
+   "savedAt": 1796955650168
+  },
+  "own-vocab-303": {
+   "id": "own-vocab-303",
+   "word": "그러나",
+   "gloss": "but; however",
+   "pos": "adverb",
+   "roman": "",
+   "savedAt": 1796955650167
+  },
+  "own-vocab-304": {
+   "id": "own-vocab-304",
+   "word": "하지만",
+   "gloss": "but; however",
+   "pos": "adverb",
+   "roman": "",
+   "savedAt": 1796955650166
+  },
+  "own-vocab-305": {
+   "id": "own-vocab-305",
+   "word": "그래서",
+   "gloss": "so; therefore",
+   "pos": "adverb",
+   "roman": "",
+   "savedAt": 1796955650165
+  },
+  "own-vocab-306": {
+   "id": "own-vocab-306",
+   "word": "그런데",
+   "gloss": "but; by the way",
+   "pos": "adverb",
+   "roman": "",
+   "savedAt": 1796955650164
+  },
+  "own-vocab-307": {
+   "id": "own-vocab-307",
+   "word": "근데",
+   "gloss": "but; by the way",
+   "pos": "adverb",
+   "roman": "",
+   "savedAt": 1796955650163
+  },
+  "own-vocab-308": {
+   "id": "own-vocab-308",
+   "word": "그러면",
+   "gloss": "then; in that case",
+   "pos": "adverb",
+   "roman": "",
+   "savedAt": 1796955650162
+  },
+  "own-vocab-309": {
+   "id": "own-vocab-309",
+   "word": "그럼",
+   "gloss": "then; in that case",
+   "pos": "adverb",
+   "roman": "",
+   "savedAt": 1796955650161
+  },
+  "own-vocab-310": {
+   "id": "own-vocab-310",
+   "word": "그리고",
+   "gloss": "and",
+   "pos": "adverb",
+   "roman": "",
+   "savedAt": 1796955650160
+  },
+  "own-vocab-311": {
+   "id": "own-vocab-311",
+   "word": "그러니까",
+   "gloss": "so; that's why",
+   "pos": "adverb",
+   "roman": "",
+   "savedAt": 1796955650159
+  },
+  "own-vocab-312": {
+   "id": "own-vocab-312",
+   "word": "그니까",
+   "gloss": "so; that's why",
+   "pos": "adverb",
+   "roman": "",
+   "savedAt": 1796955650158
+  },
+  "own-vocab-313": {
+   "id": "own-vocab-313",
+   "word": "그러므로",
+   "gloss": "so; that's why",
+   "pos": "adverb",
+   "roman": "",
+   "savedAt": 1796955650157
+  }
+ },
+ "own": [
+  {
+   "id": "own-vocab-1",
+   "word": "가다",
+   "gloss": "go",
+   "pos": "verb",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-2",
+   "word": "오다",
+   "gloss": "come",
+   "pos": "verb",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-3",
+   "word": "자다",
+   "gloss": "sleep",
+   "pos": "verb",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-4",
+   "word": "사다",
+   "gloss": "buy",
+   "pos": "verb",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-5",
+   "word": "보다",
+   "gloss": "see; watch",
+   "pos": "verb",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-6",
+   "word": "살다",
+   "gloss": "live",
+   "pos": "verb",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-7",
+   "word": "먹다",
+   "gloss": "eat",
+   "pos": "verb",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-8",
+   "word": "읽다",
+   "gloss": "read",
+   "pos": "verb",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-9",
+   "word": "만들다",
+   "gloss": "make",
+   "pos": "verb",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-10",
+   "word": "공부하다",
+   "gloss": "study",
+   "pos": "verb",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-11",
+   "word": "사랑하다",
+   "gloss": "love",
+   "pos": "verb",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-12",
+   "word": "일하다",
+   "gloss": "work",
+   "pos": "verb",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-13",
+   "word": "배우다",
+   "gloss": "learn",
+   "pos": "verb",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-14",
+   "word": "쓰다",
+   "gloss": "write; use (an umbrella)",
+   "pos": "verb",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-15",
+   "word": "뛰다",
+   "gloss": "run; jump",
+   "pos": "verb",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-16",
+   "word": "떠나다",
+   "gloss": "leave",
+   "pos": "verb",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-17",
+   "word": "끄다",
+   "gloss": "turn off",
+   "pos": "verb",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-18",
+   "word": "씻다",
+   "gloss": "wash",
+   "pos": "verb",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-19",
+   "word": "찾다",
+   "gloss": "look for; find",
+   "pos": "verb",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-20",
+   "word": "결혼하다",
+   "gloss": "get married",
+   "pos": "verb",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-21",
+   "word": "좋아하다",
+   "gloss": "like",
+   "pos": "verb",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-22",
+   "word": "듣다",
+   "gloss": "listen; hear",
+   "pos": "verb",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-23",
+   "word": "묻다",
+   "gloss": "ask",
+   "pos": "verb",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-24",
+   "word": "걷다",
+   "gloss": "walk",
+   "pos": "verb",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-25",
+   "word": "믿다",
+   "gloss": "believe",
+   "pos": "verb",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-26",
+   "word": "받다",
+   "gloss": "receive",
+   "pos": "verb",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-27",
+   "word": "닫다",
+   "gloss": "close",
+   "pos": "verb",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-28",
+   "word": "만나다",
+   "gloss": "meet",
+   "pos": "verb",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-29",
+   "word": "잡다",
+   "gloss": "catch; grab",
+   "pos": "verb",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-30",
+   "word": "입다",
+   "gloss": "wear (clothes)",
+   "pos": "verb",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-31",
+   "word": "놀다",
+   "gloss": "play; hang out",
+   "pos": "verb",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-32",
+   "word": "노래하다",
+   "gloss": "sing",
+   "pos": "verb",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-33",
+   "word": "돕다",
+   "gloss": "help",
+   "pos": "verb",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-34",
+   "word": "마시다",
+   "gloss": "drink",
+   "pos": "verb",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-35",
+   "word": "기다리다",
+   "gloss": "wait",
+   "pos": "verb",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-36",
+   "word": "내리다",
+   "gloss": "get off; come down",
+   "pos": "verb",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-37",
+   "word": "산책하다",
+   "gloss": "take a walk",
+   "pos": "verb",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-38",
+   "word": "크다",
+   "gloss": "big",
+   "pos": "adjective",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-39",
+   "word": "작다",
+   "gloss": "small",
+   "pos": "adjective",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-40",
+   "word": "많다",
+   "gloss": "many; a lot",
+   "pos": "adjective",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-41",
+   "word": "좋다",
+   "gloss": "good",
+   "pos": "adjective",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-42",
+   "word": "행복하다",
+   "gloss": "happy",
+   "pos": "adjective",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-43",
+   "word": "비싸다",
+   "gloss": "expensive",
+   "pos": "adjective",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-44",
+   "word": "싸다",
+   "gloss": "cheap",
+   "pos": "adjective",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-45",
+   "word": "짜다",
+   "gloss": "salty",
+   "pos": "adjective",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-46",
+   "word": "쓰다",
+   "gloss": "bitter",
+   "pos": "adjective",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-47",
+   "word": "예쁘다",
+   "gloss": "pretty",
+   "pos": "adjective",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-48",
+   "word": "바쁘다",
+   "gloss": "busy",
+   "pos": "adjective",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-49",
+   "word": "나쁘다",
+   "gloss": "bad",
+   "pos": "adjective",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-50",
+   "word": "아프다",
+   "gloss": "sick; hurt",
+   "pos": "adjective",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-51",
+   "word": "슬프다",
+   "gloss": "sad",
+   "pos": "adjective",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-52",
+   "word": "덥다",
+   "gloss": "hot (weather)",
+   "pos": "adjective",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-53",
+   "word": "뜨겁다",
+   "gloss": "hot (to the touch)",
+   "pos": "adjective",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-54",
+   "word": "춥다",
+   "gloss": "cold (weather)",
+   "pos": "adjective",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-55",
+   "word": "차갑다",
+   "gloss": "cold (to the touch)",
+   "pos": "adjective",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-56",
+   "word": "어렵다",
+   "gloss": "difficult",
+   "pos": "adjective",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-57",
+   "word": "좁다",
+   "gloss": "narrow",
+   "pos": "adjective",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-58",
+   "word": "쉽다",
+   "gloss": "easy",
+   "pos": "adjective",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-59",
+   "word": "맛있다",
+   "gloss": "delicious",
+   "pos": "adjective",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-60",
+   "word": "고맙다",
+   "gloss": "thankful",
+   "pos": "adjective",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-61",
+   "word": "학교",
+   "gloss": "school",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-62",
+   "word": "대학교",
+   "gloss": "university",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-63",
+   "word": "학원",
+   "gloss": "private academy",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-64",
+   "word": "회사",
+   "gloss": "company",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-65",
+   "word": "은행",
+   "gloss": "bank",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-66",
+   "word": "우체국",
+   "gloss": "post office",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-67",
+   "word": "소방서",
+   "gloss": "fire station",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-68",
+   "word": "약국",
+   "gloss": "pharmacy",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-69",
+   "word": "미용실",
+   "gloss": "hair salon",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-70",
+   "word": "화장실",
+   "gloss": "bathroom; toilet",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-71",
+   "word": "시장",
+   "gloss": "market",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-72",
+   "word": "공항",
+   "gloss": "airport",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-73",
+   "word": "동물원",
+   "gloss": "zoo",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-74",
+   "word": "카페",
+   "gloss": "café",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-75",
+   "word": "도시",
+   "gloss": "city",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-76",
+   "word": "호주",
+   "gloss": "Australia",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-77",
+   "word": "파리",
+   "gloss": "Paris",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-78",
+   "word": "한국",
+   "gloss": "Korea",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-79",
+   "word": "집",
+   "gloss": "house; home",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-80",
+   "word": "방",
+   "gloss": "room",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-81",
+   "word": "운동장",
+   "gloss": "sports field",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-82",
+   "word": "경찰서",
+   "gloss": "police station",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-83",
+   "word": "서점",
+   "gloss": "bookstore",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-84",
+   "word": "병원",
+   "gloss": "hospital",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-85",
+   "word": "도서관",
+   "gloss": "library",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-86",
+   "word": "백화점",
+   "gloss": "department store",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-87",
+   "word": "공원",
+   "gloss": "park",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-88",
+   "word": "노래방",
+   "gloss": "karaoke room",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-89",
+   "word": "한국 식당",
+   "gloss": "Korean restaurant",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-90",
+   "word": "위",
+   "gloss": "on top; above",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-91",
+   "word": "아래",
+   "gloss": "below; under",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-92",
+   "word": "밑",
+   "gloss": "below; under",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-93",
+   "word": "앞",
+   "gloss": "front",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-94",
+   "word": "뒤",
+   "gloss": "behind; back",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-95",
+   "word": "왼쪽",
+   "gloss": "left",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-96",
+   "word": "오른쪽",
+   "gloss": "right",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-97",
+   "word": "옆",
+   "gloss": "next to; beside",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-98",
+   "word": "안",
+   "gloss": "inside",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-99",
+   "word": "속",
+   "gloss": "inside",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-100",
+   "word": "밖",
+   "gloss": "outside",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-101",
+   "word": "겉",
+   "gloss": "outside",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-102",
+   "word": "가운데",
+   "gloss": "middle",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-103",
+   "word": "학생",
+   "gloss": "student",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-104",
+   "word": "선생님",
+   "gloss": "teacher",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-105",
+   "word": "경찰",
+   "gloss": "police officer",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-106",
+   "word": "회사원",
+   "gloss": "office worker",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-107",
+   "word": "의사",
+   "gloss": "doctor",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-108",
+   "word": "간호사",
+   "gloss": "nurse",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-109",
+   "word": "가정주부",
+   "gloss": "homemaker",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-110",
+   "word": "유튜버",
+   "gloss": "YouTuber",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-111",
+   "word": "배우",
+   "gloss": "actor",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-112",
+   "word": "기자",
+   "gloss": "journalist",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-113",
+   "word": "가수",
+   "gloss": "singer",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-114",
+   "word": "요리사",
+   "gloss": "cook; chef",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-115",
+   "word": "아버지",
+   "gloss": "father",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-116",
+   "word": "아빠",
+   "gloss": "dad",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-117",
+   "word": "엄마",
+   "gloss": "mom",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-118",
+   "word": "이모",
+   "gloss": "aunt (mother's sister)",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-119",
+   "word": "고모",
+   "gloss": "aunt (father's sister)",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-120",
+   "word": "부모",
+   "gloss": "parents",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-121",
+   "word": "오빠",
+   "gloss": "older brother (of a woman)",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-122",
+   "word": "아우",
+   "gloss": "younger sibling (old-fashioned)",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-123",
+   "word": "아이",
+   "gloss": "child",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-124",
+   "word": "아가씨",
+   "gloss": "young lady",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-125",
+   "word": "여자",
+   "gloss": "woman",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-126",
+   "word": "남자",
+   "gloss": "man",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-127",
+   "word": "어머니",
+   "gloss": "mother",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-128",
+   "word": "동생",
+   "gloss": "younger sibling",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-129",
+   "word": "친구",
+   "gloss": "friend",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-130",
+   "word": "남자친구",
+   "gloss": "boyfriend",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-131",
+   "word": "한국 사람",
+   "gloss": "Korean (person)",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-132",
+   "word": "소방관",
+   "gloss": "firefighter",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-133",
+   "word": "도둑",
+   "gloss": "thief",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-134",
+   "word": "저",
+   "gloss": "I (polite)",
+   "pos": "other",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-135",
+   "word": "나",
+   "gloss": "I (casual)",
+   "pos": "other",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-136",
+   "word": "저희",
+   "gloss": "we (humble)",
+   "pos": "other",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-137",
+   "word": "저희들",
+   "gloss": "we (humble)",
+   "pos": "other",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-138",
+   "word": "우리",
+   "gloss": "we; our",
+   "pos": "other",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-139",
+   "word": "우리들",
+   "gloss": "we; our",
+   "pos": "other",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-140",
+   "word": "당신",
+   "gloss": "you (between spouses)",
+   "pos": "other",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-141",
+   "word": "너",
+   "gloss": "you (casual)",
+   "pos": "other",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-142",
+   "word": "당신들",
+   "gloss": "you all",
+   "pos": "other",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-143",
+   "word": "여러분",
+   "gloss": "you all",
+   "pos": "other",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-144",
+   "word": "여러분들",
+   "gloss": "you all",
+   "pos": "other",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-145",
+   "word": "너희",
+   "gloss": "you guys (casual)",
+   "pos": "other",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-146",
+   "word": "너희들",
+   "gloss": "you guys (casual)",
+   "pos": "other",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-147",
+   "word": "그",
+   "gloss": "he",
+   "pos": "other",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-148",
+   "word": "그녀",
+   "gloss": "she",
+   "pos": "other",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-149",
+   "word": "그들",
+   "gloss": "they",
+   "pos": "other",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-150",
+   "word": "안녕하세요",
+   "gloss": "hello",
+   "pos": "phrase",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-151",
+   "word": "안녕히 가세요",
+   "gloss": "goodbye (to someone leaving)",
+   "pos": "phrase",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-152",
+   "word": "잘 가요",
+   "gloss": "goodbye (to someone leaving)",
+   "pos": "phrase",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-153",
+   "word": "안녕히 계세요",
+   "gloss": "goodbye (when you are leaving)",
+   "pos": "phrase",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-154",
+   "word": "잘 있어요",
+   "gloss": "goodbye (when you are leaving)",
+   "pos": "phrase",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-155",
+   "word": "안녕히 주무세요",
+   "gloss": "good night",
+   "pos": "phrase",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-156",
+   "word": "잘 자요",
+   "gloss": "good night",
+   "pos": "phrase",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-157",
+   "word": "굿나잇",
+   "gloss": "good night",
+   "pos": "phrase",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-158",
+   "word": "굿밤",
+   "gloss": "good night",
+   "pos": "phrase",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-159",
+   "word": "처음 뵙겠습니다",
+   "gloss": "how do you do (first meeting)",
+   "pos": "phrase",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-160",
+   "word": "만나서 반갑습니다",
+   "gloss": "nice to meet you",
+   "pos": "phrase",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-161",
+   "word": "오랜만이에요",
+   "gloss": "long time no see",
+   "pos": "phrase",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-162",
+   "word": "잘 지내요?",
+   "gloss": "how are you?",
+   "pos": "phrase",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-163",
+   "word": "고마워요",
+   "gloss": "thank you",
+   "pos": "phrase",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-164",
+   "word": "괜찮아요",
+   "gloss": "it's okay",
+   "pos": "phrase",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-165",
+   "word": "천만에요",
+   "gloss": "you're welcome",
+   "pos": "phrase",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-166",
+   "word": "머리",
+   "gloss": "head",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-167",
+   "word": "어깨",
+   "gloss": "shoulder",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-168",
+   "word": "팔",
+   "gloss": "arm",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-169",
+   "word": "손",
+   "gloss": "hand",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-170",
+   "word": "허리",
+   "gloss": "waist; lower back",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-171",
+   "word": "다리",
+   "gloss": "leg",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-172",
+   "word": "무릎",
+   "gloss": "knee",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-173",
+   "word": "발",
+   "gloss": "foot",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-174",
+   "word": "눈",
+   "gloss": "eye",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-175",
+   "word": "코",
+   "gloss": "nose",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-176",
+   "word": "입",
+   "gloss": "mouth",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-177",
+   "word": "귀",
+   "gloss": "ear",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-178",
+   "word": "이",
+   "gloss": "tooth",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-179",
+   "word": "손목시계",
+   "gloss": "wristwatch",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-180",
+   "word": "시계",
+   "gloss": "clock; watch",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-181",
+   "word": "표",
+   "gloss": "ticket",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-182",
+   "word": "핸드폰",
+   "gloss": "cell phone",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-183",
+   "word": "애플리케이션",
+   "gloss": "app",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-184",
+   "word": "어플",
+   "gloss": "app",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-185",
+   "word": "컴퓨터",
+   "gloss": "computer",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-186",
+   "word": "라디오",
+   "gloss": "radio",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-187",
+   "word": "사전",
+   "gloss": "dictionary",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-188",
+   "word": "단어",
+   "gloss": "word",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-189",
+   "word": "노트",
+   "gloss": "notebook; notes",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-190",
+   "word": "책상",
+   "gloss": "desk",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-191",
+   "word": "의자",
+   "gloss": "chair",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-192",
+   "word": "소파",
+   "gloss": "sofa",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-193",
+   "word": "베개",
+   "gloss": "pillow",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-194",
+   "word": "신문",
+   "gloss": "newspaper",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-195",
+   "word": "종이",
+   "gloss": "paper",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-196",
+   "word": "공책",
+   "gloss": "notebook",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-197",
+   "word": "연필",
+   "gloss": "pencil",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-198",
+   "word": "지우개",
+   "gloss": "eraser",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-199",
+   "word": "가위",
+   "gloss": "scissors",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-200",
+   "word": "숟가락",
+   "gloss": "spoon",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-201",
+   "word": "젓가락",
+   "gloss": "chopsticks",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-202",
+   "word": "칼",
+   "gloss": "knife",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-203",
+   "word": "나이프",
+   "gloss": "knife",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-204",
+   "word": "포크",
+   "gloss": "fork",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-205",
+   "word": "냄비",
+   "gloss": "pot",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-206",
+   "word": "프라이팬",
+   "gloss": "frying pan",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-207",
+   "word": "모자",
+   "gloss": "hat",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-208",
+   "word": "치마",
+   "gloss": "skirt",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-209",
+   "word": "신발",
+   "gloss": "shoes",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-210",
+   "word": "휴지",
+   "gloss": "tissue; toilet paper",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-211",
+   "word": "쓰레기",
+   "gloss": "trash",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-212",
+   "word": "버스",
+   "gloss": "bus",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-213",
+   "word": "차",
+   "gloss": "car; tea",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-214",
+   "word": "기차",
+   "gloss": "train",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-215",
+   "word": "피아노",
+   "gloss": "piano",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-216",
+   "word": "기타",
+   "gloss": "guitar",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-217",
+   "word": "책",
+   "gloss": "book",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-218",
+   "word": "편지",
+   "gloss": "letter",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-219",
+   "word": "불",
+   "gloss": "light; fire",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-220",
+   "word": "우산",
+   "gloss": "umbrella",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-221",
+   "word": "비옷",
+   "gloss": "raincoat",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-222",
+   "word": "옷",
+   "gloss": "clothes",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-223",
+   "word": "재킷",
+   "gloss": "jacket",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-224",
+   "word": "물",
+   "gloss": "water",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-225",
+   "word": "우유",
+   "gloss": "milk",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-226",
+   "word": "커피",
+   "gloss": "coffee",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-227",
+   "word": "과자",
+   "gloss": "snack; cookie",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-228",
+   "word": "피자",
+   "gloss": "pizza",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-229",
+   "word": "치즈",
+   "gloss": "cheese",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-230",
+   "word": "두부",
+   "gloss": "tofu",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-231",
+   "word": "사과",
+   "gloss": "apple",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-232",
+   "word": "포도",
+   "gloss": "grape",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-233",
+   "word": "체리",
+   "gloss": "cherry",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-234",
+   "word": "수박",
+   "gloss": "watermelon",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-235",
+   "word": "토마토",
+   "gloss": "tomato",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-236",
+   "word": "야채",
+   "gloss": "vegetable",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-237",
+   "word": "오이",
+   "gloss": "cucumber",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-238",
+   "word": "무",
+   "gloss": "radish",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-239",
+   "word": "고추",
+   "gloss": "chili pepper",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-240",
+   "word": "가지",
+   "gloss": "eggplant",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-241",
+   "word": "나비",
+   "gloss": "butterfly",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-242",
+   "word": "여우",
+   "gloss": "fox",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-243",
+   "word": "돼지",
+   "gloss": "pig",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-244",
+   "word": "개미",
+   "gloss": "ant",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-245",
+   "word": "개구리",
+   "gloss": "frog",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-246",
+   "word": "토끼",
+   "gloss": "rabbit",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-247",
+   "word": "코끼리",
+   "gloss": "elephant",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-248",
+   "word": "꼬리",
+   "gloss": "tail",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-249",
+   "word": "나무",
+   "gloss": "tree",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-250",
+   "word": "모래",
+   "gloss": "sand",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-251",
+   "word": "빛",
+   "gloss": "light",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-252",
+   "word": "아이스크림",
+   "gloss": "ice cream",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-253",
+   "word": "주스",
+   "gloss": "juice",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-254",
+   "word": "김치찌개",
+   "gloss": "kimchi stew",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-255",
+   "word": "날씨",
+   "gloss": "weather",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-256",
+   "word": "겨울",
+   "gloss": "winter",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-257",
+   "word": "비",
+   "gloss": "rain",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-258",
+   "word": "문제",
+   "gloss": "problem; question (on a test)",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-259",
+   "word": "음악",
+   "gloss": "music",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-260",
+   "word": "영화",
+   "gloss": "movie",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-261",
+   "word": "과일",
+   "gloss": "fruit",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-262",
+   "word": "이름",
+   "gloss": "name",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-263",
+   "word": "사랑",
+   "gloss": "love",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-264",
+   "word": "마음",
+   "gloss": "heart; mind",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-265",
+   "word": "신",
+   "gloss": "god",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-266",
+   "word": "기분",
+   "gloss": "mood; feeling",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-267",
+   "word": "속보",
+   "gloss": "breaking news",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-268",
+   "word": "열풍",
+   "gloss": "craze; boom",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-269",
+   "word": "어제",
+   "gloss": "yesterday",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-270",
+   "word": "모레",
+   "gloss": "the day after tomorrow",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-271",
+   "word": "그저께",
+   "gloss": "the day before yesterday",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-272",
+   "word": "오늘",
+   "gloss": "today",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-273",
+   "word": "예전에",
+   "gloss": "before; in the past",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-274",
+   "word": "전에",
+   "gloss": "before; in the past",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-275",
+   "word": "지난주",
+   "gloss": "last week",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-276",
+   "word": "저번주",
+   "gloss": "last week",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-277",
+   "word": "지난달",
+   "gloss": "last month",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-278",
+   "word": "저번달",
+   "gloss": "last month",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-279",
+   "word": "작년",
+   "gloss": "last year",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-280",
+   "word": "아까",
+   "gloss": "a little while ago",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-281",
+   "word": "방금",
+   "gloss": "just now",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-282",
+   "word": "내일",
+   "gloss": "tomorrow",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-283",
+   "word": "나중에",
+   "gloss": "later",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-284",
+   "word": "다음주",
+   "gloss": "next week",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-285",
+   "word": "아침",
+   "gloss": "morning; breakfast",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-286",
+   "word": "점심",
+   "gloss": "lunch; midday",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-287",
+   "word": "오후",
+   "gloss": "afternoon",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-288",
+   "word": "월요일",
+   "gloss": "Monday",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-289",
+   "word": "화요일",
+   "gloss": "Tuesday",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-290",
+   "word": "수요일",
+   "gloss": "Wednesday",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-291",
+   "word": "목요일",
+   "gloss": "Thursday",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-292",
+   "word": "금요일",
+   "gloss": "Friday",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-293",
+   "word": "토요일",
+   "gloss": "Saturday",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-294",
+   "word": "일요일",
+   "gloss": "Sunday",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-295",
+   "word": "하루",
+   "gloss": "one day",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-296",
+   "word": "이틀",
+   "gloss": "two days",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-297",
+   "word": "사흘",
+   "gloss": "three days",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-298",
+   "word": "나흘",
+   "gloss": "four days",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-299",
+   "word": "일주일",
+   "gloss": "one week",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-300",
+   "word": "일 년",
+   "gloss": "one year",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-301",
+   "word": "달",
+   "gloss": "month; moon",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-302",
+   "word": "동안",
+   "gloss": "during; for (a period)",
+   "pos": "noun",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-303",
+   "word": "그러나",
+   "gloss": "but; however",
+   "pos": "adverb",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-304",
+   "word": "하지만",
+   "gloss": "but; however",
+   "pos": "adverb",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-305",
+   "word": "그래서",
+   "gloss": "so; therefore",
+   "pos": "adverb",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-306",
+   "word": "그런데",
+   "gloss": "but; by the way",
+   "pos": "adverb",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-307",
+   "word": "근데",
+   "gloss": "but; by the way",
+   "pos": "adverb",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-308",
+   "word": "그러면",
+   "gloss": "then; in that case",
+   "pos": "adverb",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-309",
+   "word": "그럼",
+   "gloss": "then; in that case",
+   "pos": "adverb",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-310",
+   "word": "그리고",
+   "gloss": "and",
+   "pos": "adverb",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-311",
+   "word": "그러니까",
+   "gloss": "so; that's why",
+   "pos": "adverb",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-312",
+   "word": "그니까",
+   "gloss": "so; that's why",
+   "pos": "adverb",
+   "roman": ""
+  },
+  {
+   "id": "own-vocab-313",
+   "word": "그러므로",
+   "gloss": "so; that's why",
+   "pos": "adverb",
+   "roman": ""
+  }
+ ],
+ "lists": [
+  {
+   "id": "list-vocab-1",
+   "name": "Verbs",
+   "items": [
+    {
+     "id": "vocab-1-1",
+     "word": "가다",
+     "gloss": "go"
+    },
+    {
+     "id": "vocab-1-2",
+     "word": "오다",
+     "gloss": "come"
+    },
+    {
+     "id": "vocab-1-3",
+     "word": "자다",
+     "gloss": "sleep"
+    },
+    {
+     "id": "vocab-1-4",
+     "word": "사다",
+     "gloss": "buy"
+    },
+    {
+     "id": "vocab-1-5",
+     "word": "보다",
+     "gloss": "see; watch"
+    },
+    {
+     "id": "vocab-1-6",
+     "word": "살다",
+     "gloss": "live"
+    },
+    {
+     "id": "vocab-1-7",
+     "word": "먹다",
+     "gloss": "eat"
+    },
+    {
+     "id": "vocab-1-8",
+     "word": "읽다",
+     "gloss": "read"
+    },
+    {
+     "id": "vocab-1-9",
+     "word": "만들다",
+     "gloss": "make"
+    },
+    {
+     "id": "vocab-1-10",
+     "word": "공부하다",
+     "gloss": "study"
+    },
+    {
+     "id": "vocab-1-11",
+     "word": "사랑하다",
+     "gloss": "love"
+    },
+    {
+     "id": "vocab-1-12",
+     "word": "일하다",
+     "gloss": "work"
+    },
+    {
+     "id": "vocab-1-13",
+     "word": "배우다",
+     "gloss": "learn"
+    },
+    {
+     "id": "vocab-1-14",
+     "word": "쓰다",
+     "gloss": "write"
+    },
+    {
+     "id": "vocab-1-15",
+     "word": "뛰다",
+     "gloss": "run; jump"
+    },
+    {
+     "id": "vocab-1-16",
+     "word": "떠나다",
+     "gloss": "leave"
+    },
+    {
+     "id": "vocab-1-17",
+     "word": "끄다",
+     "gloss": "turn off"
+    },
+    {
+     "id": "vocab-1-18",
+     "word": "씻다",
+     "gloss": "wash"
+    },
+    {
+     "id": "vocab-1-19",
+     "word": "찾다",
+     "gloss": "look for; find"
+    },
+    {
+     "id": "vocab-1-20",
+     "word": "결혼하다",
+     "gloss": "get married"
+    },
+    {
+     "id": "vocab-1-21",
+     "word": "좋아하다",
+     "gloss": "like"
+    },
+    {
+     "id": "vocab-1-22",
+     "word": "듣다",
+     "gloss": "listen; hear"
+    },
+    {
+     "id": "vocab-1-23",
+     "word": "묻다",
+     "gloss": "ask"
+    },
+    {
+     "id": "vocab-1-24",
+     "word": "걷다",
+     "gloss": "walk"
+    },
+    {
+     "id": "vocab-1-25",
+     "word": "믿다",
+     "gloss": "believe"
+    },
+    {
+     "id": "vocab-1-26",
+     "word": "받다",
+     "gloss": "receive"
+    },
+    {
+     "id": "vocab-1-27",
+     "word": "닫다",
+     "gloss": "close"
+    },
+    {
+     "id": "vocab-1-28",
+     "word": "만나다",
+     "gloss": "meet"
+    },
+    {
+     "id": "vocab-1-29",
+     "word": "잡다",
+     "gloss": "catch; grab"
+    },
+    {
+     "id": "vocab-1-30",
+     "word": "입다",
+     "gloss": "wear (clothes)"
+    },
+    {
+     "id": "vocab-1-31",
+     "word": "놀다",
+     "gloss": "play; hang out"
+    },
+    {
+     "id": "vocab-1-32",
+     "word": "노래하다",
+     "gloss": "sing"
+    },
+    {
+     "id": "vocab-1-33",
+     "word": "돕다",
+     "gloss": "help"
+    },
+    {
+     "id": "vocab-1-34",
+     "word": "마시다",
+     "gloss": "drink"
+    },
+    {
+     "id": "vocab-1-35",
+     "word": "기다리다",
+     "gloss": "wait"
+    },
+    {
+     "id": "vocab-1-36",
+     "word": "내리다",
+     "gloss": "get off; come down"
+    },
+    {
+     "id": "vocab-1-37",
+     "word": "쓰다",
+     "gloss": "use (an umbrella)"
+    },
+    {
+     "id": "vocab-1-38",
+     "word": "산책하다",
+     "gloss": "take a walk"
+    }
+   ]
+  },
+  {
+   "id": "list-vocab-2",
+   "name": "Adjectives",
+   "items": [
+    {
+     "id": "vocab-2-1",
+     "word": "크다",
+     "gloss": "big"
+    },
+    {
+     "id": "vocab-2-2",
+     "word": "작다",
+     "gloss": "small"
+    },
+    {
+     "id": "vocab-2-3",
+     "word": "많다",
+     "gloss": "many; a lot"
+    },
+    {
+     "id": "vocab-2-4",
+     "word": "좋다",
+     "gloss": "good"
+    },
+    {
+     "id": "vocab-2-5",
+     "word": "행복하다",
+     "gloss": "happy"
+    },
+    {
+     "id": "vocab-2-6",
+     "word": "비싸다",
+     "gloss": "expensive"
+    },
+    {
+     "id": "vocab-2-7",
+     "word": "싸다",
+     "gloss": "cheap"
+    },
+    {
+     "id": "vocab-2-8",
+     "word": "짜다",
+     "gloss": "salty"
+    },
+    {
+     "id": "vocab-2-9",
+     "word": "쓰다",
+     "gloss": "bitter"
+    },
+    {
+     "id": "vocab-2-10",
+     "word": "예쁘다",
+     "gloss": "pretty"
+    },
+    {
+     "id": "vocab-2-11",
+     "word": "바쁘다",
+     "gloss": "busy"
+    },
+    {
+     "id": "vocab-2-12",
+     "word": "나쁘다",
+     "gloss": "bad"
+    },
+    {
+     "id": "vocab-2-13",
+     "word": "아프다",
+     "gloss": "sick; hurt"
+    },
+    {
+     "id": "vocab-2-14",
+     "word": "슬프다",
+     "gloss": "sad"
+    },
+    {
+     "id": "vocab-2-15",
+     "word": "덥다",
+     "gloss": "hot (weather)"
+    },
+    {
+     "id": "vocab-2-16",
+     "word": "뜨겁다",
+     "gloss": "hot (to the touch)"
+    },
+    {
+     "id": "vocab-2-17",
+     "word": "춥다",
+     "gloss": "cold (weather)"
+    },
+    {
+     "id": "vocab-2-18",
+     "word": "차갑다",
+     "gloss": "cold (to the touch)"
+    },
+    {
+     "id": "vocab-2-19",
+     "word": "어렵다",
+     "gloss": "difficult"
+    },
+    {
+     "id": "vocab-2-20",
+     "word": "좁다",
+     "gloss": "narrow"
+    },
+    {
+     "id": "vocab-2-21",
+     "word": "쉽다",
+     "gloss": "easy"
+    },
+    {
+     "id": "vocab-2-22",
+     "word": "맛있다",
+     "gloss": "delicious"
+    },
+    {
+     "id": "vocab-2-23",
+     "word": "고맙다",
+     "gloss": "thankful"
+    }
+   ]
+  },
+  {
+   "id": "list-vocab-3",
+   "name": "Places",
+   "items": [
+    {
+     "id": "vocab-3-1",
+     "word": "학교",
+     "gloss": "school"
+    },
+    {
+     "id": "vocab-3-2",
+     "word": "대학교",
+     "gloss": "university"
+    },
+    {
+     "id": "vocab-3-3",
+     "word": "학원",
+     "gloss": "private academy"
+    },
+    {
+     "id": "vocab-3-4",
+     "word": "회사",
+     "gloss": "company"
+    },
+    {
+     "id": "vocab-3-5",
+     "word": "은행",
+     "gloss": "bank"
+    },
+    {
+     "id": "vocab-3-6",
+     "word": "우체국",
+     "gloss": "post office"
+    },
+    {
+     "id": "vocab-3-7",
+     "word": "소방서",
+     "gloss": "fire station"
+    },
+    {
+     "id": "vocab-3-8",
+     "word": "약국",
+     "gloss": "pharmacy"
+    },
+    {
+     "id": "vocab-3-9",
+     "word": "미용실",
+     "gloss": "hair salon"
+    },
+    {
+     "id": "vocab-3-10",
+     "word": "화장실",
+     "gloss": "bathroom; toilet"
+    },
+    {
+     "id": "vocab-3-11",
+     "word": "시장",
+     "gloss": "market"
+    },
+    {
+     "id": "vocab-3-12",
+     "word": "공항",
+     "gloss": "airport"
+    },
+    {
+     "id": "vocab-3-13",
+     "word": "동물원",
+     "gloss": "zoo"
+    },
+    {
+     "id": "vocab-3-14",
+     "word": "카페",
+     "gloss": "café"
+    },
+    {
+     "id": "vocab-3-15",
+     "word": "도시",
+     "gloss": "city"
+    },
+    {
+     "id": "vocab-3-16",
+     "word": "호주",
+     "gloss": "Australia"
+    },
+    {
+     "id": "vocab-3-17",
+     "word": "파리",
+     "gloss": "Paris"
+    },
+    {
+     "id": "vocab-3-18",
+     "word": "한국",
+     "gloss": "Korea"
+    },
+    {
+     "id": "vocab-3-19",
+     "word": "집",
+     "gloss": "house; home"
+    },
+    {
+     "id": "vocab-3-20",
+     "word": "방",
+     "gloss": "room"
+    },
+    {
+     "id": "vocab-3-21",
+     "word": "운동장",
+     "gloss": "sports field"
+    },
+    {
+     "id": "vocab-3-22",
+     "word": "경찰서",
+     "gloss": "police station"
+    },
+    {
+     "id": "vocab-3-23",
+     "word": "서점",
+     "gloss": "bookstore"
+    },
+    {
+     "id": "vocab-3-24",
+     "word": "병원",
+     "gloss": "hospital"
+    },
+    {
+     "id": "vocab-3-25",
+     "word": "도서관",
+     "gloss": "library"
+    },
+    {
+     "id": "vocab-3-26",
+     "word": "백화점",
+     "gloss": "department store"
+    },
+    {
+     "id": "vocab-3-27",
+     "word": "공원",
+     "gloss": "park"
+    },
+    {
+     "id": "vocab-3-28",
+     "word": "노래방",
+     "gloss": "karaoke room"
+    },
+    {
+     "id": "vocab-3-29",
+     "word": "한국 식당",
+     "gloss": "Korean restaurant"
+    }
+   ]
+  },
+  {
+   "id": "list-vocab-4",
+   "name": "Locations",
+   "items": [
+    {
+     "id": "vocab-4-1",
+     "word": "위",
+     "gloss": "on top; above"
+    },
+    {
+     "id": "vocab-4-2",
+     "word": "아래",
+     "gloss": "below; under"
+    },
+    {
+     "id": "vocab-4-3",
+     "word": "밑",
+     "gloss": "below; under"
+    },
+    {
+     "id": "vocab-4-4",
+     "word": "앞",
+     "gloss": "front"
+    },
+    {
+     "id": "vocab-4-5",
+     "word": "뒤",
+     "gloss": "behind; back"
+    },
+    {
+     "id": "vocab-4-6",
+     "word": "왼쪽",
+     "gloss": "left"
+    },
+    {
+     "id": "vocab-4-7",
+     "word": "오른쪽",
+     "gloss": "right"
+    },
+    {
+     "id": "vocab-4-8",
+     "word": "옆",
+     "gloss": "next to; beside"
+    },
+    {
+     "id": "vocab-4-9",
+     "word": "안",
+     "gloss": "inside"
+    },
+    {
+     "id": "vocab-4-10",
+     "word": "속",
+     "gloss": "inside"
+    },
+    {
+     "id": "vocab-4-11",
+     "word": "밖",
+     "gloss": "outside"
+    },
+    {
+     "id": "vocab-4-12",
+     "word": "겉",
+     "gloss": "outside"
+    },
+    {
+     "id": "vocab-4-13",
+     "word": "가운데",
+     "gloss": "middle"
+    }
+   ]
+  },
+  {
+   "id": "list-vocab-5",
+   "name": "Occupations & People",
+   "items": [
+    {
+     "id": "vocab-5-1",
+     "word": "학생",
+     "gloss": "student"
+    },
+    {
+     "id": "vocab-5-2",
+     "word": "선생님",
+     "gloss": "teacher"
+    },
+    {
+     "id": "vocab-5-3",
+     "word": "경찰",
+     "gloss": "police officer"
+    },
+    {
+     "id": "vocab-5-4",
+     "word": "회사원",
+     "gloss": "office worker"
+    },
+    {
+     "id": "vocab-5-5",
+     "word": "의사",
+     "gloss": "doctor"
+    },
+    {
+     "id": "vocab-5-6",
+     "word": "간호사",
+     "gloss": "nurse"
+    },
+    {
+     "id": "vocab-5-7",
+     "word": "가정주부",
+     "gloss": "homemaker"
+    },
+    {
+     "id": "vocab-5-8",
+     "word": "유튜버",
+     "gloss": "YouTuber"
+    },
+    {
+     "id": "vocab-5-9",
+     "word": "배우",
+     "gloss": "actor"
+    },
+    {
+     "id": "vocab-5-10",
+     "word": "기자",
+     "gloss": "journalist"
+    },
+    {
+     "id": "vocab-5-11",
+     "word": "가수",
+     "gloss": "singer"
+    },
+    {
+     "id": "vocab-5-12",
+     "word": "요리사",
+     "gloss": "cook; chef"
+    },
+    {
+     "id": "vocab-5-13",
+     "word": "아버지",
+     "gloss": "father"
+    },
+    {
+     "id": "vocab-5-14",
+     "word": "아빠",
+     "gloss": "dad"
+    },
+    {
+     "id": "vocab-5-15",
+     "word": "엄마",
+     "gloss": "mom"
+    },
+    {
+     "id": "vocab-5-16",
+     "word": "이모",
+     "gloss": "aunt (mother's sister)"
+    },
+    {
+     "id": "vocab-5-17",
+     "word": "고모",
+     "gloss": "aunt (father's sister)"
+    },
+    {
+     "id": "vocab-5-18",
+     "word": "부모",
+     "gloss": "parents"
+    },
+    {
+     "id": "vocab-5-19",
+     "word": "오빠",
+     "gloss": "older brother (of a woman)"
+    },
+    {
+     "id": "vocab-5-20",
+     "word": "아우",
+     "gloss": "younger sibling (old-fashioned)"
+    },
+    {
+     "id": "vocab-5-21",
+     "word": "아이",
+     "gloss": "child"
+    },
+    {
+     "id": "vocab-5-22",
+     "word": "아가씨",
+     "gloss": "young lady"
+    },
+    {
+     "id": "vocab-5-23",
+     "word": "여자",
+     "gloss": "woman"
+    },
+    {
+     "id": "vocab-5-24",
+     "word": "남자",
+     "gloss": "man"
+    },
+    {
+     "id": "vocab-5-25",
+     "word": "어머니",
+     "gloss": "mother"
+    },
+    {
+     "id": "vocab-5-26",
+     "word": "동생",
+     "gloss": "younger sibling"
+    },
+    {
+     "id": "vocab-5-27",
+     "word": "친구",
+     "gloss": "friend"
+    },
+    {
+     "id": "vocab-5-28",
+     "word": "남자친구",
+     "gloss": "boyfriend"
+    },
+    {
+     "id": "vocab-5-29",
+     "word": "한국 사람",
+     "gloss": "Korean (person)"
+    },
+    {
+     "id": "vocab-5-30",
+     "word": "소방관",
+     "gloss": "firefighter"
+    },
+    {
+     "id": "vocab-5-31",
+     "word": "도둑",
+     "gloss": "thief"
+    }
+   ]
+  },
+  {
+   "id": "list-vocab-6",
+   "name": "Pronouns",
+   "items": [
+    {
+     "id": "vocab-6-1",
+     "word": "저",
+     "gloss": "I (polite)"
+    },
+    {
+     "id": "vocab-6-2",
+     "word": "나",
+     "gloss": "I (casual)"
+    },
+    {
+     "id": "vocab-6-3",
+     "word": "저희",
+     "gloss": "we (humble)"
+    },
+    {
+     "id": "vocab-6-4",
+     "word": "저희들",
+     "gloss": "we (humble)"
+    },
+    {
+     "id": "vocab-6-5",
+     "word": "우리",
+     "gloss": "we; our"
+    },
+    {
+     "id": "vocab-6-6",
+     "word": "우리들",
+     "gloss": "we; our"
+    },
+    {
+     "id": "vocab-6-7",
+     "word": "당신",
+     "gloss": "you (between spouses)"
+    },
+    {
+     "id": "vocab-6-8",
+     "word": "너",
+     "gloss": "you (casual)"
+    },
+    {
+     "id": "vocab-6-9",
+     "word": "당신들",
+     "gloss": "you all"
+    },
+    {
+     "id": "vocab-6-10",
+     "word": "여러분",
+     "gloss": "you all"
+    },
+    {
+     "id": "vocab-6-11",
+     "word": "여러분들",
+     "gloss": "you all"
+    },
+    {
+     "id": "vocab-6-12",
+     "word": "너희",
+     "gloss": "you guys (casual)"
+    },
+    {
+     "id": "vocab-6-13",
+     "word": "너희들",
+     "gloss": "you guys (casual)"
+    },
+    {
+     "id": "vocab-6-14",
+     "word": "그",
+     "gloss": "he"
+    },
+    {
+     "id": "vocab-6-15",
+     "word": "그녀",
+     "gloss": "she"
+    },
+    {
+     "id": "vocab-6-16",
+     "word": "그들",
+     "gloss": "they"
+    }
+   ]
+  },
+  {
+   "id": "list-vocab-7",
+   "name": "Greetings",
+   "items": [
+    {
+     "id": "vocab-7-1",
+     "word": "안녕하세요",
+     "gloss": "hello"
+    },
+    {
+     "id": "vocab-7-2",
+     "word": "안녕히 가세요",
+     "gloss": "goodbye (to someone leaving)"
+    },
+    {
+     "id": "vocab-7-3",
+     "word": "잘 가요",
+     "gloss": "goodbye (to someone leaving)"
+    },
+    {
+     "id": "vocab-7-4",
+     "word": "안녕히 계세요",
+     "gloss": "goodbye (when you are leaving)"
+    },
+    {
+     "id": "vocab-7-5",
+     "word": "잘 있어요",
+     "gloss": "goodbye (when you are leaving)"
+    },
+    {
+     "id": "vocab-7-6",
+     "word": "안녕히 주무세요",
+     "gloss": "good night"
+    },
+    {
+     "id": "vocab-7-7",
+     "word": "잘 자요",
+     "gloss": "good night"
+    },
+    {
+     "id": "vocab-7-8",
+     "word": "굿나잇",
+     "gloss": "good night"
+    },
+    {
+     "id": "vocab-7-9",
+     "word": "굿밤",
+     "gloss": "good night"
+    },
+    {
+     "id": "vocab-7-10",
+     "word": "처음 뵙겠습니다",
+     "gloss": "how do you do (first meeting)"
+    },
+    {
+     "id": "vocab-7-11",
+     "word": "만나서 반갑습니다",
+     "gloss": "nice to meet you"
+    },
+    {
+     "id": "vocab-7-12",
+     "word": "오랜만이에요",
+     "gloss": "long time no see"
+    },
+    {
+     "id": "vocab-7-13",
+     "word": "잘 지내요?",
+     "gloss": "how are you?"
+    },
+    {
+     "id": "vocab-7-14",
+     "word": "고마워요",
+     "gloss": "thank you"
+    },
+    {
+     "id": "vocab-7-15",
+     "word": "괜찮아요",
+     "gloss": "it's okay"
+    },
+    {
+     "id": "vocab-7-16",
+     "word": "천만에요",
+     "gloss": "you're welcome"
+    }
+   ]
+  },
+  {
+   "id": "list-vocab-8",
+   "name": "Body Parts",
+   "items": [
+    {
+     "id": "vocab-8-1",
+     "word": "머리",
+     "gloss": "head"
+    },
+    {
+     "id": "vocab-8-2",
+     "word": "어깨",
+     "gloss": "shoulder"
+    },
+    {
+     "id": "vocab-8-3",
+     "word": "팔",
+     "gloss": "arm"
+    },
+    {
+     "id": "vocab-8-4",
+     "word": "손",
+     "gloss": "hand"
+    },
+    {
+     "id": "vocab-8-5",
+     "word": "허리",
+     "gloss": "waist; lower back"
+    },
+    {
+     "id": "vocab-8-6",
+     "word": "다리",
+     "gloss": "leg"
+    },
+    {
+     "id": "vocab-8-7",
+     "word": "무릎",
+     "gloss": "knee"
+    },
+    {
+     "id": "vocab-8-8",
+     "word": "발",
+     "gloss": "foot"
+    },
+    {
+     "id": "vocab-8-9",
+     "word": "눈",
+     "gloss": "eye"
+    },
+    {
+     "id": "vocab-8-10",
+     "word": "코",
+     "gloss": "nose"
+    },
+    {
+     "id": "vocab-8-11",
+     "word": "입",
+     "gloss": "mouth"
+    },
+    {
+     "id": "vocab-8-12",
+     "word": "귀",
+     "gloss": "ear"
+    },
+    {
+     "id": "vocab-8-13",
+     "word": "이",
+     "gloss": "tooth"
+    }
+   ]
+  },
+  {
+   "id": "list-vocab-9",
+   "name": "Everyday Objects",
+   "items": [
+    {
+     "id": "vocab-9-1",
+     "word": "손목시계",
+     "gloss": "wristwatch"
+    },
+    {
+     "id": "vocab-9-2",
+     "word": "시계",
+     "gloss": "clock; watch"
+    },
+    {
+     "id": "vocab-9-3",
+     "word": "표",
+     "gloss": "ticket"
+    },
+    {
+     "id": "vocab-9-4",
+     "word": "핸드폰",
+     "gloss": "cell phone"
+    },
+    {
+     "id": "vocab-9-5",
+     "word": "애플리케이션",
+     "gloss": "app"
+    },
+    {
+     "id": "vocab-9-6",
+     "word": "어플",
+     "gloss": "app"
+    },
+    {
+     "id": "vocab-9-7",
+     "word": "컴퓨터",
+     "gloss": "computer"
+    },
+    {
+     "id": "vocab-9-8",
+     "word": "라디오",
+     "gloss": "radio"
+    },
+    {
+     "id": "vocab-9-9",
+     "word": "사전",
+     "gloss": "dictionary"
+    },
+    {
+     "id": "vocab-9-10",
+     "word": "단어",
+     "gloss": "word"
+    },
+    {
+     "id": "vocab-9-11",
+     "word": "노트",
+     "gloss": "notebook; notes"
+    },
+    {
+     "id": "vocab-9-12",
+     "word": "책상",
+     "gloss": "desk"
+    },
+    {
+     "id": "vocab-9-13",
+     "word": "의자",
+     "gloss": "chair"
+    },
+    {
+     "id": "vocab-9-14",
+     "word": "소파",
+     "gloss": "sofa"
+    },
+    {
+     "id": "vocab-9-15",
+     "word": "베개",
+     "gloss": "pillow"
+    },
+    {
+     "id": "vocab-9-16",
+     "word": "신문",
+     "gloss": "newspaper"
+    },
+    {
+     "id": "vocab-9-17",
+     "word": "종이",
+     "gloss": "paper"
+    },
+    {
+     "id": "vocab-9-18",
+     "word": "공책",
+     "gloss": "notebook"
+    },
+    {
+     "id": "vocab-9-19",
+     "word": "연필",
+     "gloss": "pencil"
+    },
+    {
+     "id": "vocab-9-20",
+     "word": "지우개",
+     "gloss": "eraser"
+    },
+    {
+     "id": "vocab-9-21",
+     "word": "가위",
+     "gloss": "scissors"
+    },
+    {
+     "id": "vocab-9-22",
+     "word": "숟가락",
+     "gloss": "spoon"
+    },
+    {
+     "id": "vocab-9-23",
+     "word": "젓가락",
+     "gloss": "chopsticks"
+    },
+    {
+     "id": "vocab-9-24",
+     "word": "칼",
+     "gloss": "knife"
+    },
+    {
+     "id": "vocab-9-25",
+     "word": "나이프",
+     "gloss": "knife"
+    },
+    {
+     "id": "vocab-9-26",
+     "word": "포크",
+     "gloss": "fork"
+    },
+    {
+     "id": "vocab-9-27",
+     "word": "냄비",
+     "gloss": "pot"
+    },
+    {
+     "id": "vocab-9-28",
+     "word": "프라이팬",
+     "gloss": "frying pan"
+    },
+    {
+     "id": "vocab-9-29",
+     "word": "모자",
+     "gloss": "hat"
+    },
+    {
+     "id": "vocab-9-30",
+     "word": "치마",
+     "gloss": "skirt"
+    },
+    {
+     "id": "vocab-9-31",
+     "word": "신발",
+     "gloss": "shoes"
+    },
+    {
+     "id": "vocab-9-32",
+     "word": "휴지",
+     "gloss": "tissue; toilet paper"
+    },
+    {
+     "id": "vocab-9-33",
+     "word": "쓰레기",
+     "gloss": "trash"
+    },
+    {
+     "id": "vocab-9-34",
+     "word": "버스",
+     "gloss": "bus"
+    },
+    {
+     "id": "vocab-9-35",
+     "word": "차",
+     "gloss": "car; tea"
+    },
+    {
+     "id": "vocab-9-36",
+     "word": "기차",
+     "gloss": "train"
+    },
+    {
+     "id": "vocab-9-37",
+     "word": "피아노",
+     "gloss": "piano"
+    },
+    {
+     "id": "vocab-9-38",
+     "word": "기타",
+     "gloss": "guitar"
+    },
+    {
+     "id": "vocab-9-39",
+     "word": "책",
+     "gloss": "book"
+    },
+    {
+     "id": "vocab-9-40",
+     "word": "편지",
+     "gloss": "letter"
+    },
+    {
+     "id": "vocab-9-41",
+     "word": "불",
+     "gloss": "light; fire"
+    },
+    {
+     "id": "vocab-9-42",
+     "word": "우산",
+     "gloss": "umbrella"
+    },
+    {
+     "id": "vocab-9-43",
+     "word": "비옷",
+     "gloss": "raincoat"
+    },
+    {
+     "id": "vocab-9-44",
+     "word": "옷",
+     "gloss": "clothes"
+    },
+    {
+     "id": "vocab-9-45",
+     "word": "재킷",
+     "gloss": "jacket"
+    }
+   ]
+  },
+  {
+   "id": "list-vocab-10",
+   "name": "Food, Animals & Nature",
+   "items": [
+    {
+     "id": "vocab-10-1",
+     "word": "물",
+     "gloss": "water"
+    },
+    {
+     "id": "vocab-10-2",
+     "word": "우유",
+     "gloss": "milk"
+    },
+    {
+     "id": "vocab-10-3",
+     "word": "커피",
+     "gloss": "coffee"
+    },
+    {
+     "id": "vocab-10-4",
+     "word": "차",
+     "gloss": "tea"
+    },
+    {
+     "id": "vocab-10-5",
+     "word": "과자",
+     "gloss": "snack; cookie"
+    },
+    {
+     "id": "vocab-10-6",
+     "word": "피자",
+     "gloss": "pizza"
+    },
+    {
+     "id": "vocab-10-7",
+     "word": "치즈",
+     "gloss": "cheese"
+    },
+    {
+     "id": "vocab-10-8",
+     "word": "두부",
+     "gloss": "tofu"
+    },
+    {
+     "id": "vocab-10-9",
+     "word": "사과",
+     "gloss": "apple"
+    },
+    {
+     "id": "vocab-10-10",
+     "word": "포도",
+     "gloss": "grape"
+    },
+    {
+     "id": "vocab-10-11",
+     "word": "체리",
+     "gloss": "cherry"
+    },
+    {
+     "id": "vocab-10-12",
+     "word": "수박",
+     "gloss": "watermelon"
+    },
+    {
+     "id": "vocab-10-13",
+     "word": "토마토",
+     "gloss": "tomato"
+    },
+    {
+     "id": "vocab-10-14",
+     "word": "야채",
+     "gloss": "vegetable"
+    },
+    {
+     "id": "vocab-10-15",
+     "word": "오이",
+     "gloss": "cucumber"
+    },
+    {
+     "id": "vocab-10-16",
+     "word": "무",
+     "gloss": "radish"
+    },
+    {
+     "id": "vocab-10-17",
+     "word": "고추",
+     "gloss": "chili pepper"
+    },
+    {
+     "id": "vocab-10-18",
+     "word": "가지",
+     "gloss": "eggplant"
+    },
+    {
+     "id": "vocab-10-19",
+     "word": "나비",
+     "gloss": "butterfly"
+    },
+    {
+     "id": "vocab-10-20",
+     "word": "여우",
+     "gloss": "fox"
+    },
+    {
+     "id": "vocab-10-21",
+     "word": "돼지",
+     "gloss": "pig"
+    },
+    {
+     "id": "vocab-10-22",
+     "word": "개미",
+     "gloss": "ant"
+    },
+    {
+     "id": "vocab-10-23",
+     "word": "개구리",
+     "gloss": "frog"
+    },
+    {
+     "id": "vocab-10-24",
+     "word": "토끼",
+     "gloss": "rabbit"
+    },
+    {
+     "id": "vocab-10-25",
+     "word": "코끼리",
+     "gloss": "elephant"
+    },
+    {
+     "id": "vocab-10-26",
+     "word": "꼬리",
+     "gloss": "tail"
+    },
+    {
+     "id": "vocab-10-27",
+     "word": "나무",
+     "gloss": "tree"
+    },
+    {
+     "id": "vocab-10-28",
+     "word": "모래",
+     "gloss": "sand"
+    },
+    {
+     "id": "vocab-10-29",
+     "word": "빛",
+     "gloss": "light"
+    },
+    {
+     "id": "vocab-10-30",
+     "word": "아이스크림",
+     "gloss": "ice cream"
+    },
+    {
+     "id": "vocab-10-31",
+     "word": "주스",
+     "gloss": "juice"
+    },
+    {
+     "id": "vocab-10-32",
+     "word": "김치찌개",
+     "gloss": "kimchi stew"
+    },
+    {
+     "id": "vocab-10-33",
+     "word": "날씨",
+     "gloss": "weather"
+    },
+    {
+     "id": "vocab-10-34",
+     "word": "겨울",
+     "gloss": "winter"
+    },
+    {
+     "id": "vocab-10-35",
+     "word": "비",
+     "gloss": "rain"
+    }
+   ]
+  },
+  {
+   "id": "list-vocab-11",
+   "name": "Other Nouns",
+   "items": [
+    {
+     "id": "vocab-11-1",
+     "word": "문제",
+     "gloss": "problem; question (on a test)"
+    },
+    {
+     "id": "vocab-11-2",
+     "word": "음악",
+     "gloss": "music"
+    },
+    {
+     "id": "vocab-11-3",
+     "word": "영화",
+     "gloss": "movie"
+    },
+    {
+     "id": "vocab-11-4",
+     "word": "과일",
+     "gloss": "fruit"
+    },
+    {
+     "id": "vocab-11-5",
+     "word": "이름",
+     "gloss": "name"
+    },
+    {
+     "id": "vocab-11-6",
+     "word": "사랑",
+     "gloss": "love"
+    },
+    {
+     "id": "vocab-11-7",
+     "word": "마음",
+     "gloss": "heart; mind"
+    },
+    {
+     "id": "vocab-11-8",
+     "word": "신",
+     "gloss": "god"
+    },
+    {
+     "id": "vocab-11-9",
+     "word": "기분",
+     "gloss": "mood; feeling"
+    },
+    {
+     "id": "vocab-11-10",
+     "word": "속보",
+     "gloss": "breaking news"
+    },
+    {
+     "id": "vocab-11-11",
+     "word": "열풍",
+     "gloss": "craze; boom"
+    }
+   ]
+  },
+  {
+   "id": "list-vocab-12",
+   "name": "Time & Days",
+   "items": [
+    {
+     "id": "vocab-12-1",
+     "word": "어제",
+     "gloss": "yesterday"
+    },
+    {
+     "id": "vocab-12-2",
+     "word": "모레",
+     "gloss": "the day after tomorrow"
+    },
+    {
+     "id": "vocab-12-3",
+     "word": "그저께",
+     "gloss": "the day before yesterday"
+    },
+    {
+     "id": "vocab-12-4",
+     "word": "오늘",
+     "gloss": "today"
+    },
+    {
+     "id": "vocab-12-5",
+     "word": "예전에",
+     "gloss": "before; in the past"
+    },
+    {
+     "id": "vocab-12-6",
+     "word": "전에",
+     "gloss": "before; in the past"
+    },
+    {
+     "id": "vocab-12-7",
+     "word": "지난주",
+     "gloss": "last week"
+    },
+    {
+     "id": "vocab-12-8",
+     "word": "저번주",
+     "gloss": "last week"
+    },
+    {
+     "id": "vocab-12-9",
+     "word": "지난달",
+     "gloss": "last month"
+    },
+    {
+     "id": "vocab-12-10",
+     "word": "저번달",
+     "gloss": "last month"
+    },
+    {
+     "id": "vocab-12-11",
+     "word": "작년",
+     "gloss": "last year"
+    },
+    {
+     "id": "vocab-12-12",
+     "word": "아까",
+     "gloss": "a little while ago"
+    },
+    {
+     "id": "vocab-12-13",
+     "word": "방금",
+     "gloss": "just now"
+    },
+    {
+     "id": "vocab-12-14",
+     "word": "내일",
+     "gloss": "tomorrow"
+    },
+    {
+     "id": "vocab-12-15",
+     "word": "나중에",
+     "gloss": "later"
+    },
+    {
+     "id": "vocab-12-16",
+     "word": "다음주",
+     "gloss": "next week"
+    },
+    {
+     "id": "vocab-12-17",
+     "word": "아침",
+     "gloss": "morning; breakfast"
+    },
+    {
+     "id": "vocab-12-18",
+     "word": "점심",
+     "gloss": "lunch; midday"
+    },
+    {
+     "id": "vocab-12-19",
+     "word": "오후",
+     "gloss": "afternoon"
+    },
+    {
+     "id": "vocab-12-20",
+     "word": "월요일",
+     "gloss": "Monday"
+    },
+    {
+     "id": "vocab-12-21",
+     "word": "화요일",
+     "gloss": "Tuesday"
+    },
+    {
+     "id": "vocab-12-22",
+     "word": "수요일",
+     "gloss": "Wednesday"
+    },
+    {
+     "id": "vocab-12-23",
+     "word": "목요일",
+     "gloss": "Thursday"
+    },
+    {
+     "id": "vocab-12-24",
+     "word": "금요일",
+     "gloss": "Friday"
+    },
+    {
+     "id": "vocab-12-25",
+     "word": "토요일",
+     "gloss": "Saturday"
+    },
+    {
+     "id": "vocab-12-26",
+     "word": "일요일",
+     "gloss": "Sunday"
+    },
+    {
+     "id": "vocab-12-27",
+     "word": "하루",
+     "gloss": "one day"
+    },
+    {
+     "id": "vocab-12-28",
+     "word": "이틀",
+     "gloss": "two days"
+    },
+    {
+     "id": "vocab-12-29",
+     "word": "사흘",
+     "gloss": "three days"
+    },
+    {
+     "id": "vocab-12-30",
+     "word": "나흘",
+     "gloss": "four days"
+    },
+    {
+     "id": "vocab-12-31",
+     "word": "일주일",
+     "gloss": "one week"
+    },
+    {
+     "id": "vocab-12-32",
+     "word": "일 년",
+     "gloss": "one year"
+    },
+    {
+     "id": "vocab-12-33",
+     "word": "달",
+     "gloss": "month; moon"
+    },
+    {
+     "id": "vocab-12-34",
+     "word": "동안",
+     "gloss": "during; for (a period)"
+    }
+   ]
+  },
+  {
+   "id": "list-vocab-13",
+   "name": "Conjunctions",
+   "items": [
+    {
+     "id": "vocab-13-1",
+     "word": "그러나",
+     "gloss": "but; however"
+    },
+    {
+     "id": "vocab-13-2",
+     "word": "하지만",
+     "gloss": "but; however"
+    },
+    {
+     "id": "vocab-13-3",
+     "word": "그래서",
+     "gloss": "so; therefore"
+    },
+    {
+     "id": "vocab-13-4",
+     "word": "그런데",
+     "gloss": "but; by the way"
+    },
+    {
+     "id": "vocab-13-5",
+     "word": "근데",
+     "gloss": "but; by the way"
+    },
+    {
+     "id": "vocab-13-6",
+     "word": "그러면",
+     "gloss": "then; in that case"
+    },
+    {
+     "id": "vocab-13-7",
+     "word": "그럼",
+     "gloss": "then; in that case"
+    },
+    {
+     "id": "vocab-13-8",
+     "word": "그리고",
+     "gloss": "and"
+    },
+    {
+     "id": "vocab-13-9",
+     "word": "그러니까",
+     "gloss": "so; that's why"
+    },
+    {
+     "id": "vocab-13-10",
+     "word": "그니까",
+     "gloss": "so; that's why"
+    },
+    {
+     "id": "vocab-13-11",
+     "word": "그러므로",
+     "gloss": "so; that's why"
+    }
+   ]
+  }
+ ],
+ "updatesMeanings": true
+}

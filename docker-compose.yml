@@ -1,0 +1,23 @@
+services:
+  hangulstudio:
+    build:
+      context: .
+      args:
+        # Commit of spellcheck-ko/korean-dict-nikl to build the dictionary from.
+        DICT_REF: ${DICT_REF:-42c0d01889f34536e9cf94fe57f62bd2055b1bde}
+        # 1 adds offline translation with Argos (a much bigger image).
+        WITH_ARGOS: ${WITH_ARGOS:-0}
+    environment:
+      # Optional. A DeepL API key; free keys end in ":fx".
+      DEEPL_API_KEY: ${DEEPL_API_KEY:-}
+    ports:
+      # Only reachable from this computer. Use "8000:8000" to open it to your network.
+      - "127.0.0.1:${PORT:-8000}:8000"
+    volumes:
+      - tts-cache:/data/tts
+      - translations:/data/translations
+    restart: unless-stopped
+
+volumes:
+  tts-cache:
+  translations:
